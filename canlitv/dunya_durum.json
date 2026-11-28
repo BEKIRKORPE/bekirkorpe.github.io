@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-11-28 08:29 UTC",
+ "kontrol": "2026-11-28 17:16 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,13 +12,13 @@
    "kapali": 2
   },
   "Rusya": {
-   "acik": 269,
-   "belirsiz": 144,
-   "kapali": 58
+   "acik": 261,
+   "belirsiz": 146,
+   "kapali": 64
   },
   "Kazakistan": {
-   "acik": 11,
-   "belirsiz": 31,
+   "acik": 9,
+   "belirsiz": 33,
    "kapali": 3
   },
   "Türkmenistan": {
@@ -40,6 +40,10 @@
   {
    "ulke": "Özbekistan",
    "ad": "Zo'r TV (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "5 minut tishiny (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -91,10 +95,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Channel 4 (Russia) (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "First Music Channel (1080p)"
   },
   {
@@ -139,11 +139,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Muzhskoy HD (1080p)"
+   "ad": "Nash Kinopokaz HD (576p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "Nash Kinopokaz HD (576p)"
+   "ad": "Nasha Tema (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -152,6 +152,14 @@
   {
    "ulke": "Rusya",
    "ad": "Nizhniy Novgorod 24 (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "NTV Style (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "NTV Vitrina (720p)"
   },
   {
    "ulke": "Rusya",
@@ -164,6 +172,10 @@
   {
    "ulke": "Rusya",
    "ad": "Perviy Krymskiy (720p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Pes (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -199,6 +211,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Skoraya pomoshch (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Solovyov Live (1080p)"
   },
   {
@@ -220,6 +236,10 @@
   {
    "ulke": "Rusya",
    "ad": "Vera 24"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Vesti FM (720p)"
   },
   {
    "ulke": "Rusya",
@@ -267,6 +287,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Volleyball (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Vostok 24 (1080p)"
   },
   {
@@ -275,11 +299,11 @@
   },
   {
    "ulke": "Kazakistan",
-   "ad": "MTRK (576p)"
+   "ad": "Abai TV (720p)"
   },
   {
    "ulke": "Kazakistan",
-   "ad": "Novoe televidenie (720p)"
+   "ad": "MTRK (576p)"
   },
   {
    "ulke": "Kazakistan",
