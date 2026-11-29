@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-11-29 08:00 UTC",
+ "kontrol": "2026-11-29 17:15 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,13 +12,13 @@
    "kapali": 2
   },
   "Rusya": {
-   "acik": 260,
-   "belirsiz": 146,
+   "acik": 257,
+   "belirsiz": 149,
    "kapali": 65
   },
   "Kazakistan": {
-   "acik": 11,
-   "belirsiz": 32,
+   "acik": 10,
+   "belirsiz": 33,
    "kapali": 2
   },
   "Türkmenistan": {
@@ -40,10 +40,6 @@
   {
    "ulke": "Özbekistan",
    "ad": "Zo'r TV (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "5 minut tishiny (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -75,7 +71,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Astrahan 24 (720p)"
+   "ad": "Balabol (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -92,10 +88,6 @@
   {
    "ulke": "Rusya",
    "ad": "Cartoon Classics (Russia)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Channel 4 (Russia) (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -151,6 +143,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Nasha Tema (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Nevskiy (1080p)"
   },
   {
@@ -168,6 +164,10 @@
   {
    "ulke": "Rusya",
    "ad": "NTV Style (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "NTV Vitrina (720p)"
   },
   {
    "ulke": "Rusya",
