@@ -1,0 +1,43 @@
+name: Kanal bildirimi (Canli TV)
+
+# Her 10 dakikada kullanicilarin "kanal acilmiyor" bildirimlerine bakar. Esik asilinca kanal hemen denenir,
+# yeni adres aranir ve "Kanal bildirimleri" konusuna yazilir (GitHub e-posta gonderir).
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: diziler
+  cancel-in-progress: false
+
+jobs:
+  bildirim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Esik kontrolu
+        id: kontrol
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/kanal_bildirim.py
+      - name: Degisiklik varsa kaydet
+        run: |
+          git config user.name "kanal-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add canlitv/kanallar.m3u scripts/kanal_onbellek.json scripts/bildirim_onbellek.json 2>/dev/null; true
+          if git diff --cached --quiet; then echo "Degisiklik yok"; exit 0; fi
+          git commit -m "Canli TV: kullanici bildirimi uzerine kanal kontrolu"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs && git push && exit 0
+            git rebase --abort 2>/dev/null; sleep $((i*5))
+          done
+          exit 1

@@ -284,19 +284,24 @@ def github_bildir(kapali):
         print("GitHub bildirimi gönderilemedi:", e, flush=True)
 
 
-def main():
+def main(only=None):
+    """only: {kök tvg-id, ...} verilirse sadece o kanallar denenir (kanal_bildirim.py); sayaçlar/durum dosyası/konu değişmez."""
     try:
         ST = json.load(open(STATE_F, encoding="utf-8"))
     except Exception:
         ST = {}
     ST.setdefault("url", {})        # url → art arda kapalı sayısı
     satirlar, kayit = oku_m3u()
+    tum_adresler = {k["url"] for k in kayit}
+    if only:
+        kayit = [k for k in kayit if (k["id"] or "").split("@")[0].lower() in only]
     with ThreadPoolExecutor(16) as ex:
         sonuc = dict(zip([k["url"] for k in kayit], ex.map(dene, [k["url"] for k in kayit])))
     for k in kayit:
         d, n = sonuc[k["url"]]
         k["durum"], k["neden"] = d, n
-        ST["url"][k["url"]] = ST["url"].get(k["url"], 0) + 1 if d == "kapali" else 0
+        if not only:
+            ST["url"][k["url"]] = ST["url"].get(k["url"], 0) + 1 if d == "kapali" else 0
 
     # kanal bazında
     kanallar = {}
@@ -366,7 +371,7 @@ def main():
             degisti = True
             dk = "geri_geldi"
             print(f"↩ {ad}: yeniden açıldı, uygulamaya geri getirildi", flush=True)
-        ozet.append(dict(ad=ad, durum=dk, adres=[dict(url=k["url"], durum=k["durum"], neden=k["neden"],
+        ozet.append(dict(ad=ad, id=(ks[0]["id"] or "").split("@")[0].lower(), durum=dk, adres=[dict(url=k["url"], durum=k["durum"], neden=k["neden"],
                                                      kapali_sayi=ST["url"].get(k["url"], 0)) for k in ks],
                          yeni=yeni))
         print(f"{'✅' if dk == 'acik' else '❔' if dk == 'belirsiz' else '🔁' if dk == 'yenilendi' else '❌'} {ad}: "
@@ -377,9 +382,11 @@ def main():
         if not metin.startswith("#EXTM3U"):
             metin = "#EXTM3U\n" + metin.lstrip("z ﻿").removeprefix("#EXTM3U\n")
         open(M3U, "w", encoding="utf-8").write(metin.rstrip("\n") + "\n")
-    canli = {k["url"] for k in kayit}
-    ST["url"] = {u: n for u, n in ST["url"].items() if u in canli}
-    json.dump(ST, open(STATE_F, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    ST["url"] = {u: n for u, n in ST["url"].items() if u in tum_adresler}
+    if not only:
+        json.dump(ST, open(STATE_F, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    if only:
+        return ozet
     say = {d: sum(1 for o in ozet if o["durum"] == d) for d in ("acik", "belirsiz", "kapali", "yenilendi", "geri_geldi")}
     json.dump(dict(kontrol=BUGUN + " UTC", sayi=say, kapali_24saat=[k["ad"] for k in kapali_kanallar], kanallar=ozet),
               open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
