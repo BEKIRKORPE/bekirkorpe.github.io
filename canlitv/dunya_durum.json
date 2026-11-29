@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-11-28 17:16 UTC",
+ "kontrol": "2026-11-29 08:00 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,14 +12,14 @@
    "kapali": 2
   },
   "Rusya": {
-   "acik": 261,
+   "acik": 260,
    "belirsiz": 146,
-   "kapali": 64
+   "kapali": 65
   },
   "Kazakistan": {
-   "acik": 9,
-   "belirsiz": 33,
-   "kapali": 3
+   "acik": 11,
+   "belirsiz": 32,
+   "kapali": 2
   },
   "Türkmenistan": {
    "acik": 8,
@@ -75,7 +75,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Balabol (1080p)"
+   "ad": "Astrahan 24 (720p)"
   },
   {
    "ulke": "Rusya",
@@ -92,6 +92,10 @@
   {
    "ulke": "Rusya",
    "ad": "Cartoon Classics (Russia)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Channel 4 (Russia) (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -139,11 +143,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Nash Kinopokaz HD (576p)"
+   "ad": "Muzhskoy HD (1080p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "Nasha Tema (1080p)"
+   "ad": "Nash Kinopokaz HD (576p)"
   },
   {
    "ulke": "Rusya",
@@ -155,11 +159,15 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "NTV Style (576p)"
+   "ad": "NTV Law (576p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "NTV Vitrina (720p)"
+   "ad": "NTV Stil zhizn (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "NTV Style (576p)"
   },
   {
    "ulke": "Rusya",
@@ -172,6 +180,10 @@
   {
    "ulke": "Rusya",
    "ad": "Perviy Krymskiy (720p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Perviy otdel (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -196,10 +208,6 @@
   {
    "ulke": "Rusya",
    "ad": "Shanson TV SD (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Shef (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -236,10 +244,6 @@
   {
    "ulke": "Rusya",
    "ad": "Vera 24"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Vesti FM (720p)"
   },
   {
    "ulke": "Rusya",
@@ -296,10 +300,6 @@
   {
    "ulke": "Rusya",
    "ad": "Zapad 24 (1080p)"
-  },
-  {
-   "ulke": "Kazakistan",
-   "ad": "Abai TV (720p)"
   },
   {
    "ulke": "Kazakistan",
