@@ -288,6 +288,8 @@ https://www.youtube.com/embed/live_stream?channel=UCndsdUW_oPLqpQJY9J8oIRg
 #KAPALI|https://www.youtube.com/embed/live_stream?channel=UCnwi4koEwXv4A5xTvkiWzWw
 #EXTINF:-1 tvg-id="TGRTHaber.tr" tvg-logo="https://i.imgur.com/PrxwKDw.png" group-title="Haber",TGRT Haber
 https://www.youtube.com/embed/live_stream?channel=UCzgrZ-CndOoylh2_e72nSBQ
+#EXTINF:-1 tvg-id="CNNTurk.tr" group-title="Haber",CNN Türk
+https://www.youtube.com/embed/live_stream?channel=UCV6zcRug6Hqp1UX_FdyUeBg
 # --- GEM kanalları: iptv-org'da resmî olmayan yayınlar, çalışmıyor (Bekir, 11 Kas 2026). Sadece gizleme satırı, adres yok → robot dokunmaz ---
 #KAPALI|#EXTINF:-1 tvg-id="GEM24B.tr@SD" tvg-logo="https://i.imgur.com/8LgdPst.png" group-title="Iran",GEM 24B
 #KAPALI|#EXTINF:-1 tvg-id="GEMBollywood.tr@SD" tvg-logo="https://i.imgur.com/2XASeBk.png" group-title="Iran",GEM Bollywood
