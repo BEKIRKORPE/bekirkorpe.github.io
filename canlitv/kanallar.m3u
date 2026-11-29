@@ -77,6 +77,8 @@ https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
 # ---- Haber ----
 #EXTINF:-1 tvg-id="CNNTurk.tr" group-title="Haber",CNN Türk
+https://live.duhnet.tv//S2/HLS_LIVE/cnnturknp/track_4_1000/playlist.m3u8?&live=true&app=com.cnnturk&st=_Xdy1B6iQFbpu3VG5AELDA&e=1795992497
+#EXTINF:-1 tvg-id="CNNTurk.tr" group-title="Haber",CNN Türk
 https://live.duhnet.tv/S2/HLS_LIVE/cnnturknp/playlist.m3u8
 #EXTINF:-1 tvg-id="CNNTurk.tr" group-title="Haber",CNN Türk
 https://soledge21.duhnet.tv/S2/HLS_LIVE/cnnturknp/playlist.m3u8
