@@ -1,0 +1,26 @@
+name: Gecici CNN token denemesi
+on:
+  push:
+    paths:
+      - ".github/workflows/gecici-cnn.yml"
+jobs:
+  dene:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Dene
+        run: |
+          cat > /tmp/d.py <<'PY'
+          import urllib.request, re
+          UA={"User-Agent":"Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/131 Mobile Safari/537.36","Referer":"https://www.cnnturk.com/"}
+          def get(u):
+              try:
+                  r=urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=20); return r.status, r.read().decode("utf-8","ignore")
+              except Exception as e: return getattr(e,"code",str(e)[:80]), ""
+          for u in ["https://www.cnnturk.com/canli-yayin","https://www.cnnturk.com/action/media/5fd3b8f0f20ac1182c6a8b22","https://www.cnnturk.com/api/cnnvideo/media?id=&_=1"]:
+              st,h=get(u); print("SAYFA",st,len(h),u)
+              for m in sorted(set(re.findall(r'https?:[^"\'\s<>]+\.m3u8[^"\'\s<>]*',h.replace("\\/","/"))))[:10]: print("  M3U8",m)
+              for m in sorted(set(re.findall(r'(?:st=|"token"\s*:\s*")[A-Za-z0-9_-]{10,}',h)))[:5]: print("  TOKEN",m)
+              for m in sorted(set(re.findall(r'/action/media/[0-9a-f]{24}|data-media-id="[^"]+"|mediaId["\']?\s*[:=]\s*["\'][^"\']+',h)))[:5]: print("  MEDIA",m)
+          PY
+          python3 /tmp/d.py
