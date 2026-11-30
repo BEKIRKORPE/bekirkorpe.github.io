@@ -17,17 +17,8 @@ jobs:
               try:
                   r=urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=15); b=r.read(n) if n else r.read(); return r.status,b,time.time()-t
               except Exception as e: return str(e)[:50],b"",time.time()-t
-          st,w,_=get("https://iptv-org.github.io/iptv/index.country.m3u"); w=w.decode("utf-8","ignore").splitlines()
-          for i,l in enumerate(w):
-              if l.startswith("#EXTINF") and re.search(r",\s*(ARB ?24|AzTV|Az TV)\b",l,re.I):
-                  print("AZ",l[:220]); print("AZURL",w[i+1][:200])
-              if l.startswith("#EXTINF") and re.search(r'tvg-id="ATV\.tr',l):
-                  print("ATVW",l[-60:],"|",w[i+1][:200])
-          for src in ["https://iptv-org.github.io/iptv/countries/tr.m3u","https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u"]:
-              st,b,_=get(src); L=b.decode("utf-8","ignore").splitlines()
-              for i,l in enumerate(L):
-                  if l.startswith("#EXTINF") and re.search(r'tvg-id="ATV\.tr',l): print("ATVTR",src[-12:],"|",L[i+1][:200])
           st,h,dt=get("https://www.atv.com.tr/canli-yayin"); h=h.decode("utf-8","ignore").replace("\\/","/")
-          print("ATVSAYFA",st,len(h),"%.1fs"%dt)
-          for m in sorted(set(re.findall(r'https?:[^"\'\s<>]+\.m3u8[^"\'\s<>]*',h)))[:10]: print("ATVM3U8",m)
+          for k in ["ercdn","daioncdn","turknet","m3u8","liveUrl","LiveUrl","streamUrl","videoUrl","/api/","player"]:
+              for m in list(re.finditer(re.escape(k),h))[:3]: print("CTX",k,"|",h[max(0,m.start()-160):m.start()+160].replace("\n"," "))
+          for m in sorted(set(re.findall(r'<script[^>]+src="([^"]+)"',h)))[:25]: print("JS",m)
           PY
