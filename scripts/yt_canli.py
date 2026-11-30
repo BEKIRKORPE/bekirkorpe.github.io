@@ -69,9 +69,9 @@ def main():
     except Exception:
         onb = {}
     yeni = s
-    # Butun YouTube canli yayin satirlari: &v= yoksa eklenir, varsa guncellenir.
+    # Butun YouTube canli yayin satirlari: &v= yoksa eklenir, varsa guncellenir. Sonraki ekler (&oncelik=1) korunur.
     acik = "\n".join(l for l in s.splitlines() if not l.startswith("#"))   # gizli (#KAPALI) kanallar aranmaz
-    for tam, cid, eski in set(re.findall(r"(youtube\.com/embed/live_stream\?channel=(UC[A-Za-z0-9_-]{22})(?:&v=([A-Za-z0-9_-]{11}))?)(?![A-Za-z0-9_&=-])", acik)):
+    for tam, cid, eski in set(re.findall(r"(youtube\.com/embed/live_stream\?channel=(UC[A-Za-z0-9_-]{22})(?:&v=([A-Za-z0-9_-]{11}))?)(?![A-Za-z0-9_-])", acik)):
         if eski and hala_iyi(eski):
             print("AYNI", cid, eski)
             continue
@@ -86,7 +86,7 @@ def main():
             onb[cid] = int(time.time())
             print("CANLI YOK", cid)   # eski kimlik silinir, uygulama kanalin kendi sectigi yayini acar
         if hedef != tam:
-            yeni = re.sub(re.escape(tam) + r"(?![A-Za-z0-9_&=-])", hedef, yeni)
+            yeni = re.sub(re.escape(tam) + r"(?![A-Za-z0-9_-])", hedef, yeni)
             print("GUNCELLENDI", cid, eski, "->", vid)
     if yeni != s:
         open(M3U, "w", encoding="utf-8").write(yeni)
