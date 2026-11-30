@@ -1,6 +1,10 @@
 #EXTM3U
 # KorpeSoft Canlı TV ek kanal listesi — sadece kanalların kendi resmî yayın sunucuları, ücretsiz yayınlar
 # Aynı tvg-id'li kanal diğer listelerle birleşir; buradaki adresler önce denenir. Çalışmayan adres uygulamada kendiliğinden gizlenir.
+# YOUTUBE YEDEĞİ (güncelleme gerekmez): kanalın resmî YouTube canlı yayını, kanalla AYNI tvg-id ve adla şöyle eklenir:
+#   #EXTINF:-1 tvg-id="Kanal.tr" group-title="Haber",Kanal Adı   +   https://www.youtube.com/embed/live_stream?channel=UC...
+# Kanalın adresleri açılmazsa uygulama YouTube'dan açar; sadece YouTube satırı olan kanal doğrudan YouTube'dan açılır.
+# Türkiye'de açık doğru yayının kimliğini (&v=) robot 2 saatte bir kendisi ekler/günceller (scripts/yt_canli.py).
 # ---- Ulusal ----
 #EXTINF:-1 tvg-id="TRT1.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png" group-title="Ulusal",TRT 1
 https://tv-trt1.medya.trt.com.tr/master.m3u8
@@ -97,16 +101,24 @@ https://www.youtube.com/embed/live_stream?channel=UCV6zcRug6Hqp1UX_FdyUeBg&v=6N8
 #YEDEK|https://demiroren-live.daioncdn.net/cnnturk/cnnturk.m3u8
 #EXTINF:-1 tvg-id="TRTHaber.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png" group-title="Haber",TRT Haber
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTHaber.tr" group-title="Haber",TRT Haber
+https://www.youtube.com/embed/live_stream?channel=UCBgTP2LOFVPmq15W-RH-WXA&v=wQyRme4Sans
 #EXTINF:-1 tvg-id="AHaber.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png" group-title="Haber",A Haber
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
+#EXTINF:-1 tvg-id="AHaber.tr" group-title="Haber",A Haber
+https://www.youtube.com/embed/live_stream?channel=UCKQhfw-lzz0uKnE1fY1PsAA&v=VGXOgMifvpk
 #EXTINF:-1 tvg-id="NTV.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png" group-title="Haber",NTV
 https://dogus-live.daioncdn.net/ntv/ntv.m3u8
 #EXTINF:-1 tvg-id="NTV.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png" group-title="Haber",NTV
 https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
+#EXTINF:-1 tvg-id="NTV.tr" group-title="Haber",NTV
+https://www.youtube.com/embed/live_stream?channel=UC9TDTjbOjFB9jADmPhSAPsw&v=pqq5c6k70kk
 #EXTINF:-1 tvg-id="HaberturkTV.tr" tvg-logo="https://i.imgur.com/6Tw3rUp.png" group-title="Haber",Habertürk TV
 https://ciner.daioncdn.net/haberturktv/haberturktv.m3u8?app=c98ab0b0-50cc-495b-bb37-778e91f5ff5b&ce=3
 #EXTINF:-1 tvg-id="HaberturkTV.tr" tvg-logo="https://i.imgur.com/6Tw3rUp.png" group-title="Haber",Habertürk TV
 https://ciner-live.daioncdn.net/haberturktv/haberturktv.m3u8
+#EXTINF:-1 tvg-id="HaberturkTV.tr" group-title="Haber",Habertürk TV
+https://www.youtube.com/embed/live_stream?channel=UCn6dNfiRE_Xunu7iMyvD7AA&v=RNVNlJSUFoE
 #EXTINF:-1 tvg-id="HalkTV.tr" tvg-logo="https://i.imgur.com/xM0HA30.png" group-title="Haber",Halk TV
 https://halktv-live.daioncdn.net/halktv/halktv.m3u8
 #EXTINF:-1 tvg-id="TV100.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/0/0f/TV100_logo.png/960px-TV100_logo.png" group-title="Haber",TV100
@@ -121,6 +133,8 @@ https://tv100-live.daioncdn.net/tv100/tv100_1080p.m3u8
 https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
 #EXTINF:-1 tvg-id="24TV.tr" tvg-logo="https://i.imgur.com/8FO41es.png" group-title="Haber",24 TV
 https://mn-nl.mncdn.com/kanal24/smil:kanal24.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="24TV.tr" group-title="Haber",24 TV
+https://www.youtube.com/embed/live_stream?channel=UCN7VYCsI4Lx1-J4_BtjoWUA&v=6B-nPOdP720
 #EXTINF:-1 tvg-id="TGRTHaber.tr" tvg-logo="https://i.imgur.com/PrxwKDw.png" group-title="Haber",TGRT Haber
 https://canli.tgrthaber.com/tgrt.m3u8
 #EXTINF:-1 tvg-id="TVNET.tr" tvg-logo="https://i.imgur.com/mQo8yWQ.png" group-title="Haber",TVNET
@@ -129,6 +143,8 @@ https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8
 https://mn-nl.mncdn.com/tvnet/tvnet/playlist.m3u8
 #EXTINF:-1 tvg-id="TVNET.tr" tvg-logo="https://i.imgur.com/mQo8yWQ.png" group-title="Haber",TVNET
 https://tvnet-live.lg.mncdn.com/tvnet/tvnet/playlist.m3u8
+#EXTINF:-1 tvg-id="TVNET.tr" group-title="Haber",TVNET
+https://www.youtube.com/embed/live_stream?channel=UC8rh34IlJTN0lDZlTwzWzjg&v=q7U7ge9x-c8
 #EXTINF:-1 tvg-id="Tele1.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png" group-title="Haber",Tele1
 https://tele1-live.ercdn.net/tele1/tele1.m3u8?app=web
 #EXTINF:-1 tvg-id="Tele1.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png" group-title="Haber",Tele1
@@ -143,10 +159,16 @@ https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8
 https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8
 #EXTINF:-1 tvg-id="BloombergHT.tr" tvg-logo="https://i.imgur.com/bmkXfIE.png" group-title="Haber",Bloomberg HT
 https://ciner-live.daioncdn.net/bloomberght/bloomberght.m3u8
+#EXTINF:-1 tvg-id="BloombergHT.tr" group-title="Haber",Bloomberg HT
+https://www.youtube.com/embed/live_stream?channel=UCApLxl6oYQafxvykuoC2uxQ&v=j7B_zsL11Pw
 #EXTINF:-1 tvg-id="APara.tr" tvg-logo="https://i.imgur.com/GjHnq0c.png" group-title="Haber",A Para
 https://trkvz-live.ercdn.net/aparahd/aparahd.m3u8
+#EXTINF:-1 tvg-id="APara.tr" group-title="Haber",A Para
+https://www.youtube.com/embed/live_stream?channel=UCzrGg6iyRDuUSnO0cQ5oLcA&v=e4aknqwzqPw
 #EXTINF:-1 tvg-id="CNBCe.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/CNBC-e_2025.svg/960px-CNBC-e_2025.svg.png" group-title="Haber",CNBC-e
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
+#EXTINF:-1 tvg-id="CNBCe.tr" group-title="Haber",CNBC-e
+https://www.youtube.com/embed/live_stream?channel=UCaO-M1dXacMwtyg0Pvovk4w&v=aZ3ycSbSYBA
 #EXTINF:-1 tvg-id="GZT.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/GZT_logo.svg/960px-GZT_logo.svg.png" group-title="Haber",GZT
 https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist.m3u8
 #EXTINF:-1 tvg-id="GZT.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/GZT_logo.svg/960px-GZT_logo.svg.png" group-title="Haber",GZT
@@ -166,6 +188,8 @@ https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
 https://trkvz-live.daioncdn.net/aspor/aspor.m3u8
 #EXTINF:-1 tvg-id="ASpor.tr" tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-title="Spor",A Spor
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+#EXTINF:-1 tvg-id="ASpor.tr" group-title="Spor",A Spor
+https://www.youtube.com/embed/live_stream?channel=UCJElRTCNEmLemgirqvsW63Q&v=DwFLd1Mg0eE
 #EXTINF:-1 tvg-id="HTSporTV.tr" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-title="Spor",HT Spor
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 #EXTINF:-1 tvg-id="HTSporTV.tr" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-title="Spor",HT Spor
@@ -234,6 +258,8 @@ https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTWorld.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png" group-title="Yaşam",TRT World
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTWorld.tr" group-title="Yaşam",TRT World
+https://www.youtube.com/embed/live_stream?channel=UC7fWeaHhqgM4Ry-RMpM2YYw&v=inJSphFFhaw
 #EXTINF:-1 tvg-id="TRTGenc.tr" tvg-logo="https://i.imgur.com/fCHQYWS.png" group-title="Yaşam",TRT Genç
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRT2.tr" tvg-logo="https://i.imgur.com/iOCQdyD.png" group-title="Yaşam",TRT 2
