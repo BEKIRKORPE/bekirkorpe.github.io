@@ -1,13 +1,15 @@
 """Canli TV: YouTube canli yayin yedeklerinin video kimligini gunceller.
 
-kanallar.m3u'daki "youtube.com/embed/live_stream?channel=UC...&v=..." satirlari icin kanalin su anki
+kanallar.m3u'daki butun "youtube.com/embed/live_stream?channel=UC..." satirlari icin kanalin su anki
 canli yayinlari bulunur; Turkiye'de acik, baska uygulamada oynatilabilen ve en uzun suredir yayinda olan
-(7/24 ana yayin) secilir, &v= degeri ona yazilir. Sadece &v= tasiyan satirlara dokunulur.
+(7/24 ana yayin) secilir, &v= degeri ona yazilir (yoksa eklenir).
 Uygulama &v= varsa o videoyu acar; yoksa eskisi gibi live_stream (kanalin sectigi yayin).
 """
-import json, re, urllib.request, urllib.parse
+import json, os, re, time, urllib.request, urllib.parse
 
 M3U = "canlitv/kanallar.m3u"
+ONB = "scripts/yt_canli_onbellek.json"   # canli yayini olmayan kanal 6 saatte bir aranir (kota)
+BEKLE = 6 * 3600
 K = json.load(open("canlitv/diziler.json", encoding="utf-8"))["apiKey"]
 
 
@@ -19,6 +21,19 @@ def api(ep, **p):
     except Exception as e:
         print("HATA", ep, e)
         return None
+
+
+def hala_iyi(vid):
+    """Kayitli video hala canli, Turkiye'de acik ve gomulebilir mi? (1 kota birimi; aramaya gerek kalmaz)"""
+    v = api("videos", part="snippet,status,contentDetails", id=vid) or {}
+    for it in v.get("items", []):
+        rr = it["contentDetails"].get("regionRestriction", {})
+        if it["snippet"].get("liveBroadcastContent") != "live":
+            return False
+        if "TR" in rr.get("blocked", []) or ("allowed" in rr and "TR" not in rr["allowed"]):
+            return False
+        return it["status"].get("embeddable", True)
+    return False
 
 
 def en_iyi(cid):
@@ -49,15 +64,33 @@ def en_iyi(cid):
 
 def main():
     s = open(M3U, encoding="utf-8").read()
+    try:
+        onb = json.load(open(ONB, encoding="utf-8"))
+    except Exception:
+        onb = {}
     yeni = s
-    for m in set(re.findall(r"youtube\.com/embed/live_stream\?channel=(UC[A-Za-z0-9_-]{22})&v=([A-Za-z0-9_-]{11})", s)):
-        cid, eski = m
+    # Butun YouTube canli yayin satirlari: &v= yoksa eklenir, varsa guncellenir.
+    acik = "\n".join(l for l in s.splitlines() if not l.startswith("#"))   # gizli (#KAPALI) kanallar aranmaz
+    for tam, cid, eski in set(re.findall(r"(youtube\.com/embed/live_stream\?channel=(UC[A-Za-z0-9_-]{22})(?:&v=([A-Za-z0-9_-]{11}))?)(?![A-Za-z0-9_&=-])", acik)):
+        if eski and hala_iyi(eski):
+            print("AYNI", cid, eski)
+            continue
+        if not eski and time.time() - onb.get(cid, 0) < BEKLE:
+            print("BEKLIYOR", cid)
+            continue
         vid = en_iyi(cid)
-        if vid and vid != eski:
-            yeni = yeni.replace("channel=%s&v=%s" % (cid, eski), "channel=%s&v=%s" % (cid, vid))
+        hedef = "youtube.com/embed/live_stream?channel=%s" % cid + ("&v=%s" % vid if vid else "")
+        if vid:
+            onb.pop(cid, None)
+        else:
+            onb[cid] = int(time.time())
+            print("CANLI YOK", cid)   # eski kimlik silinir, uygulama kanalin kendi sectigi yayini acar
+        if hedef != tam:
+            yeni = re.sub(re.escape(tam) + r"(?![A-Za-z0-9_&=-])", hedef, yeni)
             print("GUNCELLENDI", cid, eski, "->", vid)
     if yeni != s:
         open(M3U, "w", encoding="utf-8").write(yeni)
+    json.dump(onb, open(ONB, "w", encoding="utf-8"), indent=1, sort_keys=True)
 
 
 main()
