@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-11-29 17:15 UTC",
+ "kontrol": "2026-11-30 09:02 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,13 +12,13 @@
    "kapali": 2
   },
   "Rusya": {
-   "acik": 257,
-   "belirsiz": 149,
-   "kapali": 65
+   "acik": 252,
+   "belirsiz": 145,
+   "kapali": 74
   },
   "Kazakistan": {
-   "acik": 10,
-   "belirsiz": 33,
+   "acik": 12,
+   "belirsiz": 31,
    "kapali": 2
   },
   "Türkmenistan": {
@@ -40,6 +40,18 @@
   {
    "ulke": "Özbekistan",
    "ad": "Zo'r TV (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "1HD Music Television (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "2x2 (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "5 minut tishiny (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -79,6 +91,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Bollywood HD (576p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "BRIDGE Classic (576p)"
   },
   {
@@ -88,6 +104,10 @@
   {
    "ulke": "Rusya",
    "ad": "Cartoon Classics (Russia)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Channel 4 (Russia) (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -103,11 +123,19 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Illusion+ (576p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Kavkaz 24 (576p)"
   },
   {
    "ulke": "Rusya",
    "ad": "Kino 24 (720p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Komedia (576p)"
   },
   {
    "ulke": "Rusya",
@@ -131,11 +159,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Mosfilm Gold Collection (576p)"
+   "ad": "Mir Seriala (576p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "Muzhskoy HD (1080p)"
+   "ad": "Mosfilm Gold Collection (576p)"
   },
   {
    "ulke": "Rusya",
@@ -143,15 +171,15 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Nasha Tema (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Nevskiy (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Nizhniy Novgorod 24 (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Nostalgia (Russia) (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Novorossiya TV (1080p) [Geo-blocked]"
   },
   {
    "ulke": "Rusya",
@@ -203,11 +231,19 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Samara-GIS (1080p) [Not 24/7]"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Saphire (1080p)"
   },
   {
    "ulke": "Rusya",
    "ad": "Shanson TV SD (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Shef (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -224,6 +260,10 @@
   {
    "ulke": "Rusya",
    "ad": "Solovyov Live (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "START Air (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -288,10 +328,6 @@
   {
    "ulke": "Rusya",
    "ad": "Volgograd 24 (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Volleyball (1080p)"
   },
   {
    "ulke": "Rusya",
