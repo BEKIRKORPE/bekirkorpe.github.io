@@ -76,8 +76,10 @@ https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
 #EXTINF:-1 tvg-id="EuroD.tr" tvg-logo="https://i.imgur.com/x9kHsXo.png" group-title="Ulusal",Euro D
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
 # ---- Haber ----
-# --- CNN Türk: yayın adresleri Türkiye'den açılmıyor (Bekir, 30 Kas 2026). Kanal resmî YouTube canlı yayınından açılır. Adres yeniden çalışırsa '#YEDEK|' öneki silinir ---
-#EXTINF:-1 tvg-id="CNNTurk.tr" group-title="Haber",CNN Türk
+# --- CNN Türk: yayın adresleri Türkiye'den açılmıyor (Bekir, 30 Kas 2026). Kanal sadece resmî YouTube canlı yayınından açılır. Diğer listelerden (iptv-org) gelen çalışmayan CNN Türk adresleri aşağıdaki 2 gizleme satırıyla kapatıldı (adres yok → robot dokunmaz). Adresler yeniden çalışırsa: gizleme satırlarını ve '#YEDEK|' öneklerini sil, YouTube satırının tvg-id'sini CNNTurk.tr yap ---
+#KAPALI|#EXTINF:-1 tvg-id="CNNTurk.tr" group-title="Haber",CNN Türk
+#KAPALI|#EXTINF:-1 group-title="Haber",CNN Türk
+#EXTINF:-1 tvg-id="CNNTurkYT.tr" group-title="Haber",CNN Türk
 https://www.youtube.com/embed/live_stream?channel=UCV6zcRug6Hqp1UX_FdyUeBg
 #YEDEK|#EXTINF:-1 tvg-id="CNNTurk.tr" group-title="Haber",CNN Türk
 #YEDEK|https://live.duhnet.tv/S2/HLS_LIVE/cnnturknp/playlist.m3u8
