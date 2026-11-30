@@ -76,20 +76,23 @@ https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
 #EXTINF:-1 tvg-id="EuroD.tr" tvg-logo="https://i.imgur.com/x9kHsXo.png" group-title="Ulusal",Euro D
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
 # ---- Haber ----
+# --- CNN Türk: yayın adresleri Türkiye'den açılmıyor (Bekir, 30 Kas 2026). Kanal resmî YouTube canlı yayınından açılır. Adres yeniden çalışırsa '#YEDEK|' öneki silinir ---
 #EXTINF:-1 tvg-id="CNNTurk.tr" group-title="Haber",CNN Türk
-https://live.duhnet.tv/S2/HLS_LIVE/cnnturknp/playlist.m3u8
-#EXTINF:-1 tvg-id="CNNTurk.tr" group-title="Haber",CNN Türk
-https://soledge21.duhnet.tv/S2/HLS_LIVE/cnnturknp/playlist.m3u8
-#EXTINF:-1 tvg-id="CNNTurk.tr" group-title="Haber",CNN Türk
-http://85.117.61.84/cnnturk/index.m3u8
-#EXTINF:-1 tvg-id="CNNTurk.tr" group-title="Haber",CNN Türk
-http://212.224.108.80/S1/HLS_LIVE/cnn_turk/1000/prog_index.m3u8
-#EXTINF:-1 tvg-id="CNNTurk.tr" group-title="Haber",CNN Türk
-https://mn-nl.mncdn.com/blutv_cnnturk/smil:cnnturk_sd.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="CNNTurk.tr" group-title="Haber",CNN Türk
-https://demiroren.daioncdn.net/cnnturk/cnnturk.m3u8?app=cnnturk_web&ce=3
-#EXTINF:-1 tvg-id="CNNTurk.tr" group-title="Haber",CNN Türk
-https://demiroren-live.daioncdn.net/cnnturk/cnnturk.m3u8
+https://www.youtube.com/embed/live_stream?channel=UCV6zcRug6Hqp1UX_FdyUeBg
+#YEDEK|#EXTINF:-1 tvg-id="CNNTurk.tr" group-title="Haber",CNN Türk
+#YEDEK|https://live.duhnet.tv/S2/HLS_LIVE/cnnturknp/playlist.m3u8
+#YEDEK|#EXTINF:-1 tvg-id="CNNTurk.tr" group-title="Haber",CNN Türk
+#YEDEK|https://soledge21.duhnet.tv/S2/HLS_LIVE/cnnturknp/playlist.m3u8
+#YEDEK|#EXTINF:-1 tvg-id="CNNTurk.tr" group-title="Haber",CNN Türk
+#YEDEK|http://85.117.61.84/cnnturk/index.m3u8
+#YEDEK|#EXTINF:-1 tvg-id="CNNTurk.tr" group-title="Haber",CNN Türk
+#YEDEK|http://212.224.108.80/S1/HLS_LIVE/cnn_turk/1000/prog_index.m3u8
+#YEDEK|#EXTINF:-1 tvg-id="CNNTurk.tr" group-title="Haber",CNN Türk
+#YEDEK|https://mn-nl.mncdn.com/blutv_cnnturk/smil:cnnturk_sd.smil/playlist.m3u8
+#YEDEK|#EXTINF:-1 tvg-id="CNNTurk.tr" group-title="Haber",CNN Türk
+#YEDEK|https://demiroren.daioncdn.net/cnnturk/cnnturk.m3u8?app=cnnturk_web&ce=3
+#YEDEK|#EXTINF:-1 tvg-id="CNNTurk.tr" group-title="Haber",CNN Türk
+#YEDEK|https://demiroren-live.daioncdn.net/cnnturk/cnnturk.m3u8
 #EXTINF:-1 tvg-id="TRTHaber.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png" group-title="Haber",TRT Haber
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="AHaber.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png" group-title="Haber",A Haber
@@ -284,8 +287,6 @@ https://www.youtube.com/embed/live_stream?channel=UCndsdUW_oPLqpQJY9J8oIRg
 #KAPALI|https://www.youtube.com/embed/live_stream?channel=UCnwi4koEwXv4A5xTvkiWzWw
 #EXTINF:-1 tvg-id="TGRTHaber.tr" tvg-logo="https://i.imgur.com/PrxwKDw.png" group-title="Haber",TGRT Haber
 https://www.youtube.com/embed/live_stream?channel=UCzgrZ-CndOoylh2_e72nSBQ
-#EXTINF:-1 tvg-id="CNNTurk.tr" group-title="Haber",CNN Türk
-https://www.youtube.com/embed/live_stream?channel=UCV6zcRug6Hqp1UX_FdyUeBg
 # --- GEM kanalları: iptv-org'da resmî olmayan yayınlar, çalışmıyor (Bekir, 11 Kas 2026). Sadece gizleme satırı, adres yok → robot dokunmaz ---
 #KAPALI|#EXTINF:-1 tvg-id="GEM24B.tr@SD" tvg-logo="https://i.imgur.com/8LgdPst.png" group-title="Iran",GEM 24B
 #KAPALI|#EXTINF:-1 tvg-id="GEMBollywood.tr@SD" tvg-logo="https://i.imgur.com/2XASeBk.png" group-title="Iran",GEM Bollywood
