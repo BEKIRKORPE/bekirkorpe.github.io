@@ -17,8 +17,8 @@ jobs:
               try:
                   r=urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=15); b=r.read(n) if n else r.read(); return r.status,b,time.time()-t
               except Exception as e: return str(e)[:50],b"",time.time()-t
-          st,h,dt=get("https://www.atv.com.tr/canli-yayin"); h=h.decode("utf-8","ignore").replace("\\/","/")
-          for k in ["ercdn","daioncdn","turknet","m3u8","liveUrl","LiveUrl","streamUrl","videoUrl","/api/","player"]:
-              for m in list(re.finditer(re.escape(k),h))[:3]: print("CTX",k,"|",h[max(0,m.start()-160):m.start()+160].replace("\n"," "))
-          for m in sorted(set(re.findall(r'<script[^>]+src="([^"]+)"',h)))[:25]: print("JS",m)
+          st,h,dt=get("https://iatv.tmgrup.com.tr/site/v2/j/live-broadcast.js?v=26737"); h=h.decode("utf-8","ignore")
+          print("JSLEN",st,len(h))
+          for k in ["http","m3u8","url","Url","token","ajax","fetch"]:
+              for m in list(re.finditer(re.escape(k),h))[:4]: print("CTX",k,"|",h[max(0,m.start()-120):m.start()+160].replace("\n"," "))
           PY
