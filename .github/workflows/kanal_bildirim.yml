@@ -1,7 +1,7 @@
 name: Kanal bildirimi (Canli TV)
 
 # Her 10 dakikada kullanicilarin "kanal acilmiyor" bildirimlerine bakar. Esik asilinca kanal hemen denenir,
-# yeni adres aranir ve "Kanal bildirimleri" konusuna yazilir (GitHub e-posta gonderir).
+# yeni adres aranir; bulunamazsa resmi YouTube canli yayini yedek eklenir; "Kanal bildirimleri" konusuna yazilir.
 on:
   schedule:
     - cron: "*/10 * * * *"
