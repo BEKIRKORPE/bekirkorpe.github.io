@@ -1,0 +1,39 @@
+name: YouTube canli yayin kimlikleri (Canli TV)
+
+# CNN Turk gibi YouTube'dan acilan kanallarin dogru canli yayin videosu (Turkiye'de acik olan) 2 saatte bir guncellenir.
+# Kanal basina ~101 kota birimi.
+on:
+  schedule:
+    - cron: "41 */2 * * *"
+  workflow_dispatch: {}
+  push:
+    paths:
+      - "scripts/yt_canli.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kanallar
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Canli yayin kimlikleri
+        run: python3 scripts/yt_canli.py
+      - name: Degisiklik varsa kaydet
+        run: |
+          git config user.name "kanal-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add canlitv/kanallar.m3u
+          if git diff --cached --quiet; then echo "Degisiklik yok"; exit 0; fi
+          git commit -m "Canli TV: YouTube canli yayin kimligi guncellendi"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs && git push && exit 0
+            git rebase --abort 2>/dev/null; sleep $((i*5))
+          done
+          exit 1
