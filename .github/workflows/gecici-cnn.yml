@@ -17,10 +17,9 @@ jobs:
               try:
                   r=urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=20); return r.status, r.read().decode("utf-8","ignore")
               except Exception as e: return getattr(e,"code",str(e)[:80]), ""
-          for u in ["https://www.cnnturk.com/canli-yayin","https://www.cnnturk.com/action/media/5fd3b8f0f20ac1182c6a8b22","https://www.cnnturk.com/api/cnnvideo/media?id=&_=1"]:
-              st,h=get(u); print("SAYFA",st,len(h),u)
-              for m in sorted(set(re.findall(r'https?:[^"\'\s<>]+\.m3u8[^"\'\s<>]*',h.replace("\\/","/"))))[:10]: print("  M3U8",m)
-              for m in sorted(set(re.findall(r'(?:st=|"token"\s*:\s*")[A-Za-z0-9_-]{10,}',h)))[:5]: print("  TOKEN",m)
-              for m in sorted(set(re.findall(r'/action/media/[0-9a-f]{24}|data-media-id="[^"]+"|mediaId["\']?\s*[:=]\s*["\'][^"\']+',h)))[:5]: print("  MEDIA",m)
+          st,h=get("https://www.cnnturk.com/canli-yayin"); h=h.replace("\\/","/")
+          for k in ["duhnet","token","Token","st=","secure","/api/","dvr","streamUrl","hls"]:
+              for m in list(re.finditer(re.escape(k),h))[:4]: print("CTX",k,"|",h[max(0,m.start()-150):m.start()+150].replace("\n"," "))
+          for m in sorted(set(re.findall(r'<script[^>]+src="([^"]+)"',h)))[:30]: print("JS",m)
           PY
           python3 /tmp/d.py
