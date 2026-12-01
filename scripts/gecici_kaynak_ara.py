@@ -18,9 +18,14 @@ for s in srcs:
         r=api('channels',part='id',forUsername=s[5:])
         for i in r.get('items',[]): mevcut.add(i['id'])
 print('MEVCUT',len(mevcut))
-Q={'cizgi':['çizgi film resmi kanal','Türkçe çizgi film official','Rafadan Tayfa','Pepee','Kukuli','Niloya','Maşa ile Koca Ayı Türkçe','Peppa Pig Türkçe resmi','Paw Patrol Türkçe','Bluey Türkçe','Kral Şakir','Cocomelon Türkçe','Elif ve Arkadaşları','Leliko','Şirinler Türkçe','Mucize Uğur Böceği Türkçe','Caillou Türkçe','Pororo Türkçe','Robocar Poli Türkçe','Tom ve Jerry Türkçe'],
- 'film':['Türk filmi tek parça resmi kanal','yerli film full izle resmi','Türk komedi filmi full HD','yeşilçam filmleri resmi kanal'],
- 'spor':['maç özetleri resmi','Trendyol 1. Lig özet','Eredivisie highlights official','Saudi Pro League official','CBS Sports Golazo']}
+Q={'cizgi':['Aslan çizgi film','Akıllı Tavşan Momo','Pırıl çizgi film','Limon ile Zeytin','Ege ile Gaga','Köstebekgiller','Kare çizgi film','Canım Kardeşim çizgi film','Hapşuu','Nane ile Limon','Tospik','Keloğlan çizgi film'],'spor':['Sultanlar Ligi','Basketbol Süper Ligi resmi']}
+DET=['UCUd3o920A_ijCRaTRRg8LSg','UCnxaRJH-_XnAzI7u_Syg7Cg','UC-wym_LQCcF_wENbh6x18MQ','UCmw7e_6j2TSWCKeaZALjyuA','UCkGm7NbzoYAKsGyfSCyFYMQ','UCQ-aQK4lA3N1qQrwDWRC9qw','UCqXAWrjSgLb0EPa_icPt-pw','UCXXUp-0D44cb7dH6yGbNZeA']
+r=api('channels',part='snippet,statistics,contentDetails',id=','.join(DET))
+for c in r.get('items',[]):
+    print('DETAY',c['id'],c['snippet']['title'],c['snippet'].get('publishedAt'),'|',c['snippet'].get('description','')[:600].replace('\n',' '))
+    up=c['contentDetails']['relatedPlaylists']['uploads']
+    pl=api('playlistItems',part='snippet',playlistId=up,maxResults=6)
+    for v in pl.get('items',[]): print('   VID',v['snippet']['publishedAt'][:10],v['snippet']['title'])
 for tur,qs in Q.items():
     goruldu={}
     for q in qs:
