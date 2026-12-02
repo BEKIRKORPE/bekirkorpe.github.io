@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-01 07:20 UTC",
+ "kontrol": "2026-12-02 06:13 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,13 +12,13 @@
    "kapali": 25
   },
   "Rusya": {
-   "acik": 202,
-   "belirsiz": 166,
-   "kapali": 103
+   "acik": 207,
+   "belirsiz": 164,
+   "kapali": 87
   },
   "Kazakistan": {
-   "acik": 11,
-   "belirsiz": 31,
+   "acik": 10,
+   "belirsiz": 32,
    "kapali": 3
   },
   "Türkmenistan": {
@@ -167,23 +167,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Arktika 24 (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Arsenal (576p)"
   },
   {
    "ulke": "Rusya",
    "ad": "Auto Plus (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Balabol (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Bashkortostan 24 (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -219,6 +207,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Detvora+ (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Drive (576i)"
   },
   {
@@ -235,6 +227,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "FON TV (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Gulli Girl (720p)"
   },
   {
@@ -244,10 +240,6 @@
   {
    "ulke": "Rusya",
    "ad": "Indiyskoye Kino (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Kavkaz 24 (576p)"
   },
   {
    "ulke": "Rusya",
@@ -283,10 +275,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Live Music Channel HD (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Millet (720p)"
   },
   {
@@ -311,15 +299,11 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Muzhskoy HD (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Muzyka Pervogo (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Nash Kinopokaz HD (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Nasha Tema (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -331,19 +315,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Nizhniy Novgorod 24 (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Nostalgia (Russia) (576p)"
   },
   {
    "ulke": "Rusya",
    "ad": "NTV Style (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "NTV Vitrina (720p)"
   },
   {
    "ulke": "Rusya",
@@ -383,27 +359,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Russian Extreme Ultra (1440p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Ryzhiy (576i)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Samara 24 (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Saphire (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Shanson TV SD (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Sibir 24 (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -439,10 +395,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "TV 21 International (576p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "TV Centr International (576p)"
   },
   {
@@ -451,19 +403,43 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Ural 24 (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "V gostyakh u skazki (1080p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "Vera 24"
+   "ad": "Velvet. European Movies (1080p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "viju Explore (576p)"
+   "ad": "Velvet. Golden Collection (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Velvet. Mentovskiye Serialy (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Velvet. Scary (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Velvet. Series Hits (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Velvet. Sovetskoe Kino (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Velvet. Svaty (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Velvet. World Series (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Vera 24"
   },
   {
    "ulke": "Rusya",
@@ -475,39 +451,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "viju TV1000 (576p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "viju TV1000 action (1080p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "viju TV1000 novella HD (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "viju TV1000 romantica HD (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "viju TV1000 russkoe (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "viju+ Comedy HD (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "viju+ Megahit HD (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "viju+ Premiere HD (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "viju+ Serial HD (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -519,23 +467,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Volgograd 24 (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Volleyball (1080p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "Vostok 24 (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Zagorodnaya Zhizn (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Zapad 24 (1080p)"
   },
   {
    "ulke": "Rusya",
