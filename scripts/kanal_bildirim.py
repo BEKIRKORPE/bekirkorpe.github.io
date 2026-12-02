@@ -157,6 +157,67 @@ def youtube_yedek(tid, ad):
     return None
 
 
+# --- 2.12.26 (Bekir: "robot yurt dışından açık görüyor ama Türkiye'de açılmıyor; güncelleme yapmadan çözülsün") ---
+# Türkiye'deki telefonlar eşik kadar bildirirse ama robot (yurt dışından) kanalı "açık" görürse robotun testine güvenilmez:
+# kanalın yeni olası adresleri (iptv-org + aynı sunucu ailesindeki tahminler) denenir, çalışanlar kanalın ALTINA yedek
+# olarak eklenir. Uygulama ilk adres açılmazsa sıradakini dener; böylece Türkiye'de açılan adres bulunursa kanal güncellemesiz düzelir.
+TR_YEDEK_MAX = 2
+TR_ADRES_TAVAN = 4   # bir kanalda en çok bu kadar adres varsa yenisi eklenmez
+
+
+def tr_sorunlu_mu(t):
+    """Eşik Türkiye'den gelen telefonlarla aşıldı mı? (saf mantık, test edilebilir)"""
+    pop = populer_mi(t["kanal"], t.get("ad") or "")
+    return (pop and t.get("tr30", 0) >= ESIK_POPULER_30DK) or (not pop and t.get("tr24", 0) >= ESIK_KUCUK_GUN)
+
+
+def tr_yedek_adres(tid, ad, dene=None, iptv=None, tahmin=None):
+    """Kanala çalışan yedek adresler ekler (en çok TR_YEDEK_MAX). Dönüş: eklenen adreslerin listesi."""
+    dene = dene or KK.dene
+    satirlar = open(KK.M3U, encoding="utf-8").read().split("\n")
+    bit = next((i for i, l in enumerate(satirlar) if l.startswith("# --- Dünya: kapalı")), len(satirlar))
+    tidk = (tid or "").lower().split("@")[0]
+    idx, mevcut = [], set()
+    for i in range(bit):
+        l = satirlar[i]
+        if l.startswith("#KAPALI|"):
+            l = l[len("#KAPALI|"):]
+        if l.startswith("#EXTINF"):
+            t = (re.search(r'tvg-id="([^"]*)"', l) or [None, ""])[1].lower().split("@")[0]
+            if (tidk and t == tidk) or (not tidk and sade(l.rsplit(",", 1)[-1]) == sade(ad)):
+                idx.append(i)
+                if i + 1 < len(satirlar):
+                    mevcut.add(satirlar[i + 1].replace("#KAPALI|", "").strip())
+    if not idx or len(mevcut) >= TR_ADRES_TAVAN:
+        return []   # kanalın zaten yeterince adresi var; liste şişmesin
+    adaylar = []
+    for u in (iptv() if iptv else KK.iptv_org()).get(tidk, []):
+        adaylar.append(u)
+    for u in list(mevcut):
+        if "youtube.com/" not in u:
+            adaylar.extend((tahmin or KK.tahminler)(u))
+    yeni = []
+    for u in adaylar:
+        if u in mevcut or u in yeni or len(yeni) >= TR_YEDEK_MAX:
+            continue
+        try:
+            durum = dene(u)[0]
+        except Exception:
+            continue
+        if durum == "ok":
+            yeni.append(u)
+    if not yeni:
+        return []
+    ilk = satirlar[idx[0]].replace("#KAPALI|", "")
+    ekle = []
+    for u in yeni:
+        ekle += [ilk, u]
+    satirlar[idx[-1] + 2:idx[-1] + 2] = ekle
+    open(KK.M3U, "w", encoding="utf-8").write("\n".join(satirlar))
+    print("Türkiye için yedek adres eklendi:", ad, yeni, flush=True)
+    return yeni
+
+
 def main():
     try:
         satirlar = ozet_al()
@@ -198,6 +259,16 @@ def main():
             govde += "  - Robot: yurt dışından denenemedi (Türkiye'ye özel adres). Kullanıcılar açamıyorsa adres değişmiş olabilir; Claude'a yeni adres bulmasını söyle.\n"
         else:
             govde += "  - Robot: **bütün adresler kapalı**, resmî sunucuda yeni adres bulunamadı. Claude'a söyle, yeni adres bulunsun.\n"
+        if (o is None or o["durum"] != "yenilendi") and tr_sorunlu_mu(t):
+            try:
+                ek = tr_yedek_adres(t["kanal"], t["ad"] or "")
+            except Exception as e:
+                ek = []
+                print("Türkiye yedek adresi aranamadı:", e, flush=True)
+            if ek:
+                govde += "  - Robot: Türkiye'den bildirim geldiği için **yedek adres(ler) eklendi** (uygulama ilk adres açılmazsa bunları dener): " + ", ".join(ek) + "\n"
+            elif o is not None and o["durum"] == "acik":
+                govde += "  - Robot: yurt dışından açık görünüyor, Türkiye'den bildirim çok; **yeni yedek adres bulunamadı**. Claude'a söyle, elle bakılsın.\n"
         if o is None or o["durum"] != "yenilendi":
             try:
                 yt = youtube_yedek(t["kanal"], t["ad"] or "")
