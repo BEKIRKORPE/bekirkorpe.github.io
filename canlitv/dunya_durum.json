@@ -1,9 +1,9 @@
 {
- "kontrol": "2026-12-02 06:13 UTC",
+ "kontrol": "2026-12-03 07:46 UTC",
  "ulkeler": {
   "Azerbaycan": {
-   "acik": 4,
-   "belirsiz": 3,
+   "acik": 6,
+   "belirsiz": 1,
    "kapali": 0
   },
   "Özbekistan": {
@@ -12,14 +12,14 @@
    "kapali": 25
   },
   "Rusya": {
-   "acik": 207,
-   "belirsiz": 164,
-   "kapali": 87
+   "acik": 206,
+   "belirsiz": 189,
+   "kapali": 63
   },
   "Kazakistan": {
    "acik": 10,
-   "belirsiz": 32,
-   "kapali": 3
+   "belirsiz": 33,
+   "kapali": 2
   },
   "Türkmenistan": {
    "acik": 8,
@@ -28,8 +28,8 @@
   },
   "Kırgızistan": {
    "acik": 1,
-   "belirsiz": 3,
-   "kapali": 4
+   "belirsiz": 6,
+   "kapali": 1
   }
  },
  "kapali": [
@@ -151,19 +151,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "15+ Music (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "555 (720p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Afontovo"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "alpha Cinema (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -207,10 +195,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Detvora+ (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Drive (576i)"
   },
   {
@@ -243,10 +227,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Kino 24 (720p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "KinoHit (1080p)"
   },
   {
@@ -263,19 +243,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "KVN TV (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Legendarnyy 24"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "LenTV24"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Millet (720p)"
   },
   {
    "ulke": "Rusya",
@@ -299,19 +267,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Muzhskoy HD (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Muzyka Pervogo (1080p)"
   },
   {
    "ulke": "Rusya",
    "ad": "Nashe Novoe Kino (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Nevskiy (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -327,15 +287,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Okko Futbol (576p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Patriot (720p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Perviy Krymskiy (720p)"
   },
   {
    "ulke": "Rusya",
@@ -344,6 +296,10 @@
   {
    "ulke": "Rusya",
    "ad": "Pes (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Radio Mir (720p)"
   },
   {
    "ulke": "Rusya",
@@ -363,7 +319,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Simferopol 24"
+   "ad": "Skoraya pomoshch (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -399,51 +355,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "TVK (Russia) (576p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "V gostyakh u skazki (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Velvet. European Movies (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Velvet. Golden Collection (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Velvet. Mentovskiye Serialy (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Velvet. Scary (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Velvet. Series Hits (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Velvet. Sovetskoe Kino (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Velvet. Svaty (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Velvet. World Series (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Vera 24"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "viju History (576p)"
   },
   {
    "ulke": "Rusya",
@@ -463,14 +375,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Vital Drive"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Volleyball (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Zagorodnaya Zhizn (1080p)"
   },
   {
@@ -483,10 +387,6 @@
   },
   {
    "ulke": "Kazakistan",
-   "ad": "MTRK (576p)"
-  },
-  {
-   "ulke": "Kazakistan",
    "ad": "Qazaqstan International (1080p)"
   },
   {
@@ -495,19 +395,7 @@
   },
   {
    "ulke": "Kırgızistan",
-   "ad": "Next TV (1080p) [Not 24/7]"
-  },
-  {
-   "ulke": "Kırgızistan",
-   "ad": "Osh Pirim (1080p) [Not 24/7]"
-  },
-  {
-   "ulke": "Kırgızistan",
    "ad": "RTG int."
-  },
-  {
-   "ulke": "Kırgızistan",
-   "ad": "TV15 (1080p) [Not 24/7]"
   }
  ]
 }

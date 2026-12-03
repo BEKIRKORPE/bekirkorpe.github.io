@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-02 06:11 UTC",
+ "kontrol": "2026-12-03 07:43 UTC",
  "sayi": {
   "acik": 53,
   "belirsiz": 6,
@@ -58,14 +58,14 @@
     },
     {
      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8",
-     "durum": "belirsiz",
-     "neden": "zaman aşımı (yurt dışından denendi, Türkiye'de açık olabilir)",
+     "durum": "ok",
+     "neden": "200",
      "kapali_sayi": 0
     },
     {
      "url": "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8",
-     "durum": "ok",
-     "neden": "200",
+     "durum": "belirsiz",
+     "neden": "zaman aşımı (yurt dışından denendi, Türkiye'de açık olabilir)",
      "kapali_sayi": 0
     }
    ],
@@ -296,12 +296,12 @@
   {
    "ad": "360",
    "id": "360.tr",
-   "durum": "acik",
+   "durum": "belirsiz",
    "adres": [
     {
      "url": "https://turkmedya-live.ercdn.net/tv360/tv360.m3u8",
-     "durum": "ok",
-     "neden": "200",
+     "durum": "belirsiz",
+     "neden": "404 (yurt dışından denendi, Türkiye'de açık olabilir)",
      "kapali_sayi": 0
     }
    ],
@@ -333,9 +333,15 @@
    "durum": "acik",
    "adres": [
     {
-     "url": "https://turkmedya-live.ercdn.net/tv4/tv4.m3u8",
+     "url": "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_1080p3000000kbps/index.m3u8",
      "durum": "ok",
      "neden": "200",
+     "kapali_sayi": 0
+    },
+    {
+     "url": "https://turkmedya-live.ercdn.net/tv4/tv4.m3u8",
+     "durum": "belirsiz",
+     "neden": "404 (yurt dışından denendi, Türkiye'de açık olabilir)",
      "kapali_sayi": 0
     }
    ],
@@ -458,13 +464,13 @@
      "url": "https://tv100-live.daioncdn.net/tv100/tv100.m3u8",
      "durum": "kapali",
      "neden": "[Errno -2] Name or service not known",
-     "kapali_sayi": 56
+     "kapali_sayi": 57
     },
     {
      "url": "https://tv100-live.daioncdn.net/tv100/tv100_1080p.m3u8",
      "durum": "kapali",
      "neden": "[Errno -2] Name or service not known",
-     "kapali_sayi": 56
+     "kapali_sayi": 57
     }
    ],
    "yeni": null
@@ -472,12 +478,12 @@
   {
    "ad": "24 TV",
    "id": "24tv.tr",
-   "durum": "acik",
+   "durum": "belirsiz",
    "adres": [
     {
      "url": "https://turkmedya-live.ercdn.net/tv24/tv24.m3u8",
-     "durum": "ok",
-     "neden": "200",
+     "durum": "belirsiz",
+     "neden": "404 (yurt dışından denendi, Türkiye'de açık olabilir)",
      "kapali_sayi": 0
     },
     {
@@ -558,7 +564,7 @@
      "url": "https://akittv-live.ercdn.net/akittv/akittv.m3u8",
      "durum": "kapali",
      "neden": "[Errno -2] Name or service not known",
-     "kapali_sayi": 56
+     "kapali_sayi": 57
     }
    ],
    "yeni": null
@@ -748,12 +754,12 @@
   {
    "ad": "TRT Çocuk",
    "id": "trtcocuk.tr",
-   "durum": "belirsiz",
+   "durum": "acik",
    "adres": [
     {
      "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
-     "durum": "belirsiz",
-     "neden": "403 (yurt dışına kapalı olabilir)",
+     "durum": "ok",
+     "neden": "200",
      "kapali_sayi": 0
     }
    ],
@@ -918,7 +924,7 @@
      "url": "https://stream8.cinerama.uz/1208/tracks-v1a1/mono.m3u8",
      "durum": "kapali",
      "neden": "alt liste: 404",
-     "kapali_sayi": 2
+     "kapali_sayi": 3
     }
    ],
    "yeni": null
@@ -992,7 +998,7 @@
      "url": "https://npserver1.ibb.gov.tr/webtv/webtv_wowza1/playlist.m3u8",
      "durum": "kapali",
      "neden": "zaman aşımı",
-     "kapali_sayi": 56
+     "kapali_sayi": 57
     }
    ],
    "yeni": null
@@ -1070,12 +1076,12 @@
   {
    "ad": "TRT Genç",
    "id": "trtgenc.tr",
-   "durum": "belirsiz",
+   "durum": "acik",
    "adres": [
     {
      "url": "https://tv-trtgenc.medya.trt.com.tr/master.m3u8",
-     "durum": "belirsiz",
-     "neden": "403 (yurt dışına kapalı olabilir)",
+     "durum": "ok",
+     "neden": "200",
      "kapali_sayi": 0
     }
    ],
@@ -1104,7 +1110,7 @@
      "url": "https://canli.tgrteu.com/tgrteu.m3u8",
      "durum": "kapali",
      "neden": "[Errno -2] Name or service not known",
-     "kapali_sayi": 56
+     "kapali_sayi": 57
     }
    ],
    "yeni": null
@@ -1132,13 +1138,13 @@
      "url": "https://win1.yayin.com.tr/bursatv/bursatv/playlist.m3u8",
      "durum": "kapali",
      "neden": "[Errno -5] No address associated with hostname",
-     "kapali_sayi": 56
+     "kapali_sayi": 57
     },
     {
      "url": "https://cdn-bursatv.yayin.com.tr/bursatv/bursatv/playlist.m3u8",
      "durum": "kapali",
      "neden": "[Errno 111] Connection refused",
-     "kapali_sayi": 56
+     "kapali_sayi": 57
     }
    ],
    "yeni": null
@@ -1166,7 +1172,7 @@
      "url": "https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8",
      "durum": "kapali",
      "neden": "[Errno -5] No address associated with hostname",
-     "kapali_sayi": 2
+     "kapali_sayi": 3
     }
    ],
    "yeni": null
@@ -1208,7 +1214,7 @@
      "url": "https://live.artidijitalmedya.com/artidijital_dehatv/dehatv/playlist.m3u8",
      "durum": "kapali",
      "neden": "404",
-     "kapali_sayi": 56
+     "kapali_sayi": 57
     }
    ],
    "yeni": null
@@ -1222,7 +1228,7 @@
      "url": "https://live.artidijitalmedya.com/artidijital_noratv/noratv/playlist.m3u8",
      "durum": "kapali",
      "neden": "404",
-     "kapali_sayi": 56
+     "kapali_sayi": 57
     }
    ],
    "yeni": null
@@ -1250,13 +1256,13 @@
      "url": "https://edge1.socialsmart.tv/kardelentv/bant1/playlist.m3u8",
      "durum": "kapali",
      "neden": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, c",
-     "kapali_sayi": 56
+     "kapali_sayi": 57
     },
     {
      "url": "http://edge1.socialsmart.tv/kardelentv/bant1/playlist.m3u8",
      "durum": "kapali",
      "neden": "alt liste: [Errno 104] Connection reset by peer",
-     "kapali_sayi": 42
+     "kapali_sayi": 43
     }
    ],
    "yeni": null
@@ -1270,13 +1276,13 @@
      "url": "https://edge1.socialsmart.tv/goncatv/bant1/playlist.m3u8",
      "durum": "kapali",
      "neden": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, c",
-     "kapali_sayi": 56
+     "kapali_sayi": 57
     },
     {
      "url": "http://edge1.socialsmart.tv/goncatv/bant1/playlist.m3u8",
      "durum": "kapali",
      "neden": "404",
-     "kapali_sayi": 42
+     "kapali_sayi": 43
     }
    ],
    "yeni": null
@@ -1295,8 +1301,8 @@
     {
      "url": "https://tr.socialsmart.tv/suntv/bant1/chunks.m3u8",
      "durum": "kapali",
-     "neden": "[Errno 113] No route to host",
-     "kapali_sayi": 56
+     "neden": "zaman aşımı",
+     "kapali_sayi": 57
     }
    ],
    "yeni": null
