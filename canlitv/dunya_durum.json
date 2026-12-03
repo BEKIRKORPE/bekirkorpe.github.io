@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-03 10:43 UTC",
+ "kontrol": "2026-12-03 19:48 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 6,
@@ -12,13 +12,13 @@
    "kapali": 25
   },
   "Rusya": {
-   "acik": 202,
-   "belirsiz": 188,
+   "acik": 203,
+   "belirsiz": 187,
    "kapali": 68
   },
   "Kazakistan": {
-   "acik": 9,
-   "belirsiz": 34,
+   "acik": 8,
+   "belirsiz": 35,
    "kapali": 2
   },
   "Türkmenistan": {
@@ -28,8 +28,8 @@
   },
   "Kırgızistan": {
    "acik": 1,
-   "belirsiz": 6,
-   "kapali": 1
+   "belirsiz": 7,
+   "kapali": 0
   }
  },
  "kapali": [
@@ -143,11 +143,15 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "6 TV Gorlovka (720p) [Geo-blocked]"
+   "ad": "5 minut tishiny (1080p)"
   },
   {
    "ulke": "Rusya",
    "ad": "555 (720p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "A2 (576p)"
   },
   {
    "ulke": "Rusya",
@@ -267,11 +271,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Muzyka Pervogo (1080p)"
+   "ad": "Muzhskoy HD (1080p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "Nasha Tema (1080p)"
+   "ad": "Muzyka Pervogo (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -308,10 +312,6 @@
   {
    "ulke": "Rusya",
    "ad": "Pes (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Radio Mir (720p)"
   },
   {
    "ulke": "Rusya",
@@ -407,15 +407,11 @@
   },
   {
    "ulke": "Kazakistan",
-   "ad": "Qazaqstan International (1080p)"
+   "ad": "Abai TV (720p)"
   },
   {
    "ulke": "Kazakistan",
-   "ad": "RTG int."
-  },
-  {
-   "ulke": "Kırgızistan",
-   "ad": "RTG int."
+   "ad": "Qazaqstan International (1080p)"
   }
  ]
 }
