@@ -374,6 +374,12 @@ https://operativmm.az/tvs/az/stream9/index.m3u8
 https://stream8.cinerama.uz/1455/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="AzTV.az@SD" group-title="Azerbaijan",Az TV
 http://185.32.44.154/aztv/index.m3u8
+#EXTINF:-1 tvg-id="XezerTV.az@SD" group-title="Azerbaijan",Xəzər TV
+https://xezer.tvstream.az/hls/stream/index.m3u8
+#EXTINF:-1 tvg-id="XezerTV.az@SD" group-title="Azerbaijan",Xəzər TV
+https://xezer.tvstream.az/hls/stream/main_stream.m3u8
+#EXTINF:-1 tvg-id="SpaceTV.az@SD" group-title="Azerbaijan",Space TV
+https://operativmm.az/tvs/space/stream8/index.m3u8
 # --- Toplu ek yedek adresler: Free-TV/IPTV + iptv-org (3 Ara 2026). Kanal başına en çok 7 adres; imzalı/süreli adresler eklenmedi ---
 #EXTINF:-1 tvg-id="Kanal7.tr" group-title="Ulusal",Kanal 7
 https://kanal7.blutv.com/blutv_kanal7_live/live.m3u8
