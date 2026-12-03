@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-03 19:54 UTC",
+ "kontrol": "2026-12-03 20:05 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 6,
@@ -12,9 +12,9 @@
    "kapali": 25
   },
   "Rusya": {
-   "acik": 203,
-   "belirsiz": 188,
-   "kapali": 67
+   "acik": 187,
+   "belirsiz": 207,
+   "kapali": 64
   },
   "Kazakistan": {
    "acik": 10,
@@ -279,10 +279,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Nashe Novoe Kino (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Nostalgia (Russia) (576p)"
   },
   {
@@ -296,10 +292,6 @@
   {
    "ulke": "Rusya",
    "ad": "Patriot (720p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Perviy otdel (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -384,10 +376,6 @@
   {
    "ulke": "Rusya",
    "ad": "viju+ Sport (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Volleyball (1080p)"
   },
   {
    "ulke": "Rusya",
