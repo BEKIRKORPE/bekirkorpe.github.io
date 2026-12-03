@@ -61,6 +61,9 @@ def ayikla(metin):
     for l in metin.splitlines():
         l = l.strip()
         if l.startswith("#EXTINF"):
+            if re.search(r"not 24/7", l, re.I):   # 3 Ara 2026: "7/24 değil" etiketli yayınlar eski kaydı döngüde oynatabiliyor (24 TV)
+                cur = None
+                continue
             tid = (re.search(r'tvg-id="([^"]*)"', l) or [None, ""])[1]
             c = (re.search(r'tvg-country="([^"]*)"', l) or [None, ""])[1].upper()[:2]
             cur = (tid.split("@")[0].lower(), norm(l.rsplit(",", 1)[-1]), c)
@@ -78,6 +81,9 @@ def kendi_kanallar(metin):
         if l.startswith(DUNYA):
             break
         if l.startswith("#EXTINF"):
+            if re.search(r"not 24/7", l, re.I):   # 3 Ara 2026: "7/24 değil" etiketli yayınlar eski kaydı döngüde oynatabiliyor (24 TV)
+                cur = None
+                continue
             tid = (re.search(r'tvg-id="([^"]*)"', l) or [None, ""])[1]
             ad = l.rsplit(",", 1)[-1].strip()
             g = (re.search(r'group-title="([^"]*)"', l) or [None, ""])[1]

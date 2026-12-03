@@ -350,8 +350,6 @@ https://www.youtube.com/embed/live_stream?channel=UCzgrZ-CndOoylh2_e72nSBQ&v=WX2
 # --- Ek yedek adresler: iptv-org/tr.m3u (3 Ara 2026). Kendi adresler önce, YouTube son çare (Bekir) ---
 #EXTINF:-1 tvg-id="HaberturkTV.tr" group-title="Haber",Habertürk TV
 https://tv.ensonhaber.com/haberturk/haberturk.m3u8
-#EXTINF:-1 tvg-id="Kanal24.tr" group-title="Haber",24 TV
-https://tv.ensonhaber.com/tv24/tv24.m3u8
 #EXTINF:-1 tvg-id="BloombergHT.tr" group-title="Haber",Bloomberg HT
 https://mumbai-edge.smartplaytv.in/BloombergHT/index.m3u8
 #EXTINF:-1 tvg-id="TRTWorld.tr" group-title="Yaşam",TRT World
