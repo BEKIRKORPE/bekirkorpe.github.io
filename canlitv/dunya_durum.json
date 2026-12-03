@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-03 19:48 UTC",
+ "kontrol": "2026-12-03 19:54 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 6,
@@ -13,13 +13,13 @@
   },
   "Rusya": {
    "acik": 203,
-   "belirsiz": 187,
-   "kapali": 68
+   "belirsiz": 188,
+   "kapali": 67
   },
   "Kazakistan": {
-   "acik": 8,
-   "belirsiz": 35,
-   "kapali": 2
+   "acik": 10,
+   "belirsiz": 34,
+   "kapali": 1
   },
   "Türkmenistan": {
    "acik": 8,
@@ -140,10 +140,6 @@
   {
    "ulke": "Rusya",
    "ad": "2x2 (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "5 minut tishiny (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -279,11 +275,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Nashe Novoe Kino (1080p)"
+   "ad": "Nasha Tema (1080p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "Nevskiy (1080p)"
+   "ad": "Nashe Novoe Kino (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -292,10 +288,6 @@
   {
    "ulke": "Rusya",
    "ad": "NTV Style (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "NTV Vitrina (720p)"
   },
   {
    "ulke": "Rusya",
@@ -336,6 +328,10 @@
   {
    "ulke": "Rusya",
    "ad": "Skoraya pomoshch (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Smotrim 100% Gorkogo (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -404,10 +400,6 @@
   {
    "ulke": "Rusya",
    "ad": "Zhivaya Planeta (576p)"
-  },
-  {
-   "ulke": "Kazakistan",
-   "ad": "Abai TV (720p)"
   },
   {
    "ulke": "Kazakistan",
