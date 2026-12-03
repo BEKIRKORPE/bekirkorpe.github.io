@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-03 07:46 UTC",
+ "kontrol": "2026-12-03 10:43 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 6,
@@ -12,13 +12,13 @@
    "kapali": 25
   },
   "Rusya": {
-   "acik": 206,
-   "belirsiz": 189,
-   "kapali": 63
+   "acik": 202,
+   "belirsiz": 188,
+   "kapali": 68
   },
   "Kazakistan": {
-   "acik": 10,
-   "belirsiz": 33,
+   "acik": 9,
+   "belirsiz": 34,
    "kapali": 2
   },
   "Türkmenistan": {
@@ -143,10 +143,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "5 minut tishiny (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "6 TV Gorlovka (720p) [Geo-blocked]"
   },
   {
@@ -160,6 +156,10 @@
   {
    "ulke": "Rusya",
    "ad": "Auto Plus (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Balabol (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -271,7 +271,15 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Nasha Tema (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Nashe Novoe Kino (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Nevskiy (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -280,6 +288,10 @@
   {
    "ulke": "Rusya",
    "ad": "NTV Style (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "NTV Vitrina (720p)"
   },
   {
    "ulke": "Rusya",
@@ -316,6 +328,10 @@
   {
    "ulke": "Rusya",
    "ad": "Ryzhiy (576i)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Shef (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -372,6 +388,10 @@
   {
    "ulke": "Rusya",
    "ad": "viju+ Sport (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Volleyball (1080p)"
   },
   {
    "ulke": "Rusya",
