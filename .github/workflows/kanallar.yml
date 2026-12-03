@@ -38,6 +38,10 @@ jobs:
         if: always()
         continue-on-error: true
         run: python3 scripts/dunya_kontrol.py
+      - name: Ek yedek adresler (test edilmis, en cok 7)
+        if: always()
+        continue-on-error: true
+        run: python3 scripts/yedek_ara.py
       - name: Degisiklik varsa kaydet
         if: always()
         run: |
