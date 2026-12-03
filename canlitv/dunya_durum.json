@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-03 20:47 UTC",
+ "kontrol": "2026-12-03 20:52 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 6,
@@ -12,13 +12,13 @@
    "kapali": 25
   },
   "Rusya": {
-   "acik": 185,
-   "belirsiz": 206,
-   "kapali": 67
+   "acik": 207,
+   "belirsiz": 188,
+   "kapali": 63
   },
   "Kazakistan": {
-   "acik": 9,
-   "belirsiz": 35,
+   "acik": 10,
+   "belirsiz": 34,
    "kapali": 1
   },
   "Türkmenistan": {
@@ -163,10 +163,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Balabol (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Bollywood HD (576p)"
   },
   {
@@ -212,10 +208,6 @@
   {
    "ulke": "Rusya",
    "ad": "First Music Channel Russia (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "FON TV (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -271,11 +263,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Muzyka Pervogo (1080p)"
+   "ad": "Muzhskoy HD (1080p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "Nasha Tema (1080p)"
+   "ad": "Muzyka Pervogo (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -292,10 +284,6 @@
   {
    "ulke": "Rusya",
    "ad": "NTV Style (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "NTV Vitrina (720p)"
   },
   {
    "ulke": "Rusya",
@@ -324,10 +312,6 @@
   {
    "ulke": "Rusya",
    "ad": "Ryzhiy (576i)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Shef (1080p)"
   },
   {
    "ulke": "Rusya",
