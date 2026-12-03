@@ -607,3 +607,19 @@ https://str.yodacdn.net/azertv/index.m3u8
 #KAPALI|#EXTINF:-1 tvg-id="ZorTV.uz@SD" tvg-logo="https://i.imgur.com/NuzyhVM.png" group-title="Entertainment;Music",Zo'r TV (576p)
 #KAPALI|https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8
 # --- Dünya: kapalı sonu ---
+#EXTINF:-1 tvg-id="Kanal3.tr" group-title="Yerel",Kanal 3
+https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8
+#EXTINF:-1 tvg-id="Kanal3.tr" group-title="Yerel",Kanal 3
+https://waw2.artiyerelmedya.net/kanal3/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="Kanal3.tr" group-title="Yerel",Kanal 3
+http://stream.taksimbilisim.com:1935/kanal3/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="Kanal3.tr" group-title="Yerel",Kanal 3
+https://live.artidijitalmedya.com/artidijital_kanal3/kanal3guncel/playlist.m3u8
+#EXTINF:-1 tvg-id="Kanal32.tr" group-title="Yerel",Kanal 32
+https://edge1.socialsmart.tv/kanal32/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="Kanal33.tr" group-title="Yerel",Kanal 33
+https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="Kanal34.tr" group-title="Yerel",Kanal 34
+https://vdo.digitalbox.xyz:3266/live/kanal34tvlive.m3u8
+#EXTINF:-1 tvg-id="TRT3.tr" group-title="Spor",TRT 3
+https://tv-trt3.live.trt.com.tr/master.m3u8
