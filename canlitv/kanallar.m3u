@@ -148,10 +148,10 @@ https://mn-nl.mncdn.com/tvnet/tvnet/playlist.m3u8
 https://tvnet-live.lg.mncdn.com/tvnet/tvnet/playlist.m3u8
 #EXTINF:-1 tvg-id="TVNET.tr" group-title="Haber",TVNET
 https://www.youtube.com/embed/live_stream?channel=UC8rh34IlJTN0lDZlTwzWzjg&v=q7U7ge9x-c8
-#KAPALI|#EXTINF:-1 tvg-id="Tele1.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png" group-title="Haber",Tele1
-#KAPALI|https://tele1-live.ercdn.net/tele1/tele1.m3u8?app=web
-#KAPALI|#EXTINF:-1 tvg-id="Tele1.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png" group-title="Haber",Tele1
-#KAPALI|https://tele1-live.ercdn.net/tele1/tele1.m3u8
+#EXTINF:-1 tvg-id="Tele1.tr" tvg-not="Kayyum nedeniyle Tele1 yayın yapılmamaktadır." tvg-logo="https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png" group-title="Haber",Tele1
+https://tele1-live.ercdn.net/tele1/tele1.m3u8?app=web
+#EXTINF:-1 tvg-id="Tele1.tr" tvg-not="Kayyum nedeniyle Tele1 yayın yapılmamaktadır." tvg-logo="https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png" group-title="Haber",Tele1
+https://tele1-live.ercdn.net/tele1/tele1.m3u8
 #KAPALI|#EXTINF:-1 tvg-id="AkitTV.tr" tvg-logo="https://i.imgur.com/oGto929.png" group-title="Haber",Akit TV
 #KAPALI|https://akittv-live.ercdn.net/akittv/akittv.m3u8
 #EXTINF:-1 tvg-id="EkolTV.tr" group-title="Haber",Ekol TV
