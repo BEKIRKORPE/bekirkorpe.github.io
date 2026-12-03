@@ -386,6 +386,9 @@ https://xezer.tvstream.az/hls/stream/main_stream.m3u8
 https://www.xezerxeber.az/stream/index.m3u8
 #EXTINF:-1 tvg-id="XezerTV.az@SD" group-title="Azerbaijan",Xəzər TV
 http://flussonic.izone.az/xezertv/index.m3u8
+#EXTINF:-1 tvg-id="XezerTV.az@SD" group-title="Azerbaijan",Xəzər TV
+#EXTVLCOPT:http-referrer=https://tv.canlitvvolo.com/
+https://yayin2.canlitv.fun/live/xezertv.stream/playlist.m3u8?hash=62d73cfb044b604a7f9b3f95709b5440
 #EXTINF:-1 tvg-id="SpaceTV.az@SD" group-title="Azerbaijan",Space TV
 https://operativmm.az/tvs/space/stream8/index.m3u8
 # --- Toplu ek yedek adresler: Free-TV/IPTV + iptv-org (3 Ara 2026). Kanal başına en çok 7 adres; imzalı/süreli adresler eklenmedi ---
