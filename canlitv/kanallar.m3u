@@ -614,3 +614,24 @@ https://operativmm.az/tvs/az/stream9/index.m3u8
 https://stream8.cinerama.uz/1455/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="AzTV.az@SD" group-title="Azerbaijan",Az TV
 http://185.32.44.154/aztv/index.m3u8
+# --- Toplu ek yedek adresler: Free-TV/IPTV + iptv-org (3 Ara 2026). Kanal başına en çok 7 adres; imzalı/süreli adresler eklenmedi ---
+#EXTINF:-1 tvg-id="Kanal7.tr" group-title="Ulusal",Kanal 7
+https://kanal7.blutv.com/blutv_kanal7_live/live.m3u8
+#EXTINF:-1 tvg-id="BeyazTV.tr" group-title="Ulusal",Beyaz TV
+https://mn-nl.mncdn.com/blutv_beyaztv2/live.m3u8
+#EXTINF:-1 tvg-id="BloombergHT.tr" group-title="Haber",Bloomberg HT
+http://193.123.61.120:3000/kanal/bloomberght
+#EXTINF:-1 tvg-id="TRTSpor.tr" group-title="Spor",TRT Spor
+https://corestream.siteyaptim.live/trt-spor/index.m3u8
+#EXTINF:-1 tvg-id="TRTBelgesel.tr" group-title="Belgesel",TRT Belgesel
+https://tv-trtbelgesel-dai.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTTurk.tr" group-title="Yaşam",TRT Türk
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/trt_turk/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TRTWorld.tr" group-title="Yaşam",TRT World
+https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
+#EXTINF:-1 tvg-id="TRTWorld.tr" group-title="Yaşam",TRT World
+https://fta.ektv.in/live/416/master.m3u8
+#EXTINF:-1 tvg-id="ATVAlanya.tr" group-title="Yerel",ATV Alanya
+http://stream2.taksimbilisim.com:1935/alanyatv/alanyatv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AzTV.az@SD" group-title="Azerbaijan",Az TV
+https://str.yodacdn.net/azertv/index.m3u8
