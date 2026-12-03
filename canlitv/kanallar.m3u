@@ -132,11 +132,9 @@ https://tv.ensonhaber.com/tv100/tv100.m3u8
 https://tv100-live.daioncdn.net/tv100/tv100.m3u8
 #EXTINF:-1 tvg-id="TV100.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/0/0f/TV100_logo.png/960px-TV100_logo.png" group-title="Haber",TV100
 https://tv100-live.daioncdn.net/tv100/tv100_1080p.m3u8
-#EXTINF:-1 tvg-id="24TV.tr" tvg-logo="https://i.imgur.com/8FO41es.png" group-title="Haber",24 TV
+#EXTINF:-1 tvg-id="Kanal24.tr" tvg-logo="https://i.imgur.com/8FO41es.png" group-title="Haber",24 TV
 https://mn-nl.mncdn.com/kanal24/smil:kanal24.smil/playlist.m3u8
-#YEDEK|#EXTINF:-1 tvg-id="24TV.tr" tvg-logo="https://i.imgur.com/8FO41es.png" group-title="Haber",24 TV
-#YEDEK|https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
-#EXTINF:-1 tvg-id="24TV.tr" group-title="Haber",24 TV
+#EXTINF:-1 tvg-id="Kanal24.tr" group-title="Haber",24 TV
 https://www.youtube.com/embed/live_stream?channel=UCN7VYCsI4Lx1-J4_BtjoWUA&v=6B-nPOdP720
 #EXTINF:-1 tvg-id="TGRTHaber.tr" tvg-logo="https://i.imgur.com/PrxwKDw.png" group-title="Haber",TGRT Haber
 https://canli.tgrthaber.com/tgrt.m3u8
@@ -152,6 +150,9 @@ https://www.youtube.com/embed/live_stream?channel=UC8rh34IlJTN0lDZlTwzWzjg&v=q7U
 https://tele1-live.ercdn.net/tele1/tele1.m3u8?app=web
 #EXTINF:-1 tvg-id="Tele1.tr" tvg-not="Kayyum nedeniyle Tele1 yayın yapılmamaktadır." tvg-logo="https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png" group-title="Haber",Tele1
 https://tele1-live.ercdn.net/tele1/tele1.m3u8
+# 24 TV: iptv-org listelerinden gelen 24TV.tr adresleri (tv24.m3u8, "7/24 değil") eski yayını döngüde oynatıyordu. Bu iki satır onları kapatır; kanal artık Kanal24.tr kimliğiyle kendi adreslerimizden açılır (Bekir, 3 Ara 2026).
+#KAPALI|#EXTINF:-1 tvg-id="24TV.tr" group-title="Haber",24 TV
+#KAPALI|https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
 #KAPALI|#EXTINF:-1 tvg-id="AkitTV.tr" tvg-logo="https://i.imgur.com/oGto929.png" group-title="Haber",Akit TV
 #KAPALI|https://akittv-live.ercdn.net/akittv/akittv.m3u8
 #EXTINF:-1 tvg-id="EkolTV.tr" group-title="Haber",Ekol TV
@@ -349,7 +350,7 @@ https://www.youtube.com/embed/live_stream?channel=UCzgrZ-CndOoylh2_e72nSBQ&v=WX2
 # --- Ek yedek adresler: iptv-org/tr.m3u (3 Ara 2026). Kendi adresler önce, YouTube son çare (Bekir) ---
 #EXTINF:-1 tvg-id="HaberturkTV.tr" group-title="Haber",Habertürk TV
 https://tv.ensonhaber.com/haberturk/haberturk.m3u8
-#EXTINF:-1 tvg-id="24TV.tr" group-title="Haber",24 TV
+#EXTINF:-1 tvg-id="Kanal24.tr" group-title="Haber",24 TV
 https://tv.ensonhaber.com/tv24/tv24.m3u8
 #EXTINF:-1 tvg-id="BloombergHT.tr" group-title="Haber",Bloomberg HT
 https://mumbai-edge.smartplaytv.in/BloombergHT/index.m3u8
