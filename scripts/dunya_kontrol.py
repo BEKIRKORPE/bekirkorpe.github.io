@@ -47,7 +47,29 @@ def anahtar(extinf):
     return re.sub(r"[^A-Za-z0-9ÇĞİÖŞÜçğıöşü]", "", re.sub(r"\([^)]*\)", "", ad)).lower()
 
 
+def kesin_kapali(neden):
+    """3.12 (Bekir: "Azeri kanalları tekrar gitti"): yurt dışından (ABD) bakınca bu ülkelerin sunucuları sık sık coğrafi engel yüzünden
+    DNS/bağlantı hatası verir. Sadece sunucunun 'yok' dediği (404/410) ya da yayın listesi olmayan adres kesin kapalı sayılır."""
+    return bool(re.match(r"^(404|410)$", neden.strip())) or "yayın listesi değil" in neden or neden.startswith("alt liste")
+
+
+def kendi_adresler():
+    """canlitv/kanallar.m3u'daki (Dünya bölümü dışı, gizli olmayan) adresler: tvg-id kökü → adresler. Bunlar da denenir."""
+    metin = open(M3U, encoding="utf-8").read()
+    metin = re.sub(re.escape(BAS) + r".*?" + re.escape(SON) + r"\n?", "", metin, flags=re.S)
+    out, ext = {}, None
+    for l in metin.splitlines():
+        if l.startswith("#EXTINF"):
+            ext = l
+        elif l.strip() and not l.startswith("#") and ext:
+            if "youtube.com/" not in l:
+                out.setdefault(anahtar(ext), []).append(l.strip())
+            ext = None
+    return out
+
+
 def main():
+    kendi = kendi_adresler()
     kanallar = {}          # anahtar → {extinf, ulke, urls}
     for kod, ad in ULKELER.items():
         ext = None
@@ -59,6 +81,10 @@ def main():
                 kk = kod + ":" + anahtar(ext)
                 kanallar.setdefault(kk, dict(extinf=ext, ulke=ad, urls=[]))["urls"].append(l)
                 ext = None
+    for kk, v in kanallar.items():   # kendi listemizdeki aynı kanalın adresleri de denenir (yeni eklenen yedekler dahil)
+        for u in kendi.get(kk.split(":", 1)[1], []):
+            if u not in v["urls"]:
+                v["urls"].append(u)
     urls = sorted({u for v in kanallar.values() for u in v["urls"]})
     print(f"{len(kanallar)} kanal, {len(urls)} adres deneniyor", flush=True)
     with ThreadPoolExecutor(24) as ex:
@@ -69,7 +95,7 @@ def main():
         o = ozet.setdefault(v["ulke"], dict(acik=0, belirsiz=0, kapali=0))
         if "ok" in durumlar:
             o["acik"] += 1
-        elif "belirsiz" in durumlar or any("zaman aşımı" in sonuc[u][1] for u in v["urls"]):
+        elif "belirsiz" in durumlar or any("zaman aşımı" in sonuc[u][1] for u in v["urls"]) or not all(kesin_kapali(sonuc[u][1]) for u in v["urls"]):
             o["belirsiz"] += 1
         else:
             o["kapali"] += 1
