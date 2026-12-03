@@ -5,32 +5,18 @@ def api(p,**q):
     q['key']=KEY
     try: return json.load(urllib.request.urlopen('https://www.googleapis.com/youtube/v3/'+p+'?'+urllib.parse.urlencode(q),timeout=30))
     except Exception as e: print('HATA',p,q.get('q'),e); return {}
-mevcut=set()
-srcs=[]
-for k in d['kanallar']: srcs+=k.get('youtube') or []
-for k in f['kanallar']: srcs.append(k['src'])
-for s in srcs:
-    if s.startswith('UC'): mevcut.add(s)
-    elif s.startswith('@'):
-        r=api('channels',part='id',forHandle=s)
-        for i in r.get('items',[]): mevcut.add(i['id'])
-    elif s.startswith('user:'):
-        r=api('channels',part='id',forUsername=s[5:])
-        for i in r.get('items',[]): mevcut.add(i['id'])
-print('MEVCUT',len(mevcut))
-Q={'cizgi':['Rafadan Tayfa resmi','Pepee resmi','Elif ve Arkadaşları','Kukuli resmi','Niloya resmi','Smurfs official','Paw Patrol Türkçe','Peppa Pig Türkçe resmi','Bluey official','Cocomelon Türkçe','Oddbods Türkçe','Robocar Poli Türkçe','Tayo Türkçe','Masha ile Koca Ayı Türkçe','Pororo Türkçe','Caillou Türkçe','Tom ve Jerry Türkçe','Looney Tunes Türkçe','Sonic Türkçe resmi','Wolfoo Türkçe'],
- 'film':['Türk filmi resmi kanal full HD','komedi filmi yerli resmi','Yeşilçam film arşivi resmi','Türk sineması yapım şirketi'],
- 'spor':['Eredivisie','Belgian Pro League','Scottish Premiership official','Trendyol Süper Lig resmi','Basketbol Süper Ligi','EHF EURO','Liga MX oficial']}
-for tur,qs in Q.items():
-    goruldu={}
-    for q in qs:
-        r=api('search',part='snippet',type='channel',q=q,maxResults=10,regionCode='TR')
-        for it in r.get('items',[]):
-            goruldu.setdefault(it['id']['channelId'],q)
-    ids=list(goruldu)
-    for i in range(0,len(ids),50):
-        r=api('channels',part='snippet,statistics',id=','.join(ids[i:i+50]),maxResults=50)
-        for c in sorted(r.get('items',[]),key=lambda c:-int(c['statistics'].get('subscriberCount',0))):
-            s=c['statistics'];sub=int(s.get('subscriberCount',0))
-            if sub<50000: continue
-            print(tur,'|','VAR' if c['id'] in mevcut else 'YENI','|',c['id'],'|',c['snippet']['title'],'|',c['snippet'].get('customUrl'),'|abone',sub,'|video',s.get('videoCount'),'|ulke',c['snippet'].get('country'),'|q:',goruldu[c['id']],'|',c['snippet'].get('description','')[:120].replace('\n',' '))
+C={'robocarpolitv':'UCQ-aQK4lA3N1qQrwDWRC9qw','saran':'UCUd3o920A_ijCRaTRRg8LSg','sugarworkz':'UCXg94u0KA8tZKsB4pZif1Bw','spfl':'UCakRszbIjjGYtFrDPeg5Ieg','ligamx':'UCq8BPLXtFeiSFOvmJrknWGg','ehf':'UC5F7T3y7PF_1A3JvHfgm5rQ','gormiti':'UC16edy3furljwD9--NLhllg'}
+for h in ['@eredivisie','@EredivisieOfficial','@jupilerproleague','@proleague']:
+    r=api('channels',part='snippet,statistics',forHandle=h)
+    for c in r.get('items',[]): print('HANDLE',h,c['id'],c['snippet']['title'],c['statistics'].get('subscriberCount'),c['snippet'].get('country'))
+for ad,cid in C.items():
+    r=api('channels',part='snippet,brandingSettings',id=cid)
+    for c in r.get('items',[]): print('KANAL',ad,'|',c['snippet'].get('description','')[:400].replace('\n',' '))
+    r=api('playlists',part='snippet,contentDetails',channelId=cid,maxResults=25)
+    for l in r.get('items',[]): print('  LISTE',ad,'|',l['snippet']['title'],'|',l['contentDetails']['itemCount'])
+    up='UU'+cid[2:]
+    r=api('playlistItems',part='contentDetails',playlistId=up,maxResults=15)
+    ids=[i['contentDetails']['videoId'] for i in r.get('items',[])]
+    if ids:
+        r=api('videos',part='snippet,contentDetails',id=','.join(ids))
+        for v in r.get('items',[]): print('  VIDEO',ad,'|',v['snippet']['title'][:90],'|',v['contentDetails']['duration'],'|',v['snippet'].get('defaultAudioLanguage'))
