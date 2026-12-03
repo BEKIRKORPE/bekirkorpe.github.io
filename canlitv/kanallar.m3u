@@ -414,13 +414,7 @@ http://stream2.taksimbilisim.com:1935/alanyatv/alanyatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AzTV.az@SD" group-title="Azerbaijan",Az TV
 https://str.yodacdn.net/azertv/index.m3u8
 #EXTINF:-1 tvg-id="Kanal3.tr" group-title="Yerel",Kanal 3
-https://canli.yayinsistemi.com/platform-70c50f9dd3d187b80d2204122c9cafb39c7b5e4d4ba7177f/playlist.m3u8
-#EXTINF:-1 tvg-id="Kanal3.tr" group-title="Yerel",Kanal 3
-https://canli.yayinsistemi.com/platform-70c50f9dd3d187b80d2204122c9cafb39c7b5e4d4ba7177f/master.m3u8
-#EXTINF:-1 tvg-id="Kanal3.tr" group-title="Yerel",Kanal 3
 https://canli.yayinsistemi.com/platform-70c50f9dd3d187b80d2204122c9cafb39c7b5e4d4ba7177f/index.m3u8
-#EXTINF:-1 tvg-id="Kanal3.tr" group-title="Yerel",Kanal 3
-https://canli.yayinsistemi.com/platform-70c50f9dd3d187b80d2204122c9cafb39c7b5e4d4ba7177f/stream.m3u8
 #EXTINF:-1 tvg-id="Kanal3.tr" group-title="Yerel",Kanal 3
 https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8
 #EXTINF:-1 tvg-id="Kanal3.tr" group-title="Yerel",Kanal 3
