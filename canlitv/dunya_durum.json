@@ -1,9 +1,9 @@
 {
- "kontrol": "2026-12-03 20:52 UTC",
+ "kontrol": "2026-12-03 21:42 UTC",
  "ulkeler": {
   "Azerbaycan": {
-   "acik": 6,
-   "belirsiz": 1,
+   "acik": 5,
+   "belirsiz": 2,
    "kapali": 0
   },
   "Özbekistan": {
@@ -12,13 +12,13 @@
    "kapali": 25
   },
   "Rusya": {
-   "acik": 207,
-   "belirsiz": 188,
+   "acik": 188,
+   "belirsiz": 207,
    "kapali": 63
   },
   "Kazakistan": {
-   "acik": 10,
-   "belirsiz": 34,
+   "acik": 11,
+   "belirsiz": 33,
    "kapali": 1
   },
   "Türkmenistan": {
@@ -163,6 +163,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Balabol (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Bollywood HD (576p)"
   },
   {
@@ -263,10 +267,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Muzhskoy HD (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Muzyka Pervogo (1080p)"
   },
   {
@@ -280,10 +280,6 @@
   {
    "ulke": "Rusya",
    "ad": "Nostalgia (Russia) (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "NTV Style (576p)"
   },
   {
    "ulke": "Rusya",
@@ -312,6 +308,10 @@
   {
    "ulke": "Rusya",
    "ad": "Ryzhiy (576i)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Shef (1080p)"
   },
   {
    "ulke": "Rusya",
