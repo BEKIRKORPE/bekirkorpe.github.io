@@ -158,6 +158,11 @@ SITE = {
     "Bursa TV": ["https://www.bursatv.com.tr/canli-yayin"],
     "Kardelen TV": ["https://www.kardelentv.com.tr/canli-yayin"],
     "Gonca TV": ["https://www.goncatv.com.tr/canli-yayin"],
+    # 3 Ara 2026: Bekir "kanal kapanınca tek tek aramayalım, robot kanalın sitesini tarayıcıyla açıp adresi kendisi yakalasın" dedi
+    "Kanal 3": ["https://www.kanal3.com.tr/canli-yayin/", "https://yayinsistemi.com/embed.php?camera=kanal-3-tv-canli-yayin"],
+    "Kanal 32": ["https://www.kanal32.com.tr/canli-yayin", "https://www.kanal32.com.tr/"],
+    "Kanal 33": ["https://www.kanal33.com.tr/canli-yayin", "https://www.kanal33.com.tr/"],
+    "Kanal 34": ["https://www.kanal34.com.tr/canli-yayin", "https://www.kanal34.com.tr/"],
 }
 M3U8_RX = re.compile(r"""(https?:)?(//|\\/\\/)[^\s"'<>()]+?\.m3u8[^\s"'<>()]*""", re.I)
 
@@ -340,7 +345,7 @@ def main(only=None):
                     continue
                 # süresi dolan imzalı adresler (e=zaman damgası, st=imza) kalıcı değildir: eklenmez
                 q = urllib.parse.parse_qs(urllib.parse.urlsplit(u).query)
-                if "st" in q or "token" in q or "e" in q or "expires" in q:
+                if "st" in q or "token" in q or "tkn" in q or "e" in q or "expires" in q:
                     continue
                 d = dene(u)[0]
                 # sitesinden gelen adres yurt dışına kapalı olsa da (belirsiz) kabul: Türkiye'de açılır
