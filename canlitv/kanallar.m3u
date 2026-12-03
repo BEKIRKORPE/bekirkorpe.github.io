@@ -318,9 +318,6 @@ https://www.youtube.com/embed/live_stream?channel=UCndsdUW_oPLqpQJY9J8oIRg&v=4WS
 #KAPALI|https://www.youtube.com/embed/live_stream?channel=UCnwi4koEwXv4A5xTvkiWzWw
 #EXTINF:-1 tvg-id="TGRTHaber.tr" tvg-logo="https://i.imgur.com/PrxwKDw.png" group-title="Haber",TGRT Haber
 https://www.youtube.com/embed/live_stream?channel=UCzgrZ-CndOoylh2_e72nSBQ&v=WX29nlgdqho
-# --- Azerbaycan: ARB 24 ve Az TV iptv-org'da yayın vermiyor (Bekir, 30 Kas 2026). Sadece gizleme satırı, adres yok → robot dokunmaz ---
-#KAPALI|#EXTINF:-1 tvg-id="ARB24.az@SD" group-title="Azerbaijan",ARB 24
-#KAPALI|#EXTINF:-1 tvg-id="AzTV.az@SD" group-title="Azerbaijan",Az TV
 # --- GEM kanalları: iptv-org'da resmî olmayan yayınlar, çalışmıyor (Bekir, 11 Kas 2026). Sadece gizleme satırı, adres yok → robot dokunmaz ---
 #KAPALI|#EXTINF:-1 tvg-id="GEM24B.tr@SD" tvg-logo="https://i.imgur.com/8LgdPst.png" group-title="Iran",GEM 24B
 #KAPALI|#EXTINF:-1 tvg-id="GEMBollywood.tr@SD" tvg-logo="https://i.imgur.com/2XASeBk.png" group-title="Iran",GEM Bollywood
@@ -602,3 +599,18 @@ https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8
 https://cdn.pishow.tv/ott/live/266/master.m3u8
 #EXTINF:-1 tvg-id="TGRTHaber.tr" group-title="Haber",TGRT Haber
 https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe4598be8e5d.smil/playlist.m3u8
+# --- Azerbaycan: ARB 24 ve Az TV geri açıldı (Bekir, 3 Ara 2026). Adresler iptv-org/az.m3u'dan; ilk ikisi her yerden, "geo" olanlar Azerbaycan içinden açılır ---
+#EXTINF:-1 tvg-id="ARB24.az@SD" group-title="Azerbaijan",ARB 24
+https://az.tvstream.az/hls/stream5/stream.m3u8
+#EXTINF:-1 tvg-id="ARB24.az@SD" group-title="Azerbaijan",ARB 24
+https://operativmm.az/tvs/arb24/stream/index.m3u8
+#EXTINF:-1 tvg-id="ARB24.az@SD" group-title="Azerbaijan",ARB 24
+http://185.32.44.154/arb24/index.m3u8
+#EXTINF:-1 tvg-id="AzTV.az@SD" group-title="Azerbaijan",Az TV
+https://az.tvstream.az/hls/stream9/index.m3u8
+#EXTINF:-1 tvg-id="AzTV.az@SD" group-title="Azerbaijan",Az TV
+https://operativmm.az/tvs/az/stream9/index.m3u8
+#EXTINF:-1 tvg-id="AzTV.az@SD" group-title="Azerbaijan",Az TV
+https://stream8.cinerama.uz/1455/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="AzTV.az@SD" group-title="Azerbaijan",Az TV
+http://185.32.44.154/aztv/index.m3u8
