@@ -361,12 +361,14 @@ https://cdn.pishow.tv/ott/live/266/master.m3u8
 https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe4598be8e5d.smil/playlist.m3u8
 # --- Azerbaycan: ARB 24 ve Az TV geri açıldı (Bekir, 3 Ara 2026). Adresler iptv-org/az.m3u'dan; ilk ikisi her yerden, "geo" olanlar Azerbaycan içinden açılır ---
 #EXTINF:-1 tvg-id="ARB24.az@SD" group-title="Azerbaijan",ARB 24
+#EXTVLCOPT:http-referrer=https://tvstream.az/
 https://az.tvstream.az/hls/stream5/stream.m3u8
 #EXTINF:-1 tvg-id="ARB24.az@SD" group-title="Azerbaijan",ARB 24
 https://operativmm.az/tvs/arb24/stream/index.m3u8
 #EXTINF:-1 tvg-id="ARB24.az@SD" group-title="Azerbaijan",ARB 24
 http://185.32.44.154/arb24/index.m3u8
 #EXTINF:-1 tvg-id="AzTV.az@SD" group-title="Azerbaijan",Az TV
+#EXTVLCOPT:http-referrer=https://tvstream.az/
 https://az.tvstream.az/hls/stream9/index.m3u8
 #EXTINF:-1 tvg-id="AzTV.az@SD" group-title="Azerbaijan",Az TV
 https://operativmm.az/tvs/az/stream9/index.m3u8
@@ -375,9 +377,15 @@ https://stream8.cinerama.uz/1455/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="AzTV.az@SD" group-title="Azerbaijan",Az TV
 http://185.32.44.154/aztv/index.m3u8
 #EXTINF:-1 tvg-id="XezerTV.az@SD" group-title="Azerbaijan",Xəzər TV
+#EXTVLCOPT:http-referrer=https://tvstream.az/
 https://xezer.tvstream.az/hls/stream/index.m3u8
 #EXTINF:-1 tvg-id="XezerTV.az@SD" group-title="Azerbaijan",Xəzər TV
+#EXTVLCOPT:http-referrer=https://tvstream.az/
 https://xezer.tvstream.az/hls/stream/main_stream.m3u8
+#EXTINF:-1 tvg-id="XezerTV.az@SD" group-title="Azerbaijan",Xəzər TV
+https://www.xezerxeber.az/stream/index.m3u8
+#EXTINF:-1 tvg-id="XezerTV.az@SD" group-title="Azerbaijan",Xəzər TV
+http://flussonic.izone.az/xezertv/index.m3u8
 #EXTINF:-1 tvg-id="SpaceTV.az@SD" group-title="Azerbaijan",Space TV
 https://operativmm.az/tvs/space/stream8/index.m3u8
 # --- Toplu ek yedek adresler: Free-TV/IPTV + iptv-org (3 Ara 2026). Kanal başına en çok 7 adres; imzalı/süreli adresler eklenmedi ---
