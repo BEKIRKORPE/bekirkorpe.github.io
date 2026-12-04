@@ -136,8 +136,6 @@ https://tv.ensonhaber.com/tv100/tv100.m3u8
 https://tv100-live.daioncdn.net/tv100/tv100.m3u8
 #EXTINF:-1 tvg-id="TV100.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/0/0f/TV100_logo.png/960px-TV100_logo.png" group-title="Haber",TV100
 https://tv100-live.daioncdn.net/tv100/tv100_1080p.m3u8
-#EXTINF:-1 tvg-id="Kanal24.tr" tvg-logo="https://i.imgur.com/8FO41es.png" group-title="Haber",24 TV
-https://mn-nl.mncdn.com/kanal24/smil:kanal24.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TGRTHaber.tr" tvg-logo="https://i.imgur.com/PrxwKDw.png" group-title="Haber",TGRT Haber
 https://canli.tgrthaber.com/tgrt.m3u8
 #EXTINF:-1 tvg-id="TVNET.tr" tvg-logo="https://i.imgur.com/mQo8yWQ.png" group-title="Haber",TVNET
@@ -153,8 +151,6 @@ https://tele1-live.ercdn.net/tele1/tele1.m3u8?app=web
 #EXTINF:-1 tvg-id="Tele1.tr" tvg-not="Kayyum nedeniyle Tele1 yayın yapılmamaktadır." tvg-logo="https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png" group-title="Haber",Tele1
 https://tele1-live.ercdn.net/tele1/tele1.m3u8
 # 24 TV: iptv-org listelerinden gelen 24TV.tr adresleri (tv24.m3u8, "7/24 değil") eski yayını döngüde oynatıyordu. Bu iki satır onları kapatır; kanal artık Kanal24.tr kimliğiyle kendi adreslerimizden açılır (Bekir, 3 Ara 2026).
-#EXTINF:-1 tvg-id="24TV.tr" group-title="Haber",24 TV
-https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
 #KAPALI|#EXTINF:-1 tvg-id="AkitTV.tr" tvg-logo="https://i.imgur.com/oGto929.png" group-title="Haber",Akit TV
 #KAPALI|https://akittv-live.ercdn.net/akittv/akittv.m3u8
 #EXTINF:-1 tvg-id="EkolTV.tr" group-title="Haber",Ekol TV
