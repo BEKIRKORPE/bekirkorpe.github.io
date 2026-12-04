@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-04 09:06 UTC",
+ "kontrol": "2026-12-04 23:37 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 5,
@@ -12,14 +12,14 @@
    "kapali": 25
   },
   "Rusya": {
-   "acik": 191,
-   "belirsiz": 207,
-   "kapali": 68
+   "acik": 215,
+   "belirsiz": 187,
+   "kapali": 64
   },
   "Kazakistan": {
-   "acik": 11,
-   "belirsiz": 32,
-   "kapali": 2
+   "acik": 8,
+   "belirsiz": 34,
+   "kapali": 3
   },
   "Türkmenistan": {
    "acik": 8,
@@ -179,6 +179,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "BST (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Cartoon Classics (Russia)"
   },
   {
@@ -212,10 +216,6 @@
   {
    "ulke": "Rusya",
    "ad": "First Music Channel Russia (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "FON TV (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -271,15 +271,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Muzhskoy HD (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Muzyka Pervogo (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Nasha Tema (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -296,10 +288,6 @@
   {
    "ulke": "Rusya",
    "ad": "NTV Style (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "NTV Vitrina (720p)"
   },
   {
    "ulke": "Rusya",
@@ -332,10 +320,6 @@
   {
    "ulke": "Rusya",
    "ad": "Ryzhiy (576i)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Shef (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -404,6 +388,10 @@
   {
    "ulke": "Rusya",
    "ad": "Zhivaya Planeta (576p)"
+  },
+  {
+   "ulke": "Kazakistan",
+   "ad": "Abai TV (720p)"
   },
   {
    "ulke": "Kazakistan",
