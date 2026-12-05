@@ -45,14 +45,17 @@ def en_iyi(cid):
             kw["regionCode"] = rc
         r = api("search", **kw)
         if r is None:
+            print("ARAMA_HATA", cid, rc)
             continue
         ids = [it["id"]["videoId"] for it in r.get("items", [])]
+        print("ARAMA", cid, rc, "sonuc", len(ids), ids[:5])
         if not ids:
             continue
         v = api("videos", part="snippet,status,contentDetails,liveStreamingDetails", id=",".join(ids)) or {}
         aday = []
         for it in v.get("items", []):
             rr = it["contentDetails"].get("regionRestriction", {})
+            print("  VIDEO", it["id"], it["snippet"].get("liveBroadcastContent"), "bloke", rr, "gomulebilir", it["status"].get("embeddable"))
             if "TR" in rr.get("blocked", []) or ("allowed" in rr and "TR" not in rr["allowed"]):
                 continue
             if not it["status"].get("embeddable", True):
