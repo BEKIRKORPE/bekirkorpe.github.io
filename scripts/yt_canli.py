@@ -37,25 +37,33 @@ def hala_iyi(vid):
 
 
 def en_iyi(cid):
-    # 1) Önce Türkiye bölgesiyle ara. 2) Bulamazsa bölge kısıtı olmadan ara;
-    # bulunan yayın yine aşağıdaki Türkiye engeli kontrolünden geçer.
-    for rc in ("TR", None):
-        kw = dict(part="id", channelId=cid, eventType="live", type="video", maxResults=10)
+    # 1) Türkiye bölgesiyle canlı arama 2) bölgesiz canlı arama
+    # 3) kanalın en yeni videoları arasında "live" olanlar (arama indeksi geride kalırsa)
+    denemeler = [("TR", "live"), (None, "live"), (None, None)]
+    for rc, ev in denemeler:
+        kw = dict(part="id", channelId=cid, type="video", maxResults=10)
+        if ev:
+            kw["eventType"] = ev
+        else:
+            kw["order"] = "date"
         if rc:
             kw["regionCode"] = rc
         r = api("search", **kw)
         if r is None:
-            print("ARAMA_HATA", cid, rc)
+            print("ARAMA_HATA", cid, rc, ev)
             continue
         ids = [it["id"]["videoId"] for it in r.get("items", [])]
-        print("ARAMA", cid, rc, "sonuc", len(ids), ids[:5])
+        print("ARAMA", cid, rc, ev, "sonuc", len(ids))
         if not ids:
             continue
         v = api("videos", part="snippet,status,contentDetails,liveStreamingDetails", id=",".join(ids)) or {}
         aday = []
         for it in v.get("items", []):
             rr = it["contentDetails"].get("regionRestriction", {})
-            print("  VIDEO", it["id"], it["snippet"].get("liveBroadcastContent"), "bloke", rr, "gomulebilir", it["status"].get("embeddable"))
+            canli = it["snippet"].get("liveBroadcastContent") == "live"
+            print("  VIDEO", it["id"], it["snippet"].get("liveBroadcastContent"), "bloke", rr.get("blocked", []), "gomulebilir", it["status"].get("embeddable"))
+            if not canli:
+                continue
             if "TR" in rr.get("blocked", []) or ("allowed" in rr and "TR" not in rr["allowed"]):
                 continue
             if not it["status"].get("embeddable", True):
@@ -66,7 +74,7 @@ def en_iyi(cid):
             aday.append((ana, bas, it["id"], baslik))
         if aday:
             aday.sort()
-            print("SECILDI", cid, rc, aday[0])
+            print("SECILDI", cid, rc, ev, aday[0])
             return aday[0][2]
     return None
 
