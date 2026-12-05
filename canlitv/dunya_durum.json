@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-04 23:37 UTC",
+ "kontrol": "2026-12-05 08:30 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 5,
@@ -12,9 +12,9 @@
    "kapali": 25
   },
   "Rusya": {
-   "acik": 215,
+   "acik": 211,
    "belirsiz": 187,
-   "kapali": 64
+   "kapali": 67
   },
   "Kazakistan": {
    "acik": 8,
@@ -143,6 +143,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "5 minut tishiny (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "6 TV Gorlovka (720p) [Geo-blocked]"
   },
   {
@@ -167,19 +171,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Bollywood HD (576p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "BRIDGE Classic (576p)"
   },
   {
    "ulke": "Rusya",
    "ad": "BRIDGE Hits (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "BST (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -216,6 +212,10 @@
   {
    "ulke": "Rusya",
    "ad": "First Music Channel Russia (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "FON TV (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -271,7 +271,15 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Muzhskoy HD (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Muzyka Pervogo (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Nasha Tema (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -320,6 +328,14 @@
   {
    "ulke": "Rusya",
    "ad": "Ryzhiy (576i)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Shef (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Skoraya pomoshch (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -375,10 +391,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Volleyball (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Zagorodnaya Zhizn (1080p)"
   },
   {
@@ -391,15 +403,15 @@
   },
   {
    "ulke": "Kazakistan",
-   "ad": "Abai TV (720p)"
-  },
-  {
-   "ulke": "Kazakistan",
    "ad": "Qazaqstan International (1080p)"
   },
   {
    "ulke": "Kazakistan",
    "ad": "RTG int."
+  },
+  {
+   "ulke": "Kazakistan",
+   "ad": "Silk Way Cinema (1080p) [Geo-blocked]"
   },
   {
    "ulke": "Kırgızistan",
