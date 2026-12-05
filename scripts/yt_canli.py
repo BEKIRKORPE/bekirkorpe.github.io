@@ -37,29 +37,35 @@ def hala_iyi(vid):
 
 
 def en_iyi(cid):
-    r = api("search", part="id", channelId=cid, eventType="live", type="video", maxResults=10, regionCode="TR")
-    if r is None:
-        return None
-    ids = [it["id"]["videoId"] for it in r.get("items", [])]
-    if not ids:
-        return None
-    v = api("videos", part="snippet,status,contentDetails,liveStreamingDetails", id=",".join(ids)) or {}
-    aday = []
-    for it in v.get("items", []):
-        rr = it["contentDetails"].get("regionRestriction", {})
-        if "TR" in rr.get("blocked", []) or ("allowed" in rr and "TR" not in rr["allowed"]):
+    # 1) Önce Türkiye bölgesiyle ara. 2) Bulamazsa bölge kısıtı olmadan ara;
+    # bulunan yayın yine aşağıdaki Türkiye engeli kontrolünden geçer.
+    for rc in ("TR", None):
+        kw = dict(part="id", channelId=cid, eventType="live", type="video", maxResults=10)
+        if rc:
+            kw["regionCode"] = rc
+        r = api("search", **kw)
+        if r is None:
             continue
-        if not it["status"].get("embeddable", True):
+        ids = [it["id"]["videoId"] for it in r.get("items", [])]
+        if not ids:
             continue
-        bas = it.get("liveStreamingDetails", {}).get("actualStartTime", "9999")
-        baslik = it["snippet"].get("title", "")
-        ana = 0 if re.search(r"canl[ıi] yay[ıi]n|7/24|24/7", baslik, re.I) else 1
-        aday.append((ana, bas, it["id"], baslik))
-    if not aday:
-        return None
-    aday.sort()
-    print("SECILDI", cid, aday[0])
-    return aday[0][2]
+        v = api("videos", part="snippet,status,contentDetails,liveStreamingDetails", id=",".join(ids)) or {}
+        aday = []
+        for it in v.get("items", []):
+            rr = it["contentDetails"].get("regionRestriction", {})
+            if "TR" in rr.get("blocked", []) or ("allowed" in rr and "TR" not in rr["allowed"]):
+                continue
+            if not it["status"].get("embeddable", True):
+                continue
+            bas = it.get("liveStreamingDetails", {}).get("actualStartTime", "9999")
+            baslik = it["snippet"].get("title", "")
+            ana = 0 if re.search(r"canl[ıi] yay[ıi]n|7/24|24/7", baslik, re.I) else 1
+            aday.append((ana, bas, it["id"], baslik))
+        if aday:
+            aday.sort()
+            print("SECILDI", cid, rc, aday[0])
+            return aday[0][2]
+    return None
 
 
 def main():
