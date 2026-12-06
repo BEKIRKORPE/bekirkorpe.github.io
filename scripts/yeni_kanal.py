@@ -138,7 +138,8 @@ def main():
 
     yeni_satirlar = []
     for ad, tid, url in eklenen:
-        yeni_satirlar += [f'#EXTINF:-1 tvg-id="{tid}" group-title="Yeni",{ad}', url]
+        ulke = tid.rsplit(".", 1)[-1].upper() if "." in tid else ""   # tvg-id'deki ülke kodu: "France24.fr" → FR
+        yeni_satirlar += [f'#EXTINF:-1 tvg-id="{tid}" tvg-country="{ulke}" group-title="Yeni",{ad}', url]
     # Dünya bölümü marker'ından önce ekle (oku_m3u orada durur)
     idx = next((i for i, s in enumerate(satirlar) if s.startswith("# --- Dünya: kapalı")), len(satirlar))
     satirlar = satirlar[:idx] + ["# ---- Yeni (otomatik) ----"] + yeni_satirlar + satirlar[idx:]
