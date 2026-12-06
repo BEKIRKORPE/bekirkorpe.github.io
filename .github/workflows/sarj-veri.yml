@@ -28,4 +28,10 @@ jobs:
           git add sarjharitasi/stations.json
           for f in sarjharitasi/konum-onbellek.json sarjharitasi/konum-kalite-onbellek.json sarjharitasi/fiyatlar.json; do [ -f "$f" ] && git add "$f"; done; true
           [ -d sarjharitasi/logolar ] && git add -A sarjharitasi/logolar; true
-          if git diff --cached --quiet; then echo "Degisiklik yok"; else git commit -m "Sarj verisi guncellendi" && git push; fi
+          if git diff --cached --quiet; then echo "Degisiklik yok"; exit 0; fi
+          git commit -m "Sarj verisi guncellendi"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs && git push && exit 0
+            git rebase --abort 2>/dev/null; sleep $((i*5))
+          done
+          exit 1
