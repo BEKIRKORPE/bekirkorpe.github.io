@@ -154,8 +154,6 @@ https://tele1-live.ercdn.net/tele1/tele1.m3u8?app=web
 https://tele1-live.ercdn.net/tele1/tele1.m3u8
 # 24 TV: iptv-org 24TV.tr (tv24.m3u8, eski yayini dongude oynatiyordu) gizleme satiriyla kapatildi, adres yok (Bekir onayi, 5 Ara 2026).
 #KAPALI|#EXTINF:-1 tvg-id="24TV.tr" group-title="Haber",24 TV
-#KAPALI|#EXTINF:-1 tvg-id="AkitTV.tr" tvg-logo="https://i.imgur.com/oGto929.png" group-title="Haber",Akit TV
-#KAPALI|https://akittv-live.ercdn.net/akittv/akittv.m3u8
 #EXTINF:-1 tvg-id="EkolTV.tr" group-title="Haber",Ekol TV
 https://ekoltv-live.ercdn.net/ekoltv/ekoltv.m3u8
 #EXTINF:-1 tvg-id="BloombergHT.tr" tvg-logo="https://i.imgur.com/bmkXfIE.png" group-title="Haber",Bloomberg HT
@@ -257,8 +255,6 @@ https://dogus-live.daioncdn.net/kraltv/playlist.m3u8
 #EXTINF:-1 tvg-id="DreamTurk.tr" tvg-logo="https://i.imgur.com/vJ8VaZi.png" group-title="Müzik",Dream Türk
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
 # ---- Yaşam ----
-#KAPALI|#EXTINF:-1 tvg-id="IBBTV.tr" tvg-logo="https://i.imgur.com/aXxAz84.png" group-title="Yaşam",İBB TV
-#KAPALI|https://npserver1.ibb.gov.tr/webtv/webtv_wowza1/playlist.m3u8
 #EXTINF:-1 tvg-id="TRTAvaz.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TRT_Avaz_logo.svg/960px-TRT_Avaz_logo.svg.png" group-title="Yaşam",TRT Avaz
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTTurk.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/TRT_T%C3%BCrk_logo.svg/960px-TRT_T%C3%BCrk_logo.svg.png" group-title="Yaşam",TRT Türk
@@ -281,10 +277,6 @@ https://tv-trt2.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TAYTV.tr" tvg-logo="https://www.dsmart.com.tr/api/v1/public/images/kanallar/tay_tv.png" group-title="Ulusal",TAY TV
 https://duhnet.hipodrom.com/S2/HLS_LIVE/mislitaynp/playlist.m3u8
 # ---- Yerel ----
-#KAPALI|#EXTINF:-1 tvg-id="BursaTV.tr" tvg-logo="https://i.imgur.com/9cl1MR8.png" group-title="Yerel",Bursa TV
-#KAPALI|https://win1.yayin.com.tr/bursatv/bursatv/playlist.m3u8
-#KAPALI|#EXTINF:-1 tvg-id="BursaTV.tr" tvg-logo="https://i.imgur.com/9cl1MR8.png" group-title="Yerel",Bursa TV
-#KAPALI|https://cdn-bursatv.yayin.com.tr/bursatv/bursatv/playlist.m3u8
 #EXTINF:-1 tvg-id="EdessaTV.tr" tvg-logo="https://i.imgur.com/rhU6j9I.png" group-title="Yerel",Edessa TV
 https://canli.edessatv.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ATVAlanya.tr" tvg-logo="https://i.imgur.com/bUwarR0.png" group-title="Yerel",ATV Alanya
@@ -293,10 +285,6 @@ https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8?app=web
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
 #EXTINF:-1 tvg-id="MercanTV.tr" tvg-logo="https://i.imgur.com/3CWV8bS.png" group-title="Yerel",Mercan TV
 https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8
-#KAPALI|#EXTINF:-1 tvg-id="DehaTV.tr" tvg-logo="https://i.imgur.com/Dlsm9XP.png" group-title="Yerel",Deha TV
-#KAPALI|https://live.artidijitalmedya.com/artidijital_dehatv/dehatv/playlist.m3u8
-#KAPALI|#EXTINF:-1 tvg-id="NoraTV.tr" tvg-logo="https://yt3.googleusercontent.com/f3FBYMxUi6GsQ7ZbWn9nlOezmu7tEynB5e5ilk3MpI3tPU5Rd_zFZdAeyBZDyTzCygvT8Gi3=s160-c-k-c0x00ffffff-no-rj" group-title="Yerel",Nora TV
-#KAPALI|https://live.artidijitalmedya.com/artidijital_noratv/noratv/playlist.m3u8
 #EXTINF:-1 tvg-id="TonTV.tr" tvg-logo="https://i.imgur.com/f0Soeob.png" group-title="Yerel",Ton TV
 https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8
 #EXTINF:-1 tvg-id="SunRTV.tr" tvg-logo="https://i.imgur.com/64tph9N.png" group-title="Yerel",Sun RTV
@@ -310,8 +298,6 @@ https://dogus.daioncdn.net/dmax/dmax.m3u8?app=dmax_web
 #EXTVLCOPT:http-referrer=https://www.tlctv.com.tr/
 https://dogus.daioncdn.net/tlc/tlc.m3u8?app=tlc_web
 # --- Resmî YouTube canlı yayınları: yayın adresi açılmazsa uygulama (V5.8+) kanalı buradan açar ---
-#KAPALI|#EXTINF:-1 tvg-id="AkitTV.tr" tvg-logo="https://i.imgur.com/oGto929.png" group-title="Haber",Akit TV
-#KAPALI|https://www.youtube.com/embed/live_stream?channel=UCbaLyHJp6S9Lsj6oT9aJsQw
 #EXTINF:-1 tvg-id="TV100.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/0/0f/TV100_logo.png/960px-TV100_logo.png" group-title="Haber",TV100
 https://www.youtube.com/embed/live_stream?channel=UCndsdUW_oPLqpQJY9J8oIRg&v=4WSvLRk83-c
 #KAPALI|#EXTINF:-1 tvg-id="TGRTEurope.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/TGRT_EU.png/960px-TGRT_EU.png" group-title="Ulusal",TGRT Avrupa
