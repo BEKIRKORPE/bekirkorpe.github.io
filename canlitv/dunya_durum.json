@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-05 17:37 UTC",
+ "kontrol": "2026-12-06 08:16 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 5,
@@ -12,13 +12,13 @@
    "kapali": 25
   },
   "Rusya": {
-   "acik": 195,
-   "belirsiz": 204,
-   "kapali": 66
+   "acik": 209,
+   "belirsiz": 187,
+   "kapali": 69
   },
   "Kazakistan": {
-   "acik": 10,
-   "belirsiz": 33,
+   "acik": 9,
+   "belirsiz": 34,
    "kapali": 2
   },
   "Türkmenistan": {
@@ -143,10 +143,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "5 minut tishiny (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "6 TV Gorlovka (720p) [Geo-blocked]"
   },
   {
@@ -164,6 +160,10 @@
   {
    "ulke": "Rusya",
    "ad": "Auto Plus (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Balabol (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -267,11 +267,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Muzyka Pervogo (1080p)"
+   "ad": "Muzhskoy HD (1080p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "Nasha Tema (1080p)"
+   "ad": "Muzyka Pervogo (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -284,6 +284,10 @@
   {
    "ulke": "Rusya",
    "ad": "Nostalgia (Russia) (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "NTV Style (576p)"
   },
   {
    "ulke": "Rusya",
@@ -355,7 +359,15 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "TNV-Tatarstan (720p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Trace Sport Stars Russia (720p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "TV 21 (576p)"
   },
   {
    "ulke": "Rusya",
