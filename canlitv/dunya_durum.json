@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-06 08:16 UTC",
+ "kontrol": "2026-12-06 17:33 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 5,
@@ -12,14 +12,14 @@
    "kapali": 25
   },
   "Rusya": {
-   "acik": 209,
-   "belirsiz": 187,
-   "kapali": 69
+   "acik": 210,
+   "belirsiz": 188,
+   "kapali": 67
   },
   "Kazakistan": {
    "acik": 9,
-   "belirsiz": 34,
-   "kapali": 2
+   "belirsiz": 33,
+   "kapali": 3
   },
   "Türkmenistan": {
    "acik": 8,
@@ -143,7 +143,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "6 TV Gorlovka (720p) [Geo-blocked]"
+   "ad": "5 minut tishiny (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -211,10 +211,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "FON TV (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Gulli Girl (720p)"
   },
   {
@@ -275,6 +271,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Nasha Tema (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Nashe Novoe Kino (1080p)"
   },
   {
@@ -291,10 +291,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "NTV Vitrina (720p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Okhota i rybalka (1080p)"
   },
   {
@@ -303,11 +299,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Perviy otdel (1080p)"
+   "ad": "Pes (1080p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "Pes (1080p)"
+   "ad": "Radio Mir (720p)"
   },
   {
    "ulke": "Rusya",
@@ -367,10 +363,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "TV 21 (576p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "TV Centr International (576p)"
   },
   {
@@ -408,6 +400,10 @@
   {
    "ulke": "Rusya",
    "ad": "Zhivaya Planeta (576p)"
+  },
+  {
+   "ulke": "Kazakistan",
+   "ad": "Abai TV (720p)"
   },
   {
    "ulke": "Kazakistan",
