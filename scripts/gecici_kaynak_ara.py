@@ -1,35 +1,24 @@
 import json, urllib.request, urllib.parse
-D=json.load(open('canlitv/diziler.json')); F=json.load(open('canlitv/filmler.json'))
+D=json.load(open('canlitv/diziler.json'))
 KEY=D['apiKey']
 def api(p,**q):
     q['key']=KEY
     try: return json.load(urllib.request.urlopen('https://www.googleapis.com/youtube/v3/'+p+'?'+urllib.parse.urlencode(q),timeout=30))
     except Exception as e: print('ERR',p,e); return {}
-mevcut=set(); handles=[]
-def ekle(s):
-    if isinstance(s,str):
-        if s.startswith('UC'): mevcut.add(s)
-        elif s.startswith('@'): handles.append(s)
-for k in D['kanallar']:
-    yt=k.get('youtube',[]); yt=[yt] if isinstance(yt,str) else yt
-    for s in yt: ekle(s)
-    for p in k.get('programlar',[]):
-        y=p.get('youtube'); y=[y] if isinstance(y,str) else (y or [])
-        for s in y: ekle(s)
-for k in F['kanallar']: ekle(k['src'])
-for h in set(handles):
-    r=api('channels',part='id',forHandle=h)
-    for i in r.get('items',[]): mevcut.add(i['id'])
-print('MEVCUT',len(mevcut))
-Q={'cizgi':['Peppa Pig Türkçe','Maşa ile Koca Ayı resmi','Pocoyo Türkçe','Rafadan Tayfa','Pepee resmi','Kukuli','Niloya','Bluey official','Paw Patrol Türkçe','Tom and Jerry official','Shaun the Sheep official','Miraculous Türkçe','PJ Masks Türkçe','Robocar Poli Türkçe','Pororo Türkçe','Grizzy and the Lemmings official','Zig and Sharko official','Smurfs official','Akıllı Tavşan Momo','Leliko','Caillou Türkçe','Kral Şakir resmi'],
-   'film':['yerli film full izle resmi kanal','Türk filmi tek parça resmi','komedi filmi full HD yerli'],
-   'spor':['Eredivisie official','Belgian Pro League official','Super League Greece highlights','Brasileirão official','K League official','Basketbol Süper Ligi özet','Sultanlar Ligi özet','ATP Tour official']}
-for tur,qs in Q.items():
-    for q in qs:
-        r=api('search',part='snippet',type='channel',q=q,maxResults=6,regionCode='TR')
-        ids=[i['snippet']['channelId'] for i in r.get('items',[])]
-        if not ids: continue
-        c=api('channels',part='snippet,statistics',id=','.join(ids))
-        for x in c.get('items',[]):
-            s=x['snippet']; st=x['statistics']
-            print('ADAY',tur,'|',q,'|',x['id'],'|',s['title'],'|',s.get('customUrl',''),'|',st.get('subscriberCount','?'),'|',st.get('videoCount'),'|',s.get('country',''),'|','VAR' if x['id'] in mevcut else 'YENI')
+cz=[k for k in D['kanallar'] if k.get('tur')=='cizgi'][0]['youtube']
+ids=[s for s in cz if s.startswith('UC')]
+for i in range(0,len(ids),50):
+    for x in api('channels',part='snippet,statistics',id=','.join(ids[i:i+50])).get('items',[]):
+        print('MEVCUTCZ',x['id'],'|',x['snippet']['title'],'|',x['statistics'].get('subscriberCount'))
+for h in ['@shaunthesheep','@zigandsharko','@grizzy','@pinkpanther','@looneytunes','@tomandjerry','@thesmurfs','@pepee','@niloya','@kukuli','@leliko','@masha','@mashaandthebear','@MashaBearTR','@pocoyoturkce','@PeppaPigTurkce','@Kral_Sakir','@cocomelon','@pinkfong','@TheSmurfsTurkce','@robocarpoli','@TayoTurkce','@BabyBusTR','@Talkingtom','@wolfoo']:
+    r=api('channels',part='snippet,statistics',forHandle=h)
+    for x in r.get('items',[]):
+        print('HANDLE',h,x['id'],'|',x['snippet']['title'],'|',x['snippet'].get('country'),'|',x['statistics'].get('subscriberCount'),'|','VAR' if x['id'] in ids else 'YENI')
+for cid in ['UCVzLLZkDuFGAE2BGdBuBNBg','UCY2jUnU118sVkdj2xafiJ0g','UCeY4C8Sbx8B4bIyREPSvORQ','UCak5ZEX4BjijJcf7fdppuIQ','UCbcxFkd6B9xUU54InHv4Tig','UCZYeLruZnUvYvO6QRTiy88Q','UCQ-aQK4lA3N1qQrwDWRC9qw','UC2FPgoGMzJdDvsQqF8Bsiww','UCmw7e_6j2TSWCKeaZALjyuA','UCeIoluxO9RLE2LDA25G4KrA']:
+    c=api('channels',part='snippet',id=cid)
+    for x in c.get('items',[]): print('DESC',cid,'|',x['snippet']['description'][:250].replace('\n',' '))
+    r=api('playlistItems',part='contentDetails',playlistId='UU'+cid[2:],maxResults=8)
+    vids=[i['contentDetails']['videoId'] for i in r.get('items',[])]
+    if vids:
+        for x in api('videos',part='snippet,contentDetails',id=','.join(vids)).get('items',[]):
+            print('VID',cid,'|',x['contentDetails']['duration'],'|',x['snippet']['title'][:90])
