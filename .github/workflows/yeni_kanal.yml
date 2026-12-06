@@ -1,0 +1,42 @@
+name: Yeni kanal ekleme (Canli TV)
+
+# Her gün bir kez herkese açık Türkiye listesine bakar. Açılan yeni .tr kanalları (lisanslı çocuk/film/spor hariç)
+# canlitv/kanallar.m3u'ya eklenir ve "Yeni kanallar" konusuna yazılır (GitHub e-posta gönderir).
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: yeni-kanal
+  cancel-in-progress: false
+
+jobs:
+  ekle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Yeni kanallari bul ve ekle
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/yeni_kanal.py
+      - name: Degisiklik varsa kaydet
+        run: |
+          git config user.name "kanal-bot"
+          git config user.email "actions@users.noreply.github.com"
+          for f in canlitv/kanallar.m3u scripts/yeni_kanal_onbellek.json; do [ -f "$f" ] && git add "$f"; done; true
+          if git diff --cached --quiet; then echo "Degisiklik yok"; exit 0; fi
+          git commit -m "Canli TV: yeni kanal eklendi (otomatik)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs && git push && exit 0
+            git rebase --abort 2>/dev/null; sleep $((i*5))
+          done
+          exit 1
