@@ -1550,10 +1550,10 @@
    "durum": "kapali",
    "adres": [
     {
-     "url": "https://edge1.socialsmart.tv/kanal32/bant1/playlist.m3u8",
+     "url": "https://edge2.taksimbilisim.com/kanal32/bant1/chunks.m3u8",
      "durum": "kapali",
-     "neden": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, c",
-     "kapali_sayi": 10
+     "neden": "",
+     "kapali_sayi": 0
     }
    ],
    "yeni": null
@@ -1578,10 +1578,10 @@
    "durum": "kapali",
    "adres": [
     {
-     "url": "https://vdo.digitalbox.xyz:3266/live/kanal34tvlive.m3u8",
+     "url": "https://live.euromediacenter.com/kanal34/index.m3u8",
      "durum": "kapali",
-     "neden": "[Errno -2] Name or service not known",
-     "kapali_sayi": 10
+     "neden": "",
+     "kapali_sayi": 0
     }
    ],
    "yeni": null
