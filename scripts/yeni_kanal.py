@@ -23,7 +23,16 @@ import urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import kanal_kontrol as K  # noqa: E402
 
-MAX_EKLE = 3
+MAX_EKLE = 3          # Türkiye: bir çalıştırmada en fazla
+MAX_DUNYA = 3         # Dünya: bir çalıştırmada en fazla
+WORLD_URL = "https://raw.githubusercontent.com/iptv-org/iptv/gh-pages/index.country.m3u"
+# Yalnızca kanalın kendi resmî yayın alan adları (lisanslı olsa da kanal kendisi yayınlıyor). Listeyi genişletmek için buraya ekleyin.
+RESMI_DUNYA = re.compile(
+    r"(^|\.)(bbc\.co\.uk|bbc\.com|bbc\.net\.uk|dw\.com|france24\.com|aljazeera\.com|aljazeera\.net|euronews\.com|"
+    r"trtworld\.com|trt\.net\.tr|nhk\.or\.jp|channelnewsasia\.com|cna\.asia|abc\.net\.au|cbc\.ca|rte\.ie|"
+    r"rtve\.es|rai\.it|arirang\.com)$",
+    re.I,
+)
 YENIDEN_DENE_GUN = 7
 ONBELLEK = os.path.join(K.ROOT, "scripts", "yeni_kanal_onbellek.json")
 DRY = "--dry" in sys.argv
@@ -56,6 +65,29 @@ def aday_listesi():
     return adaylar
 
 
+def aday_dunya():
+    """iptv-org dünya listesinden yalnızca resmî yayın alan adlarındaki (ad, tvg-id, url) adaylarını döndürür."""
+    from urllib.parse import urlsplit
+    body = urllib.request.urlopen(
+        urllib.request.Request(WORLD_URL, headers={"User-Agent": K.UA}), timeout=60
+    ).read().decode("utf-8", "ignore")
+    adaylar, ext = [], None
+    for l in body.splitlines():
+        if l.startswith("#EXTINF"):
+            ext = l
+        elif l.strip() and not l.startswith("#") and ext:
+            url = l.strip()
+            ad = ext.rsplit(",", 1)[-1].strip()
+            m = re.search(r'tvg-id="([^"]+)"', ext)
+            tid = m.group(1).split("@")[0] if m else ""
+            host = urlsplit(url).hostname or ""
+            if RESMI_DUNYA.search(host) and "[Geo-blocked]" not in ad and "[Not 24/7]" not in ad \
+                    and not HARIC.search(ad):
+                adaylar.append((re.sub(r"\s*\(.*?\)\s*", " ", ad).strip(), tid, url))
+            ext = None
+    return adaylar
+
+
 def anahtar(s):
     return re.sub(r"[^a-z0-9]", "", s.lower())
 
@@ -73,21 +105,29 @@ def main():
     bugun = datetime.date.today()
 
     eklenen = []
-    for ad, tid, url in aday_listesi():
-        if len(eklenen) >= MAX_EKLE:
-            break
-        if anahtar(ad) in mevcut_ad or url in mevcut_url:
+    for grup, aday_fn, cap in (("tr", aday_listesi, MAX_EKLE), ("dunya", aday_dunya, MAX_DUNYA)):
+        try:
+            adaylar = aday_fn()
+        except Exception as e:
+            print(grup, "aday listesi okunamadı:", e, flush=True)
             continue
-        son = ON.get(url)
-        if son and (bugun - datetime.date.fromisoformat(son)).days < YENIDEN_DENE_GUN:
-            continue
-        durum, neden = K.dene(url)
-        if durum != "ok":
-            ON[url] = bugun.isoformat()
-            continue
-        eklenen.append((ad, tid, url))
-        mevcut_ad.add(anahtar(ad))
-        mevcut_url.add(url)
+        sayac = 0
+        for ad, tid, url in adaylar:
+            if sayac >= cap:
+                break
+            if anahtar(ad) in mevcut_ad or url in mevcut_url:
+                continue
+            son = ON.get(url)
+            if son and (bugun - datetime.date.fromisoformat(son)).days < YENIDEN_DENE_GUN:
+                continue
+            durum, neden = K.dene(url)
+            if durum != "ok":
+                ON[url] = bugun.isoformat()
+                continue
+            eklenen.append((ad, tid, url))
+            mevcut_ad.add(anahtar(ad))
+            mevcut_url.add(url)
+            sayac += 1
 
     print("eklenecek:", [e[0] for e in eklenen], flush=True)
     if DRY:

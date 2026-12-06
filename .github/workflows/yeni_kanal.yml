@@ -1,10 +1,10 @@
 name: Yeni kanal ekleme (Canli TV)
 
-# Her gün bir kez herkese açık Türkiye listesine bakar. Açılan yeni .tr kanalları (lisanslı çocuk/film/spor hariç)
+# Günde iki kez (04:17 ve 16:17 UTC) herkese açık Türkiye ve dünya resmî yayın listelerine bakar. Açılan yeni .tr kanalları (lisanslı çocuk/film/spor hariç)
 # canlitv/kanallar.m3u'ya eklenir ve "Yeni kanallar" konusuna yazılır (GitHub e-posta gönderir).
 on:
   schedule:
-    - cron: "17 4 * * *"
+    - cron: "17 4,16 * * *"
   workflow_dispatch: {}
 
 permissions:
