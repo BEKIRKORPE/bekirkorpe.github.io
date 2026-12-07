@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-06 17:33 UTC",
+ "kontrol": "2026-12-07 08:58 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 5,
@@ -12,14 +12,14 @@
    "kapali": 25
   },
   "Rusya": {
-   "acik": 210,
-   "belirsiz": 188,
-   "kapali": 67
+   "acik": 215,
+   "belirsiz": 187,
+   "kapali": 63
   },
   "Kazakistan": {
-   "acik": 9,
+   "acik": 10,
    "belirsiz": 33,
-   "kapali": 3
+   "kapali": 2
   },
   "Türkmenistan": {
    "acik": 8,
@@ -147,6 +147,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "6 TV Gorlovka (720p) [Geo-blocked]"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "555 (720p)"
   },
   {
@@ -211,6 +215,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "FON TV (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Gulli Girl (720p)"
   },
   {
@@ -263,15 +271,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Muzhskoy HD (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Muzyka Pervogo (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Nasha Tema (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -291,19 +291,15 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "NTV Vitrina (720p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Okhota i rybalka (1080p)"
   },
   {
    "ulke": "Rusya",
    "ad": "Patriot (720p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Pes (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Radio Mir (720p)"
   },
   {
    "ulke": "Rusya",
@@ -320,10 +316,6 @@
   {
    "ulke": "Rusya",
    "ad": "Ryzhiy (576i)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Shef (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -355,10 +347,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "TNV-Tatarstan (720p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Trace Sport Stars Russia (720p)"
   },
   {
@@ -387,10 +375,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Volleyball (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Zagorodnaya Zhizn (1080p)"
   },
   {
@@ -400,10 +384,6 @@
   {
    "ulke": "Rusya",
    "ad": "Zhivaya Planeta (576p)"
-  },
-  {
-   "ulke": "Kazakistan",
-   "ad": "Abai TV (720p)"
   },
   {
    "ulke": "Kazakistan",
