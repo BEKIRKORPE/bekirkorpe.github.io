@@ -10,7 +10,8 @@ mevcut=set()
 for k in D['kanallar']:
     for s in k.get('youtube',[]): mevcut.add(s)
     for p in k.get('programlar',[]) or []:
-        if isinstance(p,dict): mevcut.add(p.get('youtube'))
+        if isinstance(p,dict):
+            y=p.get('youtube'); [mevcut.add(z) for z in (y if isinstance(y,list) else [y]) if z]
 for k in F['kanallar']: mevcut.add(k['src'])
 cz=[k for k in D['kanallar'] if k.get('tur')=='cizgi'][0]['youtube']
 ids=[s for s in cz if s.startswith('UC')]
