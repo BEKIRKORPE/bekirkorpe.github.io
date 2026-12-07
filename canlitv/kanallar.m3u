@@ -445,6 +445,19 @@ https://ztnr.rtve.es/ztnr/1694255.m3u8
 #EXTINF:-1 tvg-id="La2.es" group-title="Yeni",La 2
 https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
 # --- Robot ek yedekler sonu ---
+# ---- Yeni (otomatik) ----
+#EXTINF:-1 tvg-id="AnadoluNetTV.tr" tvg-country="TR" group-title="Yeni",Anadolu Net TV
+https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
+#EXTINF:-1 tvg-id="BiKanal.tr" tvg-country="TR" group-title="Yeni",Bi Kanal
+https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
+#EXTINF:-1 tvg-id="ASTV.tr" tvg-country="TR" group-title="Yeni",Bursa AS TV
+https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
+#EXTINF:-1 tvg-id="24HorasCatalunya.es" tvg-country="ES" group-title="Yeni",24 Horas Catalunya
+https://rtvelivestream.rtve.es/rtvesec/cat/24h_cat_main_dvr.m3u8
+#EXTINF:-1 tvg-id="France24.fr" tvg-country="FR" group-title="Yeni",France 24 Spanish
+https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="La2Canarias.es" tvg-country="ES" group-title="Yeni",La 2 Canarias
+https://ztnr.rtve.es/ztnr/5468585.m3u8
 # --- Dünya: kapalı (dunya_kontrol.py yazar, elle düzenlemeyin) ---
 #KAPALI|#EXTINF:-1 tvg-id="QazaqstanInternational.kz@SD" tvg-logo="https://cdn.qazaqstan.tv/qazaqstan.png?w=420&h=196&format=png&resize=aspectfill&g=centeralt=" group-title="General",Qazaqstan International (1080p)
 #KAPALI|https://stream8.cinerama.uz/1431/tracks-v1a1/mono.m3u8
