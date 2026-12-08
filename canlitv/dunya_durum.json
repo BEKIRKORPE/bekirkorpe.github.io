@@ -1,9 +1,9 @@
 {
- "kontrol": "2026-12-08 05:28 UTC",
+ "kontrol": "2026-12-08 20:55 UTC",
  "ulkeler": {
   "Azerbaycan": {
-   "acik": 6,
-   "belirsiz": 1,
+   "acik": 4,
+   "belirsiz": 3,
    "kapali": 0
   },
   "Özbekistan": {
@@ -12,13 +12,13 @@
    "kapali": 25
   },
   "Rusya": {
-   "acik": 199,
-   "belirsiz": 156,
-   "kapali": 68
+   "acik": 192,
+   "belirsiz": 158,
+   "kapali": 73
   },
   "Kazakistan": {
-   "acik": 12,
-   "belirsiz": 31,
+   "acik": 9,
+   "belirsiz": 34,
    "kapali": 2
   },
   "Türkmenistan": {
@@ -143,6 +143,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "5 minut tishiny (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "6 TV Gorlovka (720p) [Geo-blocked]"
   },
   {
@@ -156,6 +160,10 @@
   {
    "ulke": "Rusya",
    "ad": "Auto Plus (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Balabol (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -291,7 +299,15 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Nasha Tema (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Nashe Novoe Kino (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Nevskiy (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -335,7 +351,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Shef (1080p)"
+   "ad": "Skoraya pomoshch (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -392,6 +408,10 @@
   {
    "ulke": "Rusya",
    "ad": "viju+ Sport (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Volleyball (1080p)"
   },
   {
    "ulke": "Rusya",
