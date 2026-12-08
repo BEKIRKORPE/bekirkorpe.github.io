@@ -1,9 +1,9 @@
 {
- "kontrol": "2026-12-07 08:58 UTC",
+ "kontrol": "2026-12-08 05:28 UTC",
  "ulkeler": {
   "Azerbaycan": {
-   "acik": 5,
-   "belirsiz": 2,
+   "acik": 6,
+   "belirsiz": 1,
    "kapali": 0
   },
   "Özbekistan": {
@@ -12,13 +12,13 @@
    "kapali": 25
   },
   "Rusya": {
-   "acik": 215,
-   "belirsiz": 187,
-   "kapali": 63
+   "acik": 199,
+   "belirsiz": 156,
+   "kapali": 68
   },
   "Kazakistan": {
-   "acik": 10,
-   "belirsiz": 33,
+   "acik": 12,
+   "belirsiz": 31,
    "kapali": 2
   },
   "Türkmenistan": {
@@ -143,10 +143,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "5 minut tishiny (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "6 TV Gorlovka (720p) [Geo-blocked]"
   },
   {
@@ -155,19 +151,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "A2 (576p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Arsenal (576p)"
   },
   {
    "ulke": "Rusya",
    "ad": "Auto Plus (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Balabol (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -199,11 +187,23 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Dorama (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Drive (576i)"
   },
   {
    "ulke": "Rusya",
    "ad": "Euronews Russian (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Evrokino (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "FightBox Rossiya"
   },
   {
    "ulke": "Rusya",
@@ -215,7 +215,15 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "FON Music (576p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "FON TV (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Glazami Turista (576i)"
   },
   {
    "ulke": "Rusya",
@@ -228,6 +236,10 @@
   {
    "ulke": "Rusya",
    "ad": "Indiyskoye Kino (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Kapitan Fantastika (576p)"
   },
   {
    "ulke": "Rusya",
@@ -244,6 +256,10 @@
   {
    "ulke": "Rusya",
    "ad": "Komedia (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Kuhnya (576p)"
   },
   {
    "ulke": "Rusya",
@@ -279,19 +295,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Nevskiy (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Nostalgia (Russia) (576p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "NTV Style (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "NTV Vitrina (720p)"
+   "ad": "Ohotnik i rybolov (576i)"
   },
   {
    "ulke": "Rusya",
@@ -300,6 +308,14 @@
   {
    "ulke": "Rusya",
    "ad": "Patriot (720p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Pes (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Priklyucheniya (576p)"
   },
   {
    "ulke": "Rusya",
@@ -319,7 +335,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Skoraya pomoshch (1080p)"
+   "ad": "Shef (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -352,6 +368,10 @@
   {
    "ulke": "Rusya",
    "ad": "TV Centr International (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Usadba (576p)"
   },
   {
    "ulke": "Rusya",
