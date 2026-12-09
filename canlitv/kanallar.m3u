@@ -304,6 +304,15 @@ https://www.youtube.com/embed/live_stream?channel=UCndsdUW_oPLqpQJY9J8oIRg&v=4WS
 https://www.youtube.com/embed/live_stream?channel=UCzgrZ-CndOoylh2_e72nSBQ&v=WX29nlgdqho
 #EXTINF:-1 tvg-id="TGRTBelgesel.tr" tvg-logo="https://i.imgur.com/VwWTnf0.png" group-title="Belgesel",TGRT Belgesel
 https://www.youtube.com/embed/live_stream?channel=UCkQV7uH1Otv47CZz6tD3jGQ&v=32y7IEtD5OU&oncelik=1
+# --- Azerbaycan: resmî YouTube kanalları (Bekir, 10 Ara 2026). Bu 4 kanalın adresleri sadece Azerbaycan içinden açılıyor; canlıysa robot (yt_canli.py) Türkiye'de açık yayını bulup ekler ---
+#EXTINF:-1 tvg-id="IctimaiTV.az" group-title="Azerbaijan",İctimai TV
+https://www.youtube.com/embed/live_stream?channel=UCCYhaH52lUEmfUjX-_OBAHg
+#EXTINF:-1 tvg-id="RealTV.az" group-title="Azerbaijan",Real TV
+https://www.youtube.com/embed/live_stream?channel=UCjpoTfA8TXO6QfAWiAB67eA
+#EXTINF:-1 tvg-id="CBC.az" group-title="Azerbaijan",CBC
+https://www.youtube.com/embed/live_stream?channel=UC0tSbzhYGtLtm8V58t-GT4g
+#EXTINF:-1 tvg-id="CBCSport.az" group-title="Azerbaijan",CBC Sport
+https://www.youtube.com/embed/live_stream?channel=UCwS4U80zng72tL7cLLYeaAQ
 # --- GEM kanalları: iptv-org'da resmî olmayan yayınlar, çalışmıyor (Bekir, 11 Kas 2026). Sadece gizleme satırı, adres yok → robot dokunmaz ---
 #KAPALI|#EXTINF:-1 tvg-id="GEM24B.tr@SD" tvg-logo="https://i.imgur.com/8LgdPst.png" group-title="Iran",GEM 24B
 #KAPALI|#EXTINF:-1 tvg-id="GEMBollywood.tr@SD" tvg-logo="https://i.imgur.com/2XASeBk.png" group-title="Iran",GEM Bollywood
