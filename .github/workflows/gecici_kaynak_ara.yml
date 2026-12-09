@@ -1,0 +1,10 @@
+name: Gecici kaynak arama
+on:
+  push:
+    paths: [".github/workflows/gecici_kaynak_ara.yml","scripts/gecici_kaynak_ara.py"]
+jobs:
+  ara:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/gecici_kaynak_ara.py
