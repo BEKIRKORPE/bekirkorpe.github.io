@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-09 12:00 UTC",
+ "kontrol": "2026-12-10 06:29 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -7,18 +7,18 @@
    "kapali": 0
   },
   "Özbekistan": {
-   "acik": 4,
+   "acik": 2,
    "belirsiz": 5,
-   "kapali": 25
+   "kapali": 1
   },
   "Rusya": {
-   "acik": 194,
-   "belirsiz": 145,
-   "kapali": 84
+   "acik": 197,
+   "belirsiz": 167,
+   "kapali": 46
   },
   "Kazakistan": {
-   "acik": 8,
-   "belirsiz": 34,
+   "acik": 9,
+   "belirsiz": 32,
    "kapali": 3
   },
   "Türkmenistan": {
@@ -35,103 +35,7 @@
  "kapali": [
   {
    "ulke": "Özbekistan",
-   "ad": "Aqlvoy (1080p)"
-  },
-  {
-   "ulke": "Özbekistan",
-   "ad": "Dasturxon TV (576p)"
-  },
-  {
-   "ulke": "Özbekistan",
-   "ad": "Dunyo bo'ylab (1080p)"
-  },
-  {
-   "ulke": "Özbekistan",
-   "ad": "Farg'ona MTRK (1080p)"
-  },
-  {
-   "ulke": "Özbekistan",
-   "ad": "Kinoteatr (1080p)"
-  },
-  {
-   "ulke": "Özbekistan",
-   "ad": "Madaniyat va ma'rifat (576p)"
-  },
-  {
-   "ulke": "Özbekistan",
-   "ad": "Mahalla (576p)"
-  },
-  {
-   "ulke": "Özbekistan",
-   "ad": "Makon TV (576i)"
-  },
-  {
-   "ulke": "Özbekistan",
-   "ad": "Milliy (1080p)"
-  },
-  {
-   "ulke": "Özbekistan",
-   "ad": "Muz TV Uzbekistan (1080p)"
-  },
-  {
-   "ulke": "Özbekistan",
-   "ad": "MY5 (576p)"
-  },
-  {
-   "ulke": "Özbekistan",
-   "ad": "Navo (576p)"
-  },
-  {
-   "ulke": "Özbekistan",
-   "ad": "Navoiy MTRK (576i)"
-  },
-  {
-   "ulke": "Özbekistan",
-   "ad": "Nurafshon TV (1080p)"
-  },
-  {
-   "ulke": "Özbekistan",
-   "ad": "O'zbekiston 24 (1080p)"
-  },
-  {
-   "ulke": "Özbekistan",
-   "ad": "O'zbekiston (576p)"
-  },
-  {
-   "ulke": "Özbekistan",
-   "ad": "O'zbekiston Tarixi (1080p)"
-  },
-  {
-   "ulke": "Özbekistan",
-   "ad": "Renessans TV (576p)"
-  },
-  {
-   "ulke": "Özbekistan",
-   "ad": "Sevimli TV (1080p)"
-  },
-  {
-   "ulke": "Özbekistan",
-   "ad": "Sport (Uzbekistan) (1080p)"
-  },
-  {
-   "ulke": "Özbekistan",
-   "ad": "Taraqqiyot TV (1080p)"
-  },
-  {
-   "ulke": "Özbekistan",
-   "ad": "Toshkent (576p)"
-  },
-  {
-   "ulke": "Özbekistan",
-   "ad": "UzReport TV (1080p)"
-  },
-  {
-   "ulke": "Özbekistan",
-   "ad": "Yoshlar (1080p)"
-  },
-  {
-   "ulke": "Özbekistan",
-   "ad": "Zo'r TV (576p)"
+   "ad": "Milliy (480p) [Not 24/7]"
   },
   {
    "ulke": "Rusya",
@@ -155,11 +59,15 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Arsenal (576p)"
+   "ad": "A1 (576p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "Auto Plus (1080p)"
+   "ad": "A2 (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Balabol (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -168,10 +76,6 @@
   {
    "ulke": "Rusya",
    "ad": "Channel 4 (Russia) (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Cinema (Russia) (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -223,26 +127,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Da Vinci (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Detskiy (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Dorama (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Drive (576i)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Euronews Russian (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Evrokino (576p)"
   },
   {
@@ -259,19 +143,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "FON Music (576p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "FON TV (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Glazami Turista (576i)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Gulli Girl (720p)"
   },
   {
    "ulke": "Rusya",
@@ -279,31 +151,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Indiyskoye Kino (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Kapitan Fantastika (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "KinoHit (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Kinopokaz (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Kinosvidanie (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Komedia (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Kuhnya (576p)"
   },
   {
    "ulke": "Rusya",
@@ -311,15 +159,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Mir 24 (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Mir Seriala (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "MMA-TV.com (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -327,23 +167,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Muz-TV (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Muzhskoy HD (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Muzyka Pervogo (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Nasha Tema (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Nashe Novoe Kino (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -355,14 +179,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Ohotnik i rybolov (576i)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Okhota i rybalka (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Patriot (720p)"
   },
   {
@@ -371,7 +187,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Priklyucheniya (576p)"
+   "ad": "Pes (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Radio Mir (720p)"
   },
   {
    "ulke": "Rusya",
@@ -379,19 +199,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Retro (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Rodnoe Kino (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Ryzhiy (576i)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Shef (1080p)"
+   "ad": "Retro (576p)"
   },
   {
    "ulke": "Rusya",
@@ -407,71 +215,15 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "T24 (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Telecafe (Russia) (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "TNT4 (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "TNV-Planet (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Trace Sport Stars Russia (720p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "TV Centr International (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Usadba (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "V gostyakh u skazki (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "viju Nature (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "viju TV1000 action (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "viju TV1000 russkoe (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "viju+ Sport (1080p)"
   },
   {
    "ulke": "Rusya",
    "ad": "Volleyball (1080p)"
   },
   {
-   "ulke": "Rusya",
-   "ad": "Zagorodnaya Zhizn (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Zdorovoe TV (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Zhivaya Planeta (576p)"
-  },
-  {
    "ulke": "Kazakistan",
-   "ad": "Qazaqstan International (1080p)"
+   "ad": "Abai TV (720p)"
   },
   {
    "ulke": "Kazakistan",
