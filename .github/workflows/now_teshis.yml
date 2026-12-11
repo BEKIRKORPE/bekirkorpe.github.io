@@ -1,0 +1,26 @@
+name: NOW teşhis (geçici)
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null
+      - run: |
+          python3 - <<'P'
+          import sys,urllib.request,urllib.parse
+          sys.path.insert(0,'scripts'); import kanal_kontrol as K
+          print("SITE m3u8:", K.siteden("NOW"))
+          print("TARAYICI m3u8:", K.tarayici_ile("NOW"))
+          for u in ["https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8","https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8","https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8"]:
+              try:
+                  b=urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":K.UA,"Referer":"https://www.nowtv.com.tr/"}),timeout=15).read(4000).decode("utf-8","ignore")
+                  print("==",u,"\n",b[:700])
+                  seg=[l for l in b.splitlines() if l and not l.startswith("#")]
+                  if seg:
+                      s=urllib.parse.urljoin(u,seg[-1]); r=urllib.request.urlopen(urllib.request.Request(s,headers={"User-Agent":K.UA}),timeout=15)
+                      print("  son satır:",s,"->",r.status,len(r.read(200000)))
+              except Exception as e: print("==",u,"HATA",e)
+          P
