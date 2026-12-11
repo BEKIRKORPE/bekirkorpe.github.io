@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-10 06:29 UTC",
+ "kontrol": "2026-12-11 02:02 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,14 +12,14 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 197,
-   "belirsiz": 167,
-   "kapali": 46
+   "acik": 204,
+   "belirsiz": 177,
+   "kapali": 30
   },
   "Kazakistan": {
-   "acik": 9,
-   "belirsiz": 32,
-   "kapali": 3
+   "acik": 11,
+   "belirsiz": 31,
+   "kapali": 2
   },
   "Türkmenistan": {
    "acik": 8,
@@ -59,14 +59,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "A1 (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "A2 (576p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Balabol (1080p)"
   },
   {
@@ -76,54 +68,6 @@
   {
    "ulke": "Rusya",
    "ad": "Channel 4 (Russia) (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden AutoGid [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden Birma Play [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden Classic Music [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden KinoArt [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden KinoDetektiv [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden KinoDrama [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden KinoFantastika [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden KinoKomediya [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden MedZdrav [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden Play [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden Recepty Gurmana [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden Sirtaki TV [Not 24/7]"
   },
   {
    "ulke": "Rusya",
@@ -167,11 +111,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Muzhskoy HD (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Nevskiy (1080p)"
+   "ad": "Nasha Tema (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -191,15 +131,15 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Radio Mir (720p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Radio Shanson (720p) [Not 24/7]"
   },
   {
    "ulke": "Rusya",
    "ad": "Retro (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Shef (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -216,14 +156,6 @@
   {
    "ulke": "Rusya",
    "ad": "TNT4 (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Volleyball (1080p)"
-  },
-  {
-   "ulke": "Kazakistan",
-   "ad": "Abai TV (720p)"
   },
   {
    "ulke": "Kazakistan",
