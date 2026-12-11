@@ -31,6 +31,12 @@ def ara(etiket,qs,esik,region='TR',lang='tr'):
             for x in api('channels',part='snippet,statistics,status',id=','.join(cid[:50])).get('items',[]):
                 s=int(x['statistics'].get('subscriberCount') or 0)
                 if s>=esik: print(etiket,'['+q+']',x['id'],'|',x['snippet']['title'],'|',x['snippet'].get('customUrl'),'|',s,'|',x['statistics'].get('videoCount'),'|',x['snippet'].get('country'),'|',x['snippet']['description'][:160].replace('\n',' '))
-ara('CZ',['Niloya resmi','Elif ve Arkadaşları','Kral Şakir resmi','Akıllı Tavşan Momo','Keloğlan çizgi film resmi','Leo Tamirci Türkçe','Caillou Türkçe','Şirinler Türkçe resmi','Tom ve Jerry Türkçe','Hey Duggee Türkçe','Supa Strikas Türkçe','Kardeşim Ozi','Mia ve Ben','Pırıl çizgi film','Grizzy ve Lemmings Türkçe','Zig ve Sharko Türkçe','Mansur Bey Çiftliği','Sevimli Dostlar','Cocomelon Türkçe','Little Angel Türkçe','Bebefinn Türkçe','Pinkfong Türkçe','Tayo Türkçe','Masha Türkçe','Shaun the Sheep official','Mr Bean Cartoon official','Om Nom Türkçe','Talking Tom Türkçe','Kuzucuk Shaun'],100000)
-ara('FL',['Türk filmi tek parça resmi','yerli sinema filmi resmi kanal','Ay Yapım','TMC Film','Pinema','Mars Production film','Fida Film','Bir Film','BKM Sinema','Plato Film','Türk filmleri HD resmi kanal'],100000)
-ara('SP',['Eredivisie official','Allsvenskan','Eliteserien official','Superliga Denmark','Swiss Super League','Austrian Bundesliga official','Super League Greece','Brasileirao official','A-Leagues','Indian Super League','CONCACAF','CAF TV','AFC Asian Cup','Copa Sudamericana CONMEBOL','PDC Darts','World Snooker Tour','Tour de France','IBU Biathlon','FIS Ski','EHF Champions League','Premier Padel','MotoGP','IndyCar','NASCAR','WRC rally','Formula E'],500000,region='US',lang='en')
+for cid in ['UCURSfY00AASuqKxT-V2Gi1g','UCCm7h1oHcifE3QZNjLp_hxA','UCtyrguuhuxJdpWr3Mdt8KRw','UCMSwYsZcJvVMzn-6fDtZN3Q','UCIEhUdiFWMRWgB8eupBprqQ','UCISjo5ustdMBVKEuwMvT4Hw','UCr5K057x3mHroPHsNk9OiwA','UCXTRFt1vLvZpahQtiKJjLaQ','UCJk-aQ7NZtqYtpcqKDt_vZg','UCqn7r-so0mBLaJTtTms9dAQ','UC5G6kTnHXDz0WIBC2VGBOqg','UC-DuRqsBQOEk_5o1q4Ze-Fg','UCRvCwDp_1DwOlOpnlJf9iYw','UC5lTEvtwu6SR3LMSmU9VZ2Q']:
+    for x in api('channels',part='snippet,statistics,status',id=cid).get('items',[]): print('DESC',cid,'|',x['snippet']['title'],'|',x['statistics'].get('subscriberCount'),'|',x['status'].get('madeForKids'),'|',x['snippet']['description'][:500].replace('\n',' '))
+    r=api('playlistItems',part='contentDetails',playlistId='UU'+cid[2:],maxResults=12)
+    vids=[i['contentDetails']['videoId'] for i in r.get('items',[])]
+    if vids:
+        for x in api('videos',part='snippet,contentDetails,status',id=','.join(vids)).get('items',[]):
+            print('VID',cid,'|',x['contentDetails']['duration'],'|',x['contentDetails'].get('licensedContent'),'|',x['status'].get('embeddable'),'|',x['snippet']['publishedAt'][:10],'|',x['snippet']['title'][:80])
+    r=api('playlists',part='snippet,contentDetails',channelId=cid,maxResults=25)
+    print('PL',cid,'|',' ; '.join(i['snippet']['title'][:35]+'('+str(i['contentDetails']['itemCount'])+')' for i in r.get('items',[])))
