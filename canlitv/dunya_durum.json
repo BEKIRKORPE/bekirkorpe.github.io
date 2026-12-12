@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-11 02:02 UTC",
+ "kontrol": "2026-12-12 01:58 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,9 +12,9 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 204,
-   "belirsiz": 177,
-   "kapali": 30
+   "acik": 222,
+   "belirsiz": 161,
+   "kapali": 28
   },
   "Kazakistan": {
    "acik": 11,
@@ -47,10 +47,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "5 minut tishiny (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "6 TV Gorlovka (720p) [Geo-blocked]"
   },
   {
@@ -59,7 +55,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Balabol (1080p)"
+   "ad": "A1 (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "A2 (576p)"
   },
   {
    "ulke": "Rusya",
@@ -111,7 +111,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Nasha Tema (1080p)"
+   "ad": "Nevskiy (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -120,10 +120,6 @@
   {
    "ulke": "Rusya",
    "ad": "Patriot (720p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Perviy otdel (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -136,10 +132,6 @@
   {
    "ulke": "Rusya",
    "ad": "Retro (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Shef (1080p)"
   },
   {
    "ulke": "Rusya",
