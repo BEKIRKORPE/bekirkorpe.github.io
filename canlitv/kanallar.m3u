@@ -154,8 +154,6 @@ https://tele1-live.ercdn.net/tele1/tele1.m3u8?app=web
 https://tele1-live.ercdn.net/tele1/tele1.m3u8
 # 24 TV: iptv-org 24TV.tr (tv24.m3u8, eski yayini dongude oynatiyordu) gizleme satiriyla kapatildi, adres yok (Bekir onayi, 5 Ara 2026).
 #KAPALI|#EXTINF:-1 tvg-id="24TV.tr" group-title="Haber",24 TV
-#EXTINF:-1 tvg-id="EkolTV.tr" group-title="Haber",Ekol TV
-https://ekoltv-live.ercdn.net/ekoltv/ekoltv.m3u8
 #EXTINF:-1 tvg-id="BloombergHT.tr" tvg-logo="https://i.imgur.com/bmkXfIE.png" group-title="Haber",Bloomberg HT
 https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8
 #EXTINF:-1 tvg-id="BloombergHT.tr" tvg-logo="https://i.imgur.com/bmkXfIE.png" group-title="Haber",Bloomberg HT
@@ -272,8 +270,6 @@ https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRT2.tr" tvg-logo="https://i.imgur.com/iOCQdyD.png" group-title="Yaşam",TRT 2
 https://tv-trt2.medya.trt.com.tr/master.m3u8
 # ---- Ulusal ----
-# TGRT Avrupa (TGRT EU) 2026'da "TGRT" oldu, eski yayın kapandı; Bekir 7 Ara 2026: Avrupa olarak kalmasın. Sadece gizleme satırı, adres yok → robot dokunmaz
-#KAPALI|#EXTINF:-1 tvg-id="TGRTEurope.tr" group-title="Ulusal",TGRT Avrupa
 #EXTINF:-1 tvg-id="TAYTV.tr" tvg-logo="https://www.dsmart.com.tr/api/v1/public/images/kanallar/tay_tv.png" group-title="Ulusal",TAY TV
 https://duhnet.hipodrom.com/S2/HLS_LIVE/mislitaynp/playlist.m3u8
 # ---- Yerel ----
