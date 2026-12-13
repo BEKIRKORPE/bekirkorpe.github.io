@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-12 01:58 UTC",
+ "kontrol": "2026-12-13 00:35 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,13 +12,13 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 222,
-   "belirsiz": 161,
-   "kapali": 28
+   "acik": 218,
+   "belirsiz": 159,
+   "kapali": 34
   },
   "Kazakistan": {
-   "acik": 11,
-   "belirsiz": 31,
+   "acik": 9,
+   "belirsiz": 33,
    "kapali": 2
   },
   "Türkmenistan": {
@@ -47,6 +47,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "5 minut tishiny (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "6 TV Gorlovka (720p) [Geo-blocked]"
   },
   {
@@ -60,6 +64,10 @@
   {
    "ulke": "Rusya",
    "ad": "A2 (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Balabol (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -111,6 +119,14 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Muzhskoy HD (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Nasha Tema (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Nevskiy (1080p)"
   },
   {
@@ -123,7 +139,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Pes (1080p)"
+   "ad": "Perviy otdel (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -132,6 +148,10 @@
   {
    "ulke": "Rusya",
    "ad": "Retro (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Shef (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -150,12 +170,16 @@
    "ad": "TNT4 (576p)"
   },
   {
-   "ulke": "Kazakistan",
-   "ad": "RTG int."
+   "ulke": "Rusya",
+   "ad": "Volleyball (1080p)"
   },
   {
    "ulke": "Kazakistan",
-   "ad": "Silk Way Cinema (1080p) [Geo-blocked]"
+   "ad": "QazSport (480p) [Geo-blocked]"
+  },
+  {
+   "ulke": "Kazakistan",
+   "ad": "RTG int."
   },
   {
    "ulke": "Kırgızistan",
