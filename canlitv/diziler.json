@@ -339,7 +339,8 @@
         "UCYl1npQdrhH71DJvcEi3XLQ",
         "UCq3XnfxI0EhByG2VHMuYZ4w",
         "UCURSfY00AASuqKxT-V2Gi1g",
-        "UCtyrguuhuxJdpWr3Mdt8KRw"
+        "UCtyrguuhuxJdpWr3Mdt8KRw",
+        "UCfxtt5mgO7fAu3Rv_6xMb7Q"
       ],
       "diziler": []
     },
@@ -721,6 +722,38 @@
       "tur": "spor",
       "youtube": [
         "UCqn7r-so0mBLaJTtTms9dAQ"
+      ],
+      "diziler": []
+    },
+    {
+      "ad": "MotoGP",
+      "tur": "spor",
+      "youtube": [
+        "UC8pYaQzbBBXg9GIOHRvTmDQ"
+      ],
+      "diziler": []
+    },
+    {
+      "ad": "CONMEBOL (Güney Amerika)",
+      "tur": "spor",
+      "youtube": [
+        "UCzU8-lZlRfkV3nj0RzAZdrQ"
+      ],
+      "diziler": []
+    },
+    {
+      "ad": "AFC (Asya Kulüp Turnuvaları)",
+      "tur": "spor",
+      "youtube": [
+        "UCnj0TjaM0wyxkAWW_nz8_1g"
+      ],
+      "diziler": []
+    },
+    {
+      "ad": "CAF (Afrika Futbolu)",
+      "tur": "spor",
+      "youtube": [
+        "UCr5K057x3mHroPHsNk9OiwA"
       ],
       "diziler": []
     }
