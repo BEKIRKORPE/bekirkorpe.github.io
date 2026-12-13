@@ -570,20 +570,6 @@
    "yeni": null
   },
   {
-   "ad": "Ekol TV",
-   "id": "ekoltv.tr",
-   "durum": "acik",
-   "adres": [
-    {
-     "url": "https://ekoltv-live.ercdn.net/ekoltv/ekoltv.m3u8",
-     "durum": "ok",
-     "neden": "200",
-     "kapali_sayi": 0
-    }
-   ],
-   "yeni": null
-  },
-  {
    "ad": "Bloomberg HT",
    "id": "bloomberght.tr",
    "durum": "acik",

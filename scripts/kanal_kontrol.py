@@ -143,7 +143,6 @@ def gizle(satirlar, k, on):
 SITE = {
     "TV100": ["https://www.tv100.com/canli-yayin", "https://www.tv100.com/"],
     "Akit TV": ["https://www.akittv.com.tr/canli-yayin"],
-    "TGRT Avrupa": ["https://www.tgrteu.com/canli-yayin", "https://www.tgrteu.com/", "https://www.tgrthaber.com/tgrt-eu-canli-yayin"],
     "TGRT Haber": ["https://www.tgrthaber.com/canli-yayin"],
     "Tele1": ["https://www.tele1.com.tr/canli-yayin"],
     "NOW": ["https://www.nowtv.com.tr/canli-yayin"],
