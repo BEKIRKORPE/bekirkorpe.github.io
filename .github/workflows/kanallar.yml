@@ -1,10 +1,10 @@
 name: Kanal kontrolu (Canli TV)
 
-# 8 saatte bir bütün kanallar denenir. 24 saattir kapalı kanalın resmî sunucusunda yeni adres aranır,
+# Saatte bir bütün kanallar denenir. 24 saattir kapalı kanalın resmî sunucusunda yeni adres aranır,
 # bulunamazsa "Kapalı kanallar" konusu açılır (GitHub e-posta gönderir).
 on:
   schedule:
-    - cron: "41 */8 * * *"
+    - cron: "41 * * * *"
   workflow_dispatch: {}
   push:
     paths:

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Canlı TV — 8 saatte bir BÜTÜN kanalları dener (Bekir: "hangisi çalışmıyor tek tek nereden bileyim").
+Canlı TV — saatte bir BÜTÜN kanalları dener (Bekir: "hangisi çalışmıyor tek tek nereden bileyim").
 
 - canlitv/kanallar.m3u'daki her yayın adresini açar: cevap veriyor mu, gerçekten yayın listesi (#EXTM3U) mi.
 - Not: GitHub'ın sunucuları Türkiye dışında. Türkiye'ye özel (yurt dışına kapalı, 403) yayınlar "belirsiz" sayılır,
@@ -30,7 +30,7 @@ STATE_F = os.path.join(ROOT, "scripts", "kanal_onbellek.json")
 IPTV_ORG = "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u"
 UA = "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Mobile Safari/537.36"
 BUGUN = datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M")
-KAPALI_SAYI = 3          # art arda bu kadar denemede kapalıysa (8 saatte bir → ≈24 saat)
+KAPALI_SAYI = 24         # art arda bu kadar denemede kapalıysa (saatte bir → ≈24 saat)
 
 # Resmî yayın sunucu aileleri: yeni adres SADECE bunlardan biriyse kabul edilir (korsan adres asla girmez)
 RESMI = re.compile(r"(\.trt\.com\.tr|daioncdn\.net|ercdn\.net|mncdn\.com|turknet\.|tv8\.com\.tr|startv\.com\.tr|"
@@ -271,7 +271,7 @@ def github_bildir(kapali):
                 istek(i["url"], {"state": "closed"}, "PATCH")
                 istek(i["url"] + "/comments", {"body": "✅ Bütün kanallar yeniden açıldı."}, "POST")
             return
-        govde = ("@BEKIRKORPE Canlı TV kanal kontrolü (8 saatte bir) bu kanalların **bütün adreslerini kapalı** buldu "
+        govde = ("@BEKIRKORPE Canlı TV kanal kontrolü (saatte bir) bu kanalların **bütün adreslerini kapalı** buldu "
                  "ve resmî sunucularında yeni adres bulamadı:\n\n" +
                  "\n".join(f"- **{k['ad']}** — {k['neden']}" for k in kapali) +
                  "\n\nUygulamada bu kanallar açılmayınca \"biraz bekleyin\" yazar. Claude'a bu listeyi gönder, yeni resmî adresi bulsun."
@@ -279,8 +279,9 @@ def github_bildir(kapali):
         if acik:
             onceki = acik[0].get("body") or ""
             istek(acik[0]["url"], {"body": govde}, "PATCH")
-            # Bekir: 8 saatte bir e-posta → her kontrolde yorum (GitHub her yorumu e-postayla gönderir)
-            istek(acik[0]["url"] + "/comments", {"body": f"@BEKIRKORPE 📺 Kontrol {BUGUN} UTC — açılmayan ve yeni adresi bulunamayan {len(kapali)} kanal:\n\n"
+            # Bekir: 8 saatte bir e-posta (kontrol saatte bir yapılıyor; yorum/e-posta sadece 0, 8, 16 UTC saatlerinde)
+            if datetime.datetime.utcnow().hour % 8 == 0:
+              istek(acik[0]["url"] + "/comments", {"body": f"@BEKIRKORPE 📺 Kontrol {BUGUN} UTC — açılmayan ve yeni adresi bulunamayan {len(kapali)} kanal:\n\n"
                                                        + "\n".join(f"- **{k['ad']}** — {k['neden']}" for k in kapali)}, "POST")
         else:
             istek(api, {"title": "Kapalı kanallar", "body": govde})

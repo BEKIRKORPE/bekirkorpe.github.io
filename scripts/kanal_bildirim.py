@@ -35,6 +35,11 @@ YT_YASAK = {"nowtv.tr"}  # YouTube yayını Türkiye'de kapalı; asla YouTube ye
 ESIK_POPULER_30DK = 20
 ESIK_KUCUK_GUN = 5
 TEKRAR_SAAT = 6
+# Düzeltme denendikten 1 saat sonra bildirim hâlâ geliyorsa (son 60 dakikada ≥2 kişi) çözüm tutmamıştır: 6 saat beklemeden
+# yeni adres aranır. Bir kanal için 24 saatte en çok TEKRAR_MAX deneme (liste şişmesin, e-posta yağmasın).
+TEKRAR_BEKLE_DK = 60
+TEKRAR_MAX = 6
+SUPA_SAAT = "https://njovzzztvxdmrqlfrcvo.supabase.co/rest/v1/rpc/ks_kanal_sorun_saat"
 ONBELLEK = os.path.join(KK.ROOT, "scripts", "bildirim_onbellek.json")
 BASLIK = "Kanal bildirimleri"
 
@@ -86,6 +91,26 @@ def ulke_tetikler(satirlar):
             g["ulke_metin"] = ", ".join(f"{u} {n}" for u, n in sorted(g["ulkeler"].items(), key=lambda x: -x[1]))
             out.append(g)
     return out
+
+
+def tekrar_gerekli(kanal, onb, saatlik, simdi):
+    """Düzeltme sonrası 1 saat geçti ve son 60 dakikada hâlâ ≥2 kişi bildiriyor mu? (saf mantık, test edilebilir)"""
+    son = onb.get(kanal)
+    if not son or kanal not in saatlik:
+        return False
+    if (simdi - datetime.datetime.fromisoformat(son)).total_seconds() < TEKRAR_BEKLE_DK * 60:
+        return False
+    sayac = onb.get("_deneme", {}).get(kanal)
+    if sayac and (simdi - datetime.datetime.fromisoformat(sayac[1])).total_seconds() < 86400 and sayac[0] >= TEKRAR_MAX:
+        return False
+    return True
+
+
+def saatlik_al():
+    req = urllib.request.Request(SUPA_SAAT, data=json.dumps({"p_app": APP}).encode(), method="POST",
+                                 headers={"apikey": ANON, "Authorization": "Bearer " + ANON, "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return {x["kanal"]: x for x in json.load(r)}
 
 
 def ulke_ozet_al():
@@ -276,11 +301,22 @@ def main():
             ana.append({"kanal": k, "ad": g["ad"], "son30": 0, "son24": 0, "tr30": 0, "tr24": 0, "yd30": 0,
                         "yd24": g["toplam"], "tur": "yurt dışı",
                         "neden": f"son 3 günde yurt dışından {g['toplam']} farklı kullanıcı ({g['ulke_metin']})"})
+    try:
+        saatlik = saatlik_al()
+    except Exception as e:
+        saatlik = {}
+        print("Saatlik bildirimler okunamadı:", e, flush=True)
+    for k, x in saatlik.items():   # eşik altında kalsa bile: düzeltilen kanalda hâlâ bildirim varsa yeniden dene
+        if k not in {t["kanal"] for t in ana} and tekrar_gerekli(k, onb, saatlik, simdi):
+            ana.append({"kanal": k, "ad": x.get("ad") or "", "son30": 0, "son24": x["kisi"], "tr30": 0, "tr24": x["kisi"],
+                        "yd30": 0, "yd24": 0, "tur": "tekrar",
+                        "neden": f"düzeltmeden 1 saat sonra son 60 dakikada hâlâ {x['kisi']} kişi açamıyor"})
     for t in ana:
         if t["kanal"] in ulkeler:
             t["ulke_metin"] = ulkeler[t["kanal"]]["ulke_metin"]
         son = onb.get(t["kanal"])
-        if son and (simdi - datetime.datetime.fromisoformat(son)).total_seconds() < TEKRAR_SAAT * 3600:
+        if son and (simdi - datetime.datetime.fromisoformat(son)).total_seconds() < TEKRAR_SAAT * 3600 \
+                and not tekrar_gerekli(t["kanal"], onb, saatlik, simdi):
             continue
         yeni.append(t)
     if not yeni:
@@ -328,6 +364,11 @@ def main():
             if yt:
                 govde += f"  - Robot: kanalın **resmî YouTube canlı yayını yedek olarak eklendi**: {yt}. Adresler açılmazsa uygulama YouTube'dan açar.\n"
         onb[t["kanal"]] = simdi.isoformat(timespec="seconds")
+        sy = onb.setdefault("_deneme", {}).get(t["kanal"])
+        if sy and (simdi - datetime.datetime.fromisoformat(sy[1])).total_seconds() < 86400:
+            onb["_deneme"][t["kanal"]] = [sy[0] + 1, sy[1]]
+        else:
+            onb["_deneme"][t["kanal"]] = [1, simdi.isoformat(timespec="seconds")]
     govde += f"\n_Kontrol: {simdi:%Y-%m-%d %H:%M} UTC_"
     e_posta(govde)
     json.dump(onb, open(ONBELLEK, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
