@@ -378,7 +378,8 @@ def main():
             tekrar = t["tur"] == "tekrar" or tekrar_gerekli(t["kanal"], onb, saatlik, simdi)
             onceki = onb.setdefault("_eklenen", {}).get(t["kanal"], [])
             try:
-                ek = tr_yedek_adres(t["kanal"], t["ad"] or "", sil=onceki if tekrar else (), basa=False,
+                ek = tr_yedek_adres(t["kanal"], t["ad"] or "", sil=onceki if tekrar else (),
+                                    basa=(o is not None and o["durum"] not in ("yenilendi", "acik", "belirsiz")),
                                     kotu=onb.setdefault("_kotu", {}).get(t["kanal"], []))
                 if tekrar and onceki:
                     onb["_kotu"][t["kanal"]] = sorted(set(onb["_kotu"].get(t["kanal"], [])) | set(onceki))[-20:]
@@ -389,7 +390,7 @@ def main():
                 ek = []
                 print("Türkiye yedek adresi aranamadı:", e, flush=True)
             if ek:
-                govde += "  - Robot: Türkiye'den bildirim geldiği için **yedek adres(ler) eklendi** (uygulama ilk adres açılmazsa bunları dener; orijinal adres hep birinci sırada kalır): " + ", ".join(ek) + "\n"
+                govde += "  - Robot: Türkiye'den bildirim geldiği için **yedek adres(ler) eklendi** (uygulama ilk adres açılmazsa bunları dener; kanal robotun testinde de kapalıysa yeni adresler **birinci sıraya** konur, açılıyorsa orijinal adres birinci kalır): " + ", ".join(ek) + "\n"
             elif o is not None and o["durum"] == "acik":
                 govde += "  - Robot: yurt dışından açık görünüyor, Türkiye'den bildirim çok; **yeni yedek adres bulunamadı**. Claude'a söyle, elle bakılsın.\n"
         if (o is None or o["durum"] != "yenilendi") and t["kanal"].lower() not in YT_YASAK:
