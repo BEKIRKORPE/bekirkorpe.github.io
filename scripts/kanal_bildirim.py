@@ -24,7 +24,14 @@ import kanal_kontrol as KK  # noqa: E402
 
 SUPA = "https://njovzzztvxdmrqlfrcvo.supabase.co/rest/v1/rpc/ks_kanal_sorun_ozet"
 ANON = os.environ.get("SUPABASE_ANON") or "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5qb3Z6enp0dnhkbXJxbGZyY3ZvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODQwMjQ1ODUsImV4cCI6MjA5OTYwMDU4NX0.CyqsTEx_XjqmDkN9KzdHmQjmfuE45q9rUONIAniTPPE"
+SUPA_ULKE = "https://njovzzztvxdmrqlfrcvo.supabase.co/rest/v1/rpc/ks_kanal_sorun_ulke_ozet"
 APP = "com.korpesoft.canlitv"
+ESIK_ULKE_KISI = 2      # aynı ülkeden, 3 günde en az bu kadar farklı kullanıcı
+ESIK_ULKE_TOPLAM = 3    # ya da yurt dışının toplamından en az bu kadar kullanıcı
+# Kullanıcıların çoğunun olduğu ülkeler (Avrupa + Azerbaycan/Türk dünyası). ABD vb. çok az kullanıcı olduğu için sayılmaz.
+ONEMLI_ULKE = {"DE", "AZ", "RU", "BG", "FR", "AT", "BE", "CH", "GR", "NL", "GB", "IT", "ES", "SE", "DK", "NO", "PL", "RO",
+               "TM", "UZ", "KZ", "GE", "CY", "MK", "XK", "RS", "BA", "AL", "UA", "IR"}
+YT_YASAK = {"nowtv.tr"}  # YouTube yayını Türkiye'de kapalı; asla YouTube yedeği eklenmez
 ESIK_POPULER_30DK = 20
 ESIK_KUCUK_GUN = 5
 TEKRAR_SAAT = 6
@@ -59,6 +66,33 @@ def tetikler(satirlar, simdi=None):
         elif not pop and r["son24"] >= ESIK_KUCUK_GUN:
             out.append(dict(r, tur="küçük", neden=f"son 24 saatte {r['son24']} farklı kullanıcı (eşik {ESIK_KUCUK_GUN})"))
     return out
+
+
+def ulke_tetikler(satirlar):
+    """satirlar: ks_kanal_sorun_ulke_ozet çıktısı (kanal, ad, ulke, kisi24, kisi3g) → yurt dışında açılmadığı bildirilen
+    kanallar. Aynı ülkeden ESIK_ULKE_KISI kişi ya da toplam ESIK_ULKE_TOPLAM kişi (saf mantık, test edilebilir)."""
+    gruplar = {}
+    for r in satirlar:
+        if r["ulke"] not in ONEMLI_ULKE:
+            continue
+        g = gruplar.setdefault(r["kanal"], {"kanal": r["kanal"], "ad": r.get("ad") or "", "ulkeler": {}})
+        g["ulkeler"][r["ulke"]] = max(r["kisi3g"], g["ulkeler"].get(r["ulke"], 0))
+    out = []
+    for g in gruplar.values():
+        toplam = sum(g["ulkeler"].values())
+        en_cok = max(g["ulkeler"].values())
+        if en_cok >= ESIK_ULKE_KISI or toplam >= ESIK_ULKE_TOPLAM:
+            g["toplam"] = toplam
+            g["ulke_metin"] = ", ".join(f"{u} {n}" for u, n in sorted(g["ulkeler"].items(), key=lambda x: -x[1]))
+            out.append(g)
+    return out
+
+
+def ulke_ozet_al():
+    req = urllib.request.Request(SUPA_ULKE, data=json.dumps({"p_app": APP}).encode(), method="POST",
+                                 headers={"apikey": ANON, "Authorization": "Bearer " + ANON, "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.load(r)
 
 
 def ozet_al():
@@ -229,8 +263,22 @@ def main():
         onb = json.load(open(ONBELLEK, encoding="utf-8"))
     except Exception:
         onb = {}
+    try:
+        ulkeler = {g["kanal"]: g for g in ulke_tetikler(ulke_ozet_al())}
+    except Exception as e:
+        ulkeler = {}
+        print("Ülke bildirimleri okunamadı:", e, flush=True)
     yeni = []
-    for t in tetikler(satirlar):
+    ana = tetikler(satirlar)
+    ana_idler = {t["kanal"] for t in ana}
+    for k, g in ulkeler.items():
+        if k not in ana_idler:
+            ana.append({"kanal": k, "ad": g["ad"], "son30": 0, "son24": 0, "tr30": 0, "tr24": 0, "yd30": 0,
+                        "yd24": g["toplam"], "tur": "yurt dışı",
+                        "neden": f"son 3 günde yurt dışından {g['toplam']} farklı kullanıcı ({g['ulke_metin']})"})
+    for t in ana:
+        if t["kanal"] in ulkeler:
+            t["ulke_metin"] = ulkeler[t["kanal"]]["ulke_metin"]
         son = onb.get(t["kanal"])
         if son and (simdi - datetime.datetime.fromisoformat(son)).total_seconds() < TEKRAR_SAAT * 3600:
             continue
@@ -248,7 +296,9 @@ def main():
     govde = "@BEKIRKORPE 📢 Kullanıcılar bu kanallar için \"açılmıyor\" dedi:\n"
     for t in yeni:
         o = sonuc.get(t["kanal"].lower())
-        govde += f"\n- **{t['ad'] or t['kanal']}** ({t['tur']}) — {t['neden']}. Türkiye {t['son24']-t['yd24']}, yurt dışı {t['yd24']} (24 saat)\n"
+        govde += f"\n- **{t['ad'] or t['kanal']}** ({t['tur']}) — {t['neden']}. Türkiye {t['son24']-t['yd24'] if t['tur'] != 'yurt dışı' else 0}, yurt dışı {t['yd24']} (24 saat/3 gün)\n"
+        if t.get("ulke_metin"):
+            govde += f"  - Ülkelere göre (3 gün, farklı kullanıcı): {t['ulke_metin']}\n"
         if o is None:
             govde += "  - Robot: bu kanalın sunucudan denenecek doğrudan adresi yok (YouTube/yedek). Kanalı elle kontrol et.\n"
         elif o["durum"] == "yenilendi":
@@ -269,7 +319,7 @@ def main():
                 govde += "  - Robot: Türkiye'den bildirim geldiği için **yedek adres(ler) eklendi** (uygulama ilk adres açılmazsa bunları dener): " + ", ".join(ek) + "\n"
             elif o is not None and o["durum"] == "acik":
                 govde += "  - Robot: yurt dışından açık görünüyor, Türkiye'den bildirim çok; **yeni yedek adres bulunamadı**. Claude'a söyle, elle bakılsın.\n"
-        if o is None or o["durum"] != "yenilendi":
+        if (o is None or o["durum"] != "yenilendi") and t["kanal"].lower() not in YT_YASAK:
             try:
                 yt = youtube_yedek(t["kanal"], t["ad"] or "")
             except Exception as e:
