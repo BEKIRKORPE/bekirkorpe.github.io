@@ -1,37 +1,16 @@
 import json, urllib.request, urllib.parse
 D=json.load(open('canlitv/diziler.json')); KEY=D['apiKey']
-F=json.load(open('canlitv/filmler.json'))
 def api(p,**q):
     q['key']=KEY
     try: return json.load(urllib.request.urlopen('https://www.googleapis.com/youtube/v3/'+p+'?'+urllib.parse.urlencode(q),timeout=30))
     except Exception as e: print('ERR',p,e); return {}
-src=[]
-for k in D['kanallar']:
-    y=k.get('youtube') or []
-    src+= y if isinstance(y,list) else [y]
-    for p in k.get('programlar',[]) or []:
-        y=p.get('youtube') or []; src+= y if isinstance(y,list) else [y]
-src+=[k['src'] for k in F['kanallar']]
-ids=set()
-for s in src:
-    if not isinstance(s,str): continue
-    if s.startswith('@'):
-        ids|= {x['id'] for x in api('channels',part='id',forHandle=s).get('items',[])}
-    elif s.startswith('user:'):
-        ids|= {x['id'] for x in api('channels',part='id',forUsername=s[5:]).get('items',[])}
-    else: ids.add(s)
-print('MEVCUT',len(ids))
-def ara(etiket,qs,esik,region='TR',lang='tr'):
-    seen=set()
-    for q in qs:
-        r=api('search',part='snippet',q=q,type='channel',maxResults=25,regionCode=region,relevanceLanguage=lang)
-        cid=[i['id']['channelId'] for i in r.get('items',[]) if i['id']['channelId'] not in ids and i['id']['channelId'] not in seen]
-        seen|=set(cid)
-        if cid:
-            for x in api('channels',part='snippet,statistics,status',id=','.join(cid[:50])).get('items',[]):
-                s=int(x['statistics'].get('subscriberCount') or 0)
-                if s>=esik: print(etiket,'['+q+']',x['id'],'|',x['snippet']['title'],'|',x['snippet'].get('customUrl'),'|',s,'|',x['statistics'].get('videoCount'),'|',x['snippet'].get('country'),'|',x['snippet']['description'][:160].replace('\n',' '))
-ara('CZ',['Niloya','Elif ve Arkadaşları','Kral Şakir','Akıllı Tavşan Momo','Keloğlan Masalları','Leo Tamirci','Caillou Türkçe','Şirinler Türkçe','Tom ve Jerry Türkçe','Hey Duggee Türkçe','Grizzy ve Lemmings','Zig ve Sharko','Mansur Bey Çiftliği','Cocomelon Türkçe','Little Angel Türkçe','Bebefinn Türkçe','Pinkfong Türkçe','Tayo Türkçe','Maşa ile Koca Ayı','Om Nom Türkçe','Konuşan Tom Türkçe','Kuzucuk Shaun Türkçe','Pepee','Rafadan Tayfa','Kukuli','Paw Patrol Türkçe','Peppa Pig Türkçe','Pocoyo Türkçe','Oddbods Türkçe','Larva Türkçe'],100000)
-ara('CZ',['Booba Türkçe','Kedicikler Türkçe','Pororo Türkçe','Süper Kanatlar Türkçe','Mucize Uğur Böceği ile Kara Kedi','Barbie Türkçe','LEGO Türkçe','Thomas ve Arkadaşları Türkçe','Cartoon Network Türkiye','Disney Türkiye','Nickelodeon Türkiye','Minika Çocuk','Baby Shark Türkçe','Lucas ve Arkadaşları','Dünya Masalları Türkçe','Masal Dinle resmi','Ben ve Fil','Kare Kafa Bob Türkçe','Scooby Doo Türkçe','Looney Tunes Türkçe','Pembe Panter Türkçe','Woody Woodpecker Türkçe','Garfield Türkçe','Ninjago Türkçe','Transformers Türkçe','Sonic Türkçe','Pokemon Türkçe resmi','Beyblade Türkçe','Winx Türkçe','Mickey Mouse Türkçe'],100000)
-ara('FL',['Türk filmleri full HD resmi','yerli film tek parça resmi kanal','BKM film','Böcek Yapım film','Pana Film','Mars Production film','Bir Film','Plato Film','TME Films','komedi filmi full izle yerli','Kemal Sunal filmleri resmi','Şener Şen filmleri','Yeşilçam Sinema','Türk Sineması arşiv','Kanal D film','tabii film'],100000)
-ara('SP',['Süper Lig özet resmi','TFF 1. Lig özetleri','Trendyol 1.Lig','Eredivisie official','Swiss Super League','Super League Greece','Brasileirao official','Danish Superliga','Allsvenskan','Eliteserien','Austrian Bundesliga','Czech First League','Ukrainian Premier League','Russian Premier League','A-League','EHF Champions League','Premier Padel','World Snooker Tour','PDC Darts','Formula E','UFC','Wimbledon','Roland-Garros','US Open Tennis','Olympics','IndyCar','NASCAR','WRC rally','BWF badminton','World Aquatics'],500000,region='US',lang='en')
+C=['UCEjjDxRBjrbZ65gABYBfROQ','UCH6vXjt-BA7QHl0KnfL-7RQ','UCfxtt5mgO7fAu3Rv_6xMb7Q','UCURSfY00AASuqKxT-V2Gi1g','UCtQvrl_0E7ozHb_c8Fy4oWA','UCNejE03PzpBBfX9NNEVRLCQ',
+ 'UCj_mFUb-47d9QNiJ5556LjQ','UC4yQCVlLhTmOqX5kUkAGr0g','UC0fXNmjDoC7ckPyT6qM8Urw','UCOlSkLGHRG-Xg_S4Tit9sWw','UCWjVfZ3VnyUwBEOkuOlaU3g','UCaXP8Tb2QIjk2q3VHyLjD1Q','UC3OUMU3s7Oy6Ta0wnpZFBWw','UCbxK6jzYms1iMkU9Kwvl0sA']
+for x in api('channels',part='snippet,statistics,contentDetails,brandingSettings',id=','.join(C)).get('items',[]):
+    print('CH',x['id'],'|',x['snippet']['title'],'|',x['statistics'].get('subscriberCount'),'|',x['snippet'].get('defaultLanguage'),'|',x['snippet'].get('country'))
+    up=x['contentDetails']['relatedPlaylists']['uploads']
+    vids=[i['contentDetails']['videoId'] for i in api('playlistItems',part='contentDetails',playlistId=up,maxResults=8).get('items',[])]
+    if vids:
+        for v in api('videos',part='snippet,contentDetails,status',id=','.join(vids)).get('items',[]):
+            print('  VID',v['contentDetails']['duration'],'|',v['contentDetails'].get('licensedContent'),'|',v['status'].get('embeddable'),'|',v['snippet'].get('defaultAudioLanguage'),'|',v['snippet']['publishedAt'][:10],'|',v['snippet']['title'][:80])
+    print('  PL',' ; '.join(i['snippet']['title'][:40] for i in api('playlists',part='snippet',channelId=x['id'],maxResults=10).get('items',[])))
