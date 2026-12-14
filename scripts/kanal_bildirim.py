@@ -233,7 +233,7 @@ def tr_sorunlu_mu(t):
 def tr_yedek_adres(tid, ad, dene=None, iptv=None, tahmin=None, sil=(), basa=False, kotu=()):
     """Kanala çalışan yedek adresler ekler (en çok TR_YEDEK_MAX). Dönüş: eklenen adreslerin listesi.
     sil: robotun daha önce eklediği ama işe yaramayan adresler → listeden silinir (orijinal adreslere dokunulmaz).
-    basa: True ise yeni adresler kanalın BİRİNCİ sırasına konur (kullanıcı çalışmayan adreste 30 sn beklemesin).
+    basa: True ise yeni adresler kanalın birinci sırasına konur (robot bunu KULLANMAZ: orijinal adres hep ilk sırada kalır).
     kotu: daha önce işe yaramadığı anlaşılan adresler, bir daha aday olmaz."""
     dene = dene or KK.dene
     satirlar = open(KK.M3U, encoding="utf-8").read().split("\n")
@@ -378,7 +378,7 @@ def main():
             tekrar = t["tur"] == "tekrar" or tekrar_gerekli(t["kanal"], onb, saatlik, simdi)
             onceki = onb.setdefault("_eklenen", {}).get(t["kanal"], [])
             try:
-                ek = tr_yedek_adres(t["kanal"], t["ad"] or "", sil=onceki if tekrar else (), basa=tekrar,
+                ek = tr_yedek_adres(t["kanal"], t["ad"] or "", sil=onceki if tekrar else (), basa=False,
                                     kotu=onb.setdefault("_kotu", {}).get(t["kanal"], []))
                 if tekrar and onceki:
                     onb["_kotu"][t["kanal"]] = sorted(set(onb["_kotu"].get(t["kanal"], [])) | set(onceki))[-20:]
@@ -389,7 +389,7 @@ def main():
                 ek = []
                 print("Türkiye yedek adresi aranamadı:", e, flush=True)
             if ek:
-                govde += "  - Robot: Türkiye'den bildirim geldiği için **yedek adres(ler) eklendi** (uygulama ilk adres açılmazsa bunları dener; tekrar denemede **birinci sıraya** konur): " + ", ".join(ek) + "\n"
+                govde += "  - Robot: Türkiye'den bildirim geldiği için **yedek adres(ler) eklendi** (uygulama ilk adres açılmazsa bunları dener; orijinal adres hep birinci sırada kalır): " + ", ".join(ek) + "\n"
             elif o is not None and o["durum"] == "acik":
                 govde += "  - Robot: yurt dışından açık görünüyor, Türkiye'den bildirim çok; **yeni yedek adres bulunamadı**. Claude'a söyle, elle bakılsın.\n"
         if (o is None or o["durum"] != "yenilendi") and t["kanal"].lower() not in YT_YASAK:
