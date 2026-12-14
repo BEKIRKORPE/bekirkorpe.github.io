@@ -428,12 +428,6 @@ https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="Kanal34.tr" group-title="Yerel",Kanal 34
 https://live.euromediacenter.com/kanal34/index.m3u8
 #EXTINF:-1 tvg-id="TRT3.tr" group-title="Spor",TRT 3
-https://trt.daioncdn.net/trtspor/master.m3u8?app=web&platform=trtspor
-#EXTINF:-1 tvg-id="TRT3.tr" group-title="Spor",TRT 3
-https://trt.daioncdn.net/trtspor/master_1440p.m3u8?platform=trtspor&app=9b65474e-8197-4899-aabb-321fcf6dd9eb&ce=2
-#EXTINF:-1 tvg-id="TRT3.tr" group-title="Spor",TRT 3
-https://trt.daioncdn.net/trtspor/master.m3u8?platform=trtspor&app=9b65474e-8197-4899-aabb-321fcf6dd9eb&ce=2
-#EXTINF:-1 tvg-id="TRT3.tr" group-title="Spor",TRT 3
 https://tv-trt3.live.trt.com.tr/master.m3u8
 # ---- Yeni (otomatik) ----
 #EXTINF:-1 tvg-id="4UTV.tr" tvg-country="TR" group-title="Yeni",4U TV
