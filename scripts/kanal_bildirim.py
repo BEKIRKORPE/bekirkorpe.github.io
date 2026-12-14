@@ -230,8 +230,11 @@ def tr_sorunlu_mu(t):
     return (pop and t.get("tr30", 0) >= ESIK_POPULER_30DK) or (not pop and t.get("tr24", 0) >= ESIK_KUCUK_GUN)
 
 
-def tr_yedek_adres(tid, ad, dene=None, iptv=None, tahmin=None):
-    """Kanala çalışan yedek adresler ekler (en çok TR_YEDEK_MAX). Dönüş: eklenen adreslerin listesi."""
+def tr_yedek_adres(tid, ad, dene=None, iptv=None, tahmin=None, sil=(), basa=False, kotu=()):
+    """Kanala çalışan yedek adresler ekler (en çok TR_YEDEK_MAX). Dönüş: eklenen adreslerin listesi.
+    sil: robotun daha önce eklediği ama işe yaramayan adresler → listeden silinir (orijinal adreslere dokunulmaz).
+    basa: True ise yeni adresler kanalın BİRİNCİ sırasına konur (kullanıcı çalışmayan adreste 30 sn beklemesin).
+    kotu: daha önce işe yaramadığı anlaşılan adresler, bir daha aday olmaz."""
     dene = dene or KK.dene
     satirlar = open(KK.M3U, encoding="utf-8").read().split("\n")
     bit = next((i for i, l in enumerate(satirlar) if l.startswith("# --- Dünya: kapalı")), len(satirlar))
@@ -247,7 +250,28 @@ def tr_yedek_adres(tid, ad, dene=None, iptv=None, tahmin=None):
                 idx.append(i)
                 if i + 1 < len(satirlar):
                     mevcut.add(satirlar[i + 1].replace("#KAPALI|", "").strip())
+    sil = set(sil)
+    kotu = set(kotu) | sil
+    if sil:
+        # silinecek (robotun eklediği, tutmayan) adresleri çıkar; kanalda en az bir adres kalmalı
+        kalan = mevcut - sil
+        if kalan and idx:
+            for i in sorted(idx, reverse=True):
+                if i + 1 < len(satirlar) and satirlar[i + 1].replace("#KAPALI|", "").strip() in sil:
+                    del satirlar[i:i + 2]
+            mevcut = kalan
+            idx = []
+            for i in range(min(bit, len(satirlar))):
+                l = satirlar[i].replace("#KAPALI|", "", 1) if satirlar[i].startswith("#KAPALI|") else satirlar[i]
+                if l.startswith("#EXTINF"):
+                    t = (re.search(r'tvg-id="([^"]*)"', l) or [None, ""])[1].lower().split("@")[0]
+                    if (tidk and t == tidk) or (not tidk and sade(l.rsplit(",", 1)[-1]) == sade(ad)):
+                        idx.append(i)
+        else:
+            sil = set()
     if not idx or len(mevcut) >= TR_ADRES_TAVAN:
+        if sil:
+            open(KK.M3U, "w", encoding="utf-8").write("\n".join(satirlar))
         return []   # kanalın zaten yeterince adresi var; liste şişmesin
     adaylar = []
     for u in (iptv() if iptv else KK.iptv_org()).get(tidk, []):
@@ -257,7 +281,7 @@ def tr_yedek_adres(tid, ad, dene=None, iptv=None, tahmin=None):
             adaylar.extend((tahmin or KK.tahminler)(u))
     yeni = []
     for u in adaylar:
-        if u in mevcut or u in yeni or len(yeni) >= TR_YEDEK_MAX:
+        if u in mevcut or u in kotu or u in yeni or len(yeni) >= TR_YEDEK_MAX:
             continue
         try:
             durum = dene(u)[0]
@@ -266,12 +290,17 @@ def tr_yedek_adres(tid, ad, dene=None, iptv=None, tahmin=None):
         if durum == "ok":
             yeni.append(u)
     if not yeni:
+        if sil:
+            open(KK.M3U, "w", encoding="utf-8").write("\n".join(satirlar))
         return []
     ilk = satirlar[idx[0]].replace("#KAPALI|", "")
     ekle = []
     for u in yeni:
         ekle += [ilk, u]
-    satirlar[idx[-1] + 2:idx[-1] + 2] = ekle
+    if basa:
+        satirlar[idx[0]:idx[0]] = ekle
+    else:
+        satirlar[idx[-1] + 2:idx[-1] + 2] = ekle
     open(KK.M3U, "w", encoding="utf-8").write("\n".join(satirlar))
     print("Türkiye için yedek adres eklendi:", ad, yeni, flush=True)
     return yeni
@@ -345,14 +374,22 @@ def main():
             govde += "  - Robot: yurt dışından denenemedi (Türkiye'ye özel adres). Kullanıcılar açamıyorsa adres değişmiş olabilir; Claude'a yeni adres bulmasını söyle.\n"
         else:
             govde += "  - Robot: **bütün adresler kapalı**, resmî sunucuda yeni adres bulunamadı. Claude'a söyle, yeni adres bulunsun.\n"
-        if (o is None or o["durum"] != "yenilendi") and tr_sorunlu_mu(t):
+        if (o is None or o["durum"] != "yenilendi") and (tr_sorunlu_mu(t) or t["tur"] in ("tekrar", "yurt dışı")):
+            tekrar = t["tur"] == "tekrar" or tekrar_gerekli(t["kanal"], onb, saatlik, simdi)
+            onceki = onb.setdefault("_eklenen", {}).get(t["kanal"], [])
             try:
-                ek = tr_yedek_adres(t["kanal"], t["ad"] or "")
+                ek = tr_yedek_adres(t["kanal"], t["ad"] or "", sil=onceki if tekrar else (), basa=tekrar,
+                                    kotu=onb.setdefault("_kotu", {}).get(t["kanal"], []))
+                if tekrar and onceki:
+                    onb["_kotu"][t["kanal"]] = sorted(set(onb["_kotu"].get(t["kanal"], [])) | set(onceki))[-20:]
+                    govde += f"  - Robot: önceki bildirimden sonra eklenen ve işe yaramayan {len(onceki)} adres **silindi**.\n"
+                if ek:
+                    onb["_eklenen"][t["kanal"]] = ek if tekrar else list(onceki) + ek
             except Exception as e:
                 ek = []
                 print("Türkiye yedek adresi aranamadı:", e, flush=True)
             if ek:
-                govde += "  - Robot: Türkiye'den bildirim geldiği için **yedek adres(ler) eklendi** (uygulama ilk adres açılmazsa bunları dener): " + ", ".join(ek) + "\n"
+                govde += "  - Robot: Türkiye'den bildirim geldiği için **yedek adres(ler) eklendi** (uygulama ilk adres açılmazsa bunları dener; tekrar denemede **birinci sıraya** konur): " + ", ".join(ek) + "\n"
             elif o is not None and o["durum"] == "acik":
                 govde += "  - Robot: yurt dışından açık görünüyor, Türkiye'den bildirim çok; **yeni yedek adres bulunamadı**. Claude'a söyle, elle bakılsın.\n"
         if (o is None or o["durum"] != "yenilendi") and t["kanal"].lower() not in YT_YASAK:
