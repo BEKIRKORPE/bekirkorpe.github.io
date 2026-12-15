@@ -48,9 +48,9 @@ https://ciner-live.ercdn.net/showtv/showtv.m3u8
 #EXTINF:-1 tvg-id="ShowTV.tr" tvg-logo="https://i.imgur.com/1l7SCCu.png" group-title="Ulusal",Show TV
 https://ciner-live.daioncdn.net/showtv/showtv.m3u8
 #EXTINF:-1 tvg-id="NOWTV.tr" group-title="Ulusal",NOW
-https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=Pr2mc2uLqF5XtCShVK2DnA&e=1797277858
+https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=__3az5iHHDNM2hoqCbimMg&e=1797353410
 #EXTINF:-1 tvg-id="NOWTV.tr" group-title="Ulusal",NOW
-https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=Pr2mc2uLqF5XtCShVK2DnA&e=1797277858
+https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=__3az5iHHDNM2hoqCbimMg&e=1797353410
 #EXTINF:-1 tvg-id="NOWTV.tr" group-title="Ulusal",NOW
 https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608
 #EXTINF:-1 tvg-id="TV8.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png" group-title="Ulusal",TV8
