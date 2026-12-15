@@ -1,0 +1,64 @@
+name: Gecici kaynak arama (silinecek)
+on:
+  push:
+    paths:
+      - ".github/workflows/gecici_kaynak_ara.yml"
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  ara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ara
+        shell: python3 {0}
+        run: |
+          import json, urllib.request, urllib.parse
+          d = json.load(open('canlitv/diziler.json')); f = json.load(open('canlitv/filmler.json'))
+          KEY = d['apiKey']
+          def api(path, **p):
+              p['key'] = KEY
+              u = 'https://www.googleapis.com/youtube/v3/' + path + '?' + urllib.parse.urlencode(p)
+              try:
+                  return json.load(urllib.request.urlopen(u, timeout=20))
+              except Exception as e:
+                  print('HATA', path, e, getattr(e, 'read', lambda: b'')()[:300]); return {}
+          known = set(); handles = set()
+          def add(s):
+              s = s.strip()
+              if s.startswith('UC'): known.add(s)
+              elif s.startswith('@'): handles.add(s)
+          for k in d['kanallar']:
+              for s in k.get('youtube', []): add(s)
+              for p in k.get('programlar', []):
+                  y = p.get('youtube'); [add(x) for x in (y if isinstance(y, list) else [y])]
+          for k in f['kanallar']: add(k['src'])
+          for h in sorted(handles):
+              r = api('channels', part='id', forHandle=h)
+              for it in r.get('items', []): known.add(it['id'])
+          print('bilinen', len(known))
+          Q = {
+           'cizgi': ['çizgi film resmi kanal', 'çizgi film Türkçe tüm bölümler', 'official cartoon channel full episodes', 'kids animated series official', 'animasyon dizisi resmi', 'cartoon for kids official channel', 'çocuk animasyon dizisi bölüm'],
+           'film': ['türk filmi tek parça resmi kanal', 'yerli film full izle yapım', 'film yapım şirketi türk filmleri', 'komedi filmi tek parça türk'],
+           'spor': ['maç özeti resmi kanal', 'official league highlights', 'match highlights official channel'],
+          }
+          for grup, qs in Q.items():
+              ids = {}
+              for q in qs:
+                  r = api('search', part='snippet', q=q, type='channel', maxResults=25, regionCode='TR')
+                  for it in r.get('items', []):
+                      ids[it['snippet']['channelId']] = q
+              yeni = [i for i in ids if i not in known]
+              rows = []
+              for i in range(0, len(yeni), 50):
+                  r = api('channels', part='snippet,statistics', id=','.join(yeni[i:i+50]))
+                  for it in r.get('items', []):
+                      s = it['statistics']; sn = it['snippet']
+                      subs = int(s.get('subscriberCount', 0) or 0)
+                      rows.append((subs, it['id'], sn['title'], sn.get('customUrl', ''), s.get('videoCount'), sn.get('country', ''), sn.get('description', '')[:140].replace('\n', ' ')))
+              rows.sort(reverse=True)
+              print('=====', grup)
+              for r in rows:
+                  if r[0] >= 50000: print('|'.join(map(str, r)))
