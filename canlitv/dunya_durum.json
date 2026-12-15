@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-14 06:46 UTC",
+ "kontrol": "2026-12-15 07:59 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,13 +12,13 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 219,
-   "belirsiz": 162,
-   "kapali": 30
+   "acik": 213,
+   "belirsiz": 167,
+   "kapali": 31
   },
   "Kazakistan": {
-   "acik": 12,
-   "belirsiz": 31,
+   "acik": 9,
+   "belirsiz": 34,
    "kapali": 1
   },
   "Türkmenistan": {
@@ -47,10 +47,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "5 minut tishiny (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "6 TV Gorlovka (720p) [Geo-blocked]"
   },
   {
@@ -71,6 +67,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Channel 8 (Russia) (576p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Evrokino (576p)"
   },
   {
@@ -84,10 +84,6 @@
   {
    "ulke": "Rusya",
    "ad": "First Music Channel Russia (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "FON TV (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -111,6 +107,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Muzhskoy HD (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Nevskiy (1080p)"
   },
   {
@@ -119,11 +119,15 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Otkritiy mir. Zdorove (576p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Patriot (720p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "Pes (1080p)"
+   "ad": "Perviy otdel (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -155,7 +159,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "VIVA Russia (1080p)"
+   "ad": "Volleyball (1080p)"
   },
   {
    "ulke": "Kazakistan",
