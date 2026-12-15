@@ -39,26 +39,41 @@ jobs:
               r = api('channels', part='id', forHandle=h)
               for it in r.get('items', []): known.add(it['id'])
           print('bilinen', len(known))
-          Q = {
-           'cizgi': ['çizgi film resmi kanal', 'çizgi film Türkçe tüm bölümler', 'official cartoon channel full episodes', 'kids animated series official', 'animasyon dizisi resmi', 'cartoon for kids official channel', 'çocuk animasyon dizisi bölüm'],
-           'film': ['türk filmi tek parça resmi kanal', 'yerli film full izle yapım', 'film yapım şirketi türk filmleri', 'komedi filmi tek parça türk'],
-           'spor': ['maç özeti resmi kanal', 'official league highlights', 'match highlights official channel'],
-          }
-          for grup, qs in Q.items():
-              ids = {}
-              for q in qs:
-                  r = api('search', part='snippet', q=q, type='channel', maxResults=25, regionCode='TR')
-                  for it in r.get('items', []):
-                      ids[it['snippet']['channelId']] = q
-              yeni = [i for i in ids if i not in known]
-              rows = []
-              for i in range(0, len(yeni), 50):
-                  r = api('channels', part='snippet,statistics', id=','.join(yeni[i:i+50]))
-                  for it in r.get('items', []):
-                      s = it['statistics']; sn = it['snippet']
-                      subs = int(s.get('subscriberCount', 0) or 0)
-                      rows.append((subs, it['id'], sn['title'], sn.get('customUrl', ''), s.get('videoCount'), sn.get('country', ''), sn.get('description', '')[:140].replace('\n', ' ')))
-              rows.sort(reverse=True)
-              print('=====', grup)
-              for r in rows:
-                  if r[0] >= 50000: print('|'.join(map(str, r)))
+          cz=[k for k in d['kanallar'] if k.get('tur')=='cizgi'][0]['youtube']
+          czid=[]
+          for s in cz:
+              if s.startswith('UC'): czid.append(s)
+              elif s.startswith('@'):
+                  r=api('channels',part='id',forHandle=s); czid+= [it['id'] for it in r.get('items',[])]
+          print('===== mevcut cizgi')
+          for i in range(0,len(czid),50):
+              r=api('channels',part='snippet,statistics',id=','.join(czid[i:i+50]))
+              for it in r.get('items',[]): print(it['statistics'].get('subscriberCount'),'|',it['snippet']['title'])
+          print('===== mevcut film/spor')
+          for i in range(0,len(known),50):
+              ids=[x for x in list(known)[i:i+50] if x not in czid]
+              if not ids: continue
+              r=api('channels',part='snippet',id=','.join(ids))
+              for it in r.get('items',[]): print(it['id'],'|',it['snippet']['title'])
+          import re
+          def dur(s):
+              m=re.match(r'PT(?:(\d+)H)?(?:(\d+)M)?',s or ''); return int(m.group(1) or 0)*60+int(m.group(2) or 0) if m else 0
+          adaylar=['UCM88mtSE0zRTn5ae4EbYcuw','UCeY4C8Sbx8B4bIyREPSvORQ','UCgDFVgTnw_W5DftgN2NQApQ','UCyG6ZCj6weaA2_JvnUWWlVA','UCu59yAFE8fM0sVNTipR4edw','UC_sDaeiUkyiyoYqgV2lIKew','UCOOi7JtIMDaYsaUjDBSTSIQ','UCCm7h1oHcifE3QZNjLp_hxA','UCLhDr8KIp2wlaSQAK_KviaQ','UC16edy3furljwD9--NLhllg','UC27S9od76EUQNvKjhNv8N9Q','UCoLrcjPV5PbUrUyXq5mjc_A','UCLJVUlpsxZcIMECVDcZaM2g','UC6OGLjC6j7iVV1d7VtusXxQ','UCoIUysIrvGxoDw-GkdOGjRw','UCmw7e_6j2TSWCKeaZALjyuA','UC2FPgoGMzJdDvsQqF8Bsiww','UCISjo5ustdMBVKEuwMvT4Hw','UCXXUp-0D44cb7dH6yGbNZeA','UCLcWLdQpT7b_ckwkr6K7KPQ','UCUYBU3FVNCk8ur-FmJwHtRg']
+          r=api('channels',part='snippet,contentDetails,statistics',id=','.join(adaylar))
+          for it in r.get('items',[]):
+              up=it['contentDetails']['relatedPlaylists']['uploads']
+              pl=api('playlistItems',part='contentDetails',playlistId=up,maxResults=15)
+              vids=[x['contentDetails']['videoId'] for x in pl.get('items',[])]
+              v=api('videos',part='snippet,contentDetails',id=','.join(vids))
+              print('#####',it['id'],it['snippet']['title'],it['statistics'].get('subscriberCount'),it['snippet'].get('publishedAt','')[:10])
+              print('   ', (it['snippet'].get('description') or '')[:300].replace('\n',' '))
+              for x in v.get('items',[])[:10]:
+                  print('    -',dur(x['contentDetails']['duration']),'dk |',x['snippet']['publishedAt'][:10],'|',x['snippet']['title'][:90])
+          ek=['Pingu Türkçe','Şirinler Türkçe resmi','Maşa ile Koca Ayı Türkçe','Oko Lele Türkçe','Booba Türkçe','Zig ve Sharko Türkçe','Garfield Türkçe','Bing Türkçe','Octonauts Türkçe','Minuscule Türkçe']
+          for q in ek:
+              r=api('search',part='snippet',q=q,type='channel',maxResults=5,regionCode='TR')
+              ids=[it['snippet']['channelId'] for it in r.get('items',[])]
+              if not ids: continue
+              c=api('channels',part='snippet,statistics',id=','.join(ids))
+              for it in c.get('items',[]):
+                  print('ARA',q,'|',it['id'],'|',it['snippet']['title'],'|',it['statistics'].get('subscriberCount'),'|',it['snippet'].get('customUrl'),'|', 'BILINEN' if it['id'] in known else '')
