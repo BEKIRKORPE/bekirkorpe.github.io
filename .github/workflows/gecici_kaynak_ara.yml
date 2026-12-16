@@ -39,18 +39,19 @@ jobs:
               r = api('channels', part='id', forHandle=h)
               for it in r.get('items', []): known.add(it['id'])
           print('bilinen', len(known))
-          print('===== mevcut cizgi adlari')
-          cz=[x for x in [k for k in d['kanallar'] if k.get('tur')=='cizgi'][0]['youtube'] if x.startswith('UC')]
-          for i in range(0,len(cz),50):
-              r=api('channels',part='snippet',id=','.join(cz[i:i+50]))
-              print(' ; '.join(it['snippet']['title'] for it in r.get('items',[])))
-          ek=['Şirinler Türkçe','The Smurfs official','Oko Lele','Booba Türkçe','Zig and Sharko official','Garfield official','Bing Bunny official','Octonauts official','Shaun the Sheep official','Timmy Time','Peppa Pig Türkçe resmi','PAW Patrol Türkçe','Larva official cartoon','Pororo Türkçe','Kukuli resmi','Leo ve Tig','Tom and Jerry official','Looney Tunes official','Ben 10 official','Pocoyo Türkçe','Maşa ile Koca Ayı','Bluey official','Om Nom Türkçe','Trotro','Grizzy and the Lemmings official',
-              'Yeşilçam film resmi kanal','Türk filmi tek parça resmi','yerli film full HD resmi yapım',
-              'Eredivisie official','Brasileirão oficial','Basketbol Süper Ligi resmi','EHF handball official','World Athletics official','Wimbledon official','Roland-Garros official','US Open tennis official','World Snooker Tour','PDC darts official','Austrian Bundesliga official','Swiss Super League official','Superliga Danmark officiel','Super League Greece official']
-          for q in ek:
-              r=api('search',part='snippet',q=q,type='channel',maxResults=5)
-              ids=[it['snippet']['channelId'] for it in r.get('items',[])]
-              if not ids: continue
-              c=api('channels',part='snippet,statistics',id=','.join(ids))
-              for it in c.get('items',[]):
-                  print('ARA',q,'|',it['id'],'|',it['snippet']['title'],'|',it['statistics'].get('subscriberCount'),'|',it['snippet'].get('customUrl'),'|', 'BILINEN' if it['id'] in known else '')
+          import re
+          def dur(s):
+              m=re.match(r'PT(?:(\d+)H)?(?:(\d+)M)?',s or ''); return int(m.group(1) or 0)*60+int(m.group(2) or 0) if m else 0
+          adaylar=['UC9trsD1jCTXXtN3xIOIU8gg','UCQm7lPfyFeVL8CBGDtT1ARQ','UCXLLQkbYE-G9jYrra7R4Qsw','UCstNioB2LjSqABXd1b4EWvw','UC5F7T3y7PF_1A3JvHfgm5rQ','UCQk7fWv15ChjMJLCRVmtApw','UC5lTEvtwu6SR3LMSmU9VZ2Q']
+          r=api('channels',part='snippet,contentDetails,statistics',id=','.join(adaylar))
+          for it in r.get('items',[]):
+              up=it['contentDetails']['relatedPlaylists']['uploads']
+              pl=api('playlistItems',part='contentDetails',playlistId=up,maxResults=12)
+              vids=[x['contentDetails']['videoId'] for x in pl.get('items',[])]
+              v=api('videos',part='snippet,contentDetails',id=','.join(vids))
+              pls=api('playlists',part='snippet',channelId=it['id'],maxResults=10)
+              print('#####',it['id'],it['snippet']['title'],it['statistics'].get('subscriberCount'),it['statistics'].get('videoCount'),it['snippet'].get('country'),'BILINEN' if it['id'] in known else '')
+              print('   ', (it['snippet'].get('description') or '')[:300].replace('\n',' '))
+              print('    PL:', ' ; '.join(x['snippet']['title'] for x in pls.get('items',[])))
+              for x in v.get('items',[])[:8]:
+                  print('    -',dur(x['contentDetails']['duration']),'dk |',x['snippet']['publishedAt'][:10],'|',x['snippet']['title'][:90])
