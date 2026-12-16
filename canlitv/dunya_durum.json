@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-15 07:59 UTC",
+ "kontrol": "2026-12-16 04:01 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,13 +12,13 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 213,
-   "belirsiz": 167,
-   "kapali": 31
+   "acik": 201,
+   "belirsiz": 178,
+   "kapali": 32
   },
   "Kazakistan": {
-   "acik": 9,
-   "belirsiz": 34,
+   "acik": 12,
+   "belirsiz": 31,
    "kapali": 1
   },
   "Türkmenistan": {
@@ -47,15 +47,15 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "5 minut tishiny (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "6 TV Gorlovka (720p) [Geo-blocked]"
   },
   {
    "ulke": "Rusya",
    "ad": "555 (720p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Balabol (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -84,6 +84,10 @@
   {
    "ulke": "Rusya",
    "ad": "First Music Channel Russia (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "FON TV (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -131,15 +135,15 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Pes (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Radio Shanson (720p) [Not 24/7]"
   },
   {
    "ulke": "Rusya",
    "ad": "Retro (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Shef (1080p)"
   },
   {
    "ulke": "Rusya",
