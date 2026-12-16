@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-16 15:41 UTC",
+ "kontrol": "2026-12-16 22:48 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,14 +12,14 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 196,
-   "belirsiz": 181,
-   "kapali": 34
+   "acik": 200,
+   "belirsiz": 179,
+   "kapali": 32
   },
   "Kazakistan": {
-   "acik": 11,
+   "acik": 10,
    "belirsiz": 32,
-   "kapali": 1
+   "kapali": 2
   },
   "Türkmenistan": {
    "acik": 8,
@@ -115,14 +115,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Muzhskoy HD (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Nasha Tema (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Nevskiy (1080p)"
   },
   {
@@ -136,6 +128,10 @@
   {
    "ulke": "Rusya",
    "ad": "Patriot (720p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Perviy otdel (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -170,8 +166,8 @@
    "ad": "TNT4 (576p)"
   },
   {
-   "ulke": "Rusya",
-   "ad": "Volleyball (1080p)"
+   "ulke": "Kazakistan",
+   "ad": "Abai TV (720p)"
   },
   {
    "ulke": "Kazakistan",

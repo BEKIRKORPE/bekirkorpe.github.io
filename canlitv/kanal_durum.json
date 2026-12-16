@@ -1,8 +1,8 @@
 {
- "kontrol": "2026-12-16 15:38 UTC",
+ "kontrol": "2026-12-16 22:47 UTC",
  "sayi": {
-  "acik": 104,
-  "belirsiz": 7,
+  "acik": 105,
+  "belirsiz": 6,
   "kapali": 1,
   "yenilendi": 0,
   "geri_geldi": 0
@@ -50,8 +50,8 @@
    "adres": [
     {
      "url": "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8",
-     "durum": "belirsiz",
-     "neden": "zaman aşımı (yurt dışından denendi, Türkiye'de açık olabilir)",
+     "durum": "ok",
+     "neden": "200",
      "kapali_sayi": 0
     },
     {
@@ -177,13 +177,13 @@
    "durum": "belirsiz",
    "adres": [
     {
-     "url": "https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=puwSQ1GD_eujlJU9gP8xIA&e=1797417405",
+     "url": "https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=7kH5uHIK1eDpjz27FOlaeA&e=1797458762",
      "durum": "belirsiz",
      "neden": "403 (yurt dışına kapalı olabilir)",
      "kapali_sayi": 0
     },
     {
-     "url": "https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=puwSQ1GD_eujlJU9gP8xIA&e=1797417405",
+     "url": "https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=7kH5uHIK1eDpjz27FOlaeA&e=1797458762",
      "durum": "belirsiz",
      "neden": "403 (yurt dışına kapalı olabilir)",
      "kapali_sayi": 0
@@ -264,7 +264,7 @@
      "url": "https://kanal7.blutv.com/blutv_kanal7_live/live.m3u8",
      "durum": "kapali",
      "neden": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, c",
-     "kapali_sayi": 26
+     "kapali_sayi": 27
     },
     {
      "url": "https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8?app=web",
@@ -361,7 +361,7 @@
     {
      "url": "https://trkvz-live.daioncdn.net/a2tv/a2tv.m3u8",
      "durum": "belirsiz",
-     "neden": "404 (yurt dışından denendi, Türkiye'de açık olabilir)",
+     "neden": "zaman aşımı (yurt dışından denendi, Türkiye'de açık olabilir)",
      "kapali_sayi": 0
     },
     {
@@ -528,13 +528,13 @@
      "url": "https://tv100-live.daioncdn.net/tv100/tv100.m3u8",
      "durum": "kapali",
      "neden": "[Errno -2] Name or service not known",
-     "kapali_sayi": 83
+     "kapali_sayi": 84
     },
     {
      "url": "https://tv100-live.daioncdn.net/tv100/tv100_1080p.m3u8",
      "durum": "kapali",
      "neden": "[Errno -2] Name or service not known",
-     "kapali_sayi": 83
+     "kapali_sayi": 84
     }
    ],
    "yeni": null
@@ -554,7 +554,7 @@
      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe4598be8e5d.smil/playlist.m3u8",
      "durum": "kapali",
      "neden": "alt liste: 404",
-     "kapali_sayi": 26
+     "kapali_sayi": 27
     }
    ],
    "yeni": null
@@ -588,18 +588,18 @@
   {
    "ad": "Tele1",
    "id": "tele1.tr",
-   "durum": "belirsiz",
+   "durum": "acik",
    "adres": [
     {
      "url": "https://tele1-live.ercdn.net/tele1/tele1.m3u8?app=web",
-     "durum": "belirsiz",
-     "neden": "404 (yurt dışından denendi, Türkiye'de açık olabilir)",
+     "durum": "ok",
+     "neden": "200",
      "kapali_sayi": 0
     },
     {
      "url": "https://tele1-live.ercdn.net/tele1/tele1.m3u8",
-     "durum": "belirsiz",
-     "neden": "404 (yurt dışından denendi, Türkiye'de açık olabilir)",
+     "durum": "ok",
+     "neden": "200",
      "kapali_sayi": 0
     }
    ],
@@ -630,15 +630,15 @@
     },
     {
      "url": "https://mumbai-edge.smartplaytv.in/BloombergHT/index.m3u8",
-     "durum": "kapali",
-     "neden": "zaman aşımı",
-     "kapali_sayi": 1
+     "durum": "ok",
+     "neden": "200",
+     "kapali_sayi": 0
     },
     {
      "url": "http://193.123.61.120:3000/kanal/bloomberght",
      "durum": "kapali",
      "neden": "yayın listesi değil",
-     "kapali_sayi": 26
+     "kapali_sayi": 27
     }
    ],
    "yeni": null
@@ -750,7 +750,7 @@
      "url": "https://corestream.siteyaptim.live/trt-spor/index.m3u8",
      "durum": "kapali",
      "neden": "[Errno -3] Temporary failure in name resolution",
-     "kapali_sayi": 26
+     "kapali_sayi": 27
     }
    ],
    "yeni": null
@@ -818,12 +818,12 @@
   {
    "ad": "TRT Çocuk",
    "id": "trtcocuk.tr",
-   "durum": "belirsiz",
+   "durum": "acik",
    "adres": [
     {
      "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
-     "durum": "belirsiz",
-     "neden": "403 (yurt dışına kapalı olabilir)",
+     "durum": "ok",
+     "neden": "200",
      "kapali_sayi": 0
     }
    ],
@@ -994,7 +994,7 @@
      "url": "https://stream8.cinerama.uz/1208/tracks-v1a1/mono.m3u8",
      "durum": "kapali",
      "neden": "alt liste: 404",
-     "kapali_sayi": 29
+     "kapali_sayi": 30
     }
    ],
    "yeni": null
@@ -1088,9 +1088,9 @@
     },
     {
      "url": "https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8",
-     "durum": "kapali",
-     "neden": "zaman aşımı",
-     "kapali_sayi": 1
+     "durum": "ok",
+     "neden": "200",
+     "kapali_sayi": 0
     },
     {
      "url": "https://cdn.pishow.tv/ott/live/266/master.m3u8",
@@ -1130,18 +1130,18 @@
   {
    "ad": "TRT 2",
    "id": "trt2.tr",
-   "durum": "acik",
+   "durum": "belirsiz",
    "adres": [
     {
      "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
-     "durum": "ok",
-     "neden": "200",
+     "durum": "belirsiz",
+     "neden": "403 (yurt dışına kapalı olabilir)",
      "kapali_sayi": 0
     },
     {
      "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8?app=web",
-     "durum": "ok",
-     "neden": "200",
+     "durum": "belirsiz",
+     "neden": "403 (yurt dışına kapalı olabilir)",
      "kapali_sayi": 0
     }
    ],
@@ -1196,7 +1196,7 @@
      "url": "http://stream2.taksimbilisim.com:1935/alanyatv/alanyatv.smil/playlist.m3u8",
      "durum": "kapali",
      "neden": "zaman aşımı",
-     "kapali_sayi": 26
+     "kapali_sayi": 27
     }
    ],
    "yeni": null
@@ -1244,7 +1244,7 @@
      "url": "https://tr.socialsmart.tv/suntv/bant1/chunks.m3u8",
      "durum": "kapali",
      "neden": "zaman aşımı",
-     "kapali_sayi": 83
+     "kapali_sayi": 84
     }
    ],
    "yeni": null
@@ -1270,7 +1270,7 @@
      "url": "http://185.32.44.154/arb24/index.m3u8",
      "durum": "kapali",
      "neden": "zaman aşımı",
-     "kapali_sayi": 26
+     "kapali_sayi": 27
     }
    ],
    "yeni": null
@@ -1296,13 +1296,13 @@
      "url": "https://stream8.cinerama.uz/1455/tracks-v1a1/mono.m3u8",
      "durum": "kapali",
      "neden": "alt liste: 404",
-     "kapali_sayi": 26
+     "kapali_sayi": 27
     },
     {
      "url": "http://185.32.44.154/aztv/index.m3u8",
      "durum": "kapali",
      "neden": "zaman aşımı",
-     "kapali_sayi": 26
+     "kapali_sayi": 27
     },
     {
      "url": "https://str.yodacdn.net/azertv/index.m3u8",
@@ -1334,13 +1334,13 @@
      "url": "https://www.xezerxeber.az/stream/index.m3u8",
      "durum": "kapali",
      "neden": "410",
-     "kapali_sayi": 26
+     "kapali_sayi": 27
     },
     {
      "url": "http://flussonic.izone.az/xezertv/index.m3u8",
      "durum": "kapali",
      "neden": "zaman aşımı",
-     "kapali_sayi": 26
+     "kapali_sayi": 27
     },
     {
      "url": "https://yayin2.canlitv.fun/live/xezertv.stream/playlist.m3u8?hash=62d73cfb044b604a7f9b3f95709b5440",
@@ -1380,25 +1380,25 @@
      "url": "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8",
      "durum": "kapali",
      "neden": "404",
-     "kapali_sayi": 24
+     "kapali_sayi": 25
     },
     {
      "url": "https://waw2.artiyerelmedya.net/kanal3/bant1/playlist.m3u8",
      "durum": "kapali",
      "neden": "[Errno -3] Temporary failure in name resolution",
-     "kapali_sayi": 24
+     "kapali_sayi": 25
     },
     {
      "url": "http://stream.taksimbilisim.com:1935/kanal3/bant1/playlist.m3u8",
      "durum": "kapali",
      "neden": "zaman aşımı",
-     "kapali_sayi": 24
+     "kapali_sayi": 25
     },
     {
      "url": "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3guncel/playlist.m3u8",
      "durum": "kapali",
      "neden": "404",
-     "kapali_sayi": 24
+     "kapali_sayi": 25
     }
    ],
    "yeni": null
@@ -1426,7 +1426,7 @@
      "url": "https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8",
      "durum": "kapali",
      "neden": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, c",
-     "kapali_sayi": 24
+     "kapali_sayi": 25
     }
    ],
    "yeni": null
@@ -1460,7 +1460,7 @@
      "url": "https://tv-trt3.live.trt.com.tr/master.m3u8",
      "durum": "kapali",
      "neden": "alt liste: 404",
-     "kapali_sayi": 24
+     "kapali_sayi": 25
     }
    ],
    "yeni": null
@@ -2141,12 +2141,6 @@
      "durum": "ok",
      "neden": "200",
      "kapali_sayi": 0
-    },
-    {
-     "url": "https://mn-nl.mncdn.com/blutv_nr12/live.m3u8",
-     "durum": "belirsiz",
-     "neden": "Remote end closed connection without response (yurt dışından denendi, Türkiye'de açık olabilir)",
-     "kapali_sayi": 0
     }
    ],
    "yeni": null
@@ -2158,20 +2152,6 @@
    "adres": [
     {
      "url": "https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8",
-     "durum": "ok",
-     "neden": "200",
-     "kapali_sayi": 0
-    }
-   ],
-   "yeni": null
-  },
-  {
-   "ad": "Kral Pop TV",
-   "id": "kralpoptv.tr",
-   "durum": "acik",
-   "adres": [
-    {
-     "url": "https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8",
      "durum": "ok",
      "neden": "200",
      "kapali_sayi": 0
@@ -2214,6 +2194,20 @@
    "adres": [
     {
      "url": "https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8",
+     "durum": "ok",
+     "neden": "200",
+     "kapali_sayi": 0
+    }
+   ],
+   "yeni": null
+  },
+  {
+   "ad": "Kral Pop TV",
+   "id": "kralpoptv.tr",
+   "durum": "acik",
+   "adres": [
+    {
+     "url": "https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web",
      "durum": "ok",
      "neden": "200",
      "kapali_sayi": 0
