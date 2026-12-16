@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-16 04:01 UTC",
+ "kontrol": "2026-12-16 15:41 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,13 +12,13 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 201,
-   "belirsiz": 178,
-   "kapali": 32
+   "acik": 196,
+   "belirsiz": 181,
+   "kapali": 34
   },
   "Kazakistan": {
-   "acik": 12,
-   "belirsiz": 31,
+   "acik": 11,
+   "belirsiz": 32,
    "kapali": 1
   },
   "Türkmenistan": {
@@ -27,8 +27,8 @@
    "kapali": 0
   },
   "Kırgızistan": {
-   "acik": 0,
-   "belirsiz": 7,
+   "acik": 1,
+   "belirsiz": 6,
    "kapali": 1
   }
  },
@@ -56,6 +56,10 @@
   {
    "ulke": "Rusya",
    "ad": "555 (720p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Balabol (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -115,6 +119,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Nasha Tema (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Nevskiy (1080p)"
   },
   {
@@ -131,10 +139,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Perviy otdel (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Pes (1080p)"
   },
   {
@@ -144,6 +148,10 @@
   {
    "ulke": "Rusya",
    "ad": "Retro (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Shef (1080p)"
   },
   {
    "ulke": "Rusya",
