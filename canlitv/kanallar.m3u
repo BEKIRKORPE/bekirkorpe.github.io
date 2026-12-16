@@ -123,7 +123,7 @@ https://www.youtube.com/embed/live_stream?channel=UCBgTP2LOFVPmq15W-RH-WXA&v=wQy
 #EXTINF:-1 tvg-id="AHaber.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png" group-title="Haber",A Haber
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
 #EXTINF:-1 tvg-id="AHaber.tr" group-title="Haber",A Haber
-https://www.youtube.com/embed/live_stream?channel=UCKQhfw-lzz0uKnE1fY1PsAA&v=ryEfIr2hoIc
+https://www.youtube.com/embed/live_stream?channel=UCKQhfw-lzz0uKnE1fY1PsAA&v=LQwQwLysG2c
 #EXTINF:-1 tvg-id="NTV.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png" group-title="Haber",NTV
 https://dogus-live.daioncdn.net/ntv/ntv.m3u8
 #EXTINF:-1 tvg-id="NTV.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png" group-title="Haber",NTV
@@ -312,7 +312,7 @@ https://www.youtube.com/embed/live_stream?channel=UCOulx_rep5O4i9y6AyDqVvw&v=ztm
 https://www.youtube.com/embed/live_stream?channel=UCi65FGbYYj-OzJm2luB_fNQ&v=ZjNKzPq0Fww
 # --- Azerbaycan: resmî YouTube kanalları (Bekir, 10 Ara 2026). Bu 4 kanalın adresleri sadece Azerbaycan içinden açılıyor; canlıysa robot (yt_canli.py) Türkiye'de açık yayını bulup ekler ---
 #EXTINF:-1 tvg-id="IctimaiTV.az" group-title="Azerbaijan",İctimai TV
-https://www.youtube.com/embed/live_stream?channel=UCCYhaH52lUEmfUjX-_OBAHg&v=i6ZW9EEWxIw
+https://www.youtube.com/embed/live_stream?channel=UCCYhaH52lUEmfUjX-_OBAHg
 #EXTINF:-1 tvg-id="RealTV.az" group-title="Azerbaijan",Real TV
 https://www.youtube.com/embed/live_stream?channel=UCjpoTfA8TXO6QfAWiAB67eA
 #EXTINF:-1 tvg-id="CBC.az" group-title="Azerbaijan",CBC
