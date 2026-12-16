@@ -430,6 +430,8 @@ https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="Kanal34.tr" group-title="Yerel",Kanal 34
 https://live.euromediacenter.com/kanal34/index.m3u8
 #EXTINF:-1 tvg-id="TRT3.tr" group-title="Spor",TRT 3
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F418740351278f04c94b243
+#EXTINF:-1 tvg-id="TRT3.tr" group-title="Spor",TRT 3
 https://tv-trt3.live.trt.com.tr/master.m3u8
 # ---- Yeni (otomatik) ----
 #EXTINF:-1 tvg-id="4UTV.tr" tvg-country="TR" group-title="Yeni",4U TV
