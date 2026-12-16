@@ -1,0 +1,56 @@
+name: Gecici kaynak arama (silinecek)
+on:
+  push:
+    paths:
+      - ".github/workflows/gecici_kaynak_ara.yml"
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  ara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ara
+        shell: python3 {0}
+        run: |
+          import json, urllib.request, urllib.parse
+          d = json.load(open('canlitv/diziler.json')); f = json.load(open('canlitv/filmler.json'))
+          KEY = d['apiKey']
+          def api(path, **p):
+              p['key'] = KEY
+              u = 'https://www.googleapis.com/youtube/v3/' + path + '?' + urllib.parse.urlencode(p)
+              try:
+                  return json.load(urllib.request.urlopen(u, timeout=20))
+              except Exception as e:
+                  print('HATA', path, e, getattr(e, 'read', lambda: b'')()[:300]); return {}
+          known = set(); handles = set()
+          def add(s):
+              s = s.strip()
+              if s.startswith('UC'): known.add(s)
+              elif s.startswith('@'): handles.add(s)
+          for k in d['kanallar']:
+              for s in k.get('youtube', []): add(s)
+              for p in k.get('programlar', []):
+                  y = p.get('youtube'); [add(x) for x in (y if isinstance(y, list) else [y])]
+          for k in f['kanallar']: add(k['src'])
+          for h in sorted(handles):
+              r = api('channels', part='id', forHandle=h)
+              for it in r.get('items', []): known.add(it['id'])
+          print('bilinen', len(known))
+          print('===== mevcut cizgi adlari')
+          cz=[x for x in [k for k in d['kanallar'] if k.get('tur')=='cizgi'][0]['youtube'] if x.startswith('UC')]
+          for i in range(0,len(cz),50):
+              r=api('channels',part='snippet',id=','.join(cz[i:i+50]))
+              print(' ; '.join(it['snippet']['title'] for it in r.get('items',[])))
+          ek=['Şirinler Türkçe','The Smurfs official','Oko Lele','Booba Türkçe','Zig and Sharko official','Garfield official','Bing Bunny official','Octonauts official','Shaun the Sheep official','Timmy Time','Peppa Pig Türkçe resmi','PAW Patrol Türkçe','Larva official cartoon','Pororo Türkçe','Kukuli resmi','Leo ve Tig','Tom and Jerry official','Looney Tunes official','Ben 10 official','Pocoyo Türkçe','Maşa ile Koca Ayı','Bluey official','Om Nom Türkçe','Trotro','Grizzy and the Lemmings official',
+              'Yeşilçam film resmi kanal','Türk filmi tek parça resmi','yerli film full HD resmi yapım',
+              'Eredivisie official','Brasileirão oficial','Basketbol Süper Ligi resmi','EHF handball official','World Athletics official','Wimbledon official','Roland-Garros official','US Open tennis official','World Snooker Tour','PDC darts official','Austrian Bundesliga official','Swiss Super League official','Superliga Danmark officiel','Super League Greece official']
+          for q in ek:
+              r=api('search',part='snippet',q=q,type='channel',maxResults=5)
+              ids=[it['snippet']['channelId'] for it in r.get('items',[])]
+              if not ids: continue
+              c=api('channels',part='snippet,statistics',id=','.join(ids))
+              for it in c.get('items',[]):
+                  print('ARA',q,'|',it['id'],'|',it['snippet']['title'],'|',it['statistics'].get('subscriberCount'),'|',it['snippet'].get('customUrl'),'|', 'BILINEN' if it['id'] in known else '')
