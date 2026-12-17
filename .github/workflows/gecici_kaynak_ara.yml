@@ -1,0 +1,69 @@
+name: Gecici kaynak arama (silinecek)
+on:
+  push:
+    paths:
+      - ".github/workflows/gecici_kaynak_ara.yml"
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  ara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ara
+        shell: python3 {0}
+        run: |
+          import json, urllib.request, urllib.parse, re
+          d = json.load(open('canlitv/diziler.json')); f = json.load(open('canlitv/filmler.json'))
+          KEY = d['apiKey']
+          def api(path, **p):
+              p['key'] = KEY
+              u = 'https://www.googleapis.com/youtube/v3/' + path + '?' + urllib.parse.urlencode(p)
+              try:
+                  return json.load(urllib.request.urlopen(u, timeout=20))
+              except Exception as e:
+                  print('HATA', path, e, getattr(e, 'read', lambda: b'')()[:300]); return {}
+          known = set(); handles = set()
+          def add(s):
+              s = s.strip()
+              if s.startswith('UC'): known.add(s)
+              elif s.startswith('@'): handles.add(s)
+          for k in d['kanallar']:
+              for s in k.get('youtube', []): add(s)
+              for p in k.get('programlar', []):
+                  y = p.get('youtube'); [add(x) for x in (y if isinstance(y, list) else [y])]
+          for k in f['kanallar']: add(k['src'])
+          for h in sorted(handles):
+              r = api('channels', part='id', forHandle=h)
+              for it in r.get('items', []): known.add(it['id'])
+          print('bilinen', len(known))
+          grp = {
+           'CIZGI': ['@peppapig','@PeppaPigOfficial','@Bluey','@BlueyOfficialChannel','@PJMasksOfficial','@PJMasks','@PawPatrol','@PawPatrolOfficial','@MashaBearEN','@MashaveKoca Ayi','@MashaveKocaAyi','@Cocomelon','@pokemon','@TomandJerry','@LooneyTunes','@Ben10','@MiraculousLadybug','@pororo','@tayo','@SuperWings','@LeoandTig','@RafadanTayfa','@pepee','@KralSakir','@MaysaveBulut','@smurfs','@shaunthesheep','@ZigandSharko','@Grizzy','@ninjago','@lego','@SonicTheHedgehog','@Garfield','@PinkPanther','@WoodyWoodpecker','@ThomasAndFriends','@FiremanSam','@BobTheBuilder','@PeterRabbit','@Moomin','@CuriousGeorge','@Caillou','@Barbapapa','@Niloya','@kukuli','@AkilliTavsanMomo','@ElifinDusleri','@KardesimOzi','@Pirilim','@AslanTRT','@BizimOkul','@Kelogaln','@Keloglan','@HeyDuggee','@Ricky Zoom','@RickyZoom','@Blippi','@ScoobyDoo','@CartoonNetwork','@cartoonnetworkturkiye','@DisneyJunior','@BabyShark','@pinkfong','@Hellokitty','@SpongeBob','@Teletubbies','@Trolls','@Minions','@DreamWorksTV','@Mashaandthebear','@Roblox','@Brave Bunnies','@BraveBunnies','@Kiko','@MolangOfficial','@Molang','@TheOctonauts','@BingBunny','@Bing','@Pocoyo','@PocoyoTurkce','@MaxandRuby','@Maya the Bee','@MayatheBee','@Heidi','@Vicky','@TomTheCat','@Talking Tom','@TalkingTom','@Pingu','@BadanamuTR','@Gigglebellies'],
+           'SPOR': ['@Eredivisie','@SuperLeagueGreece','@Allsvenskan','@Superligaen','@Eliteserien','@aleagues','@ADMIRALBundesliga','@SwissFootballLeague','@Brasileirao','@OfficialPDC','@WorldSnookerTour','@WRC','@IndyCar','@NASCAR','@WandaDiamondLeague','@WorldAthletics','@WTTGlobal','@BWFTV','@UFC','@UCI','@WNBA','@ihfhandball','@ChampionsLeague','@NBL','@ACBCOM','@LegaBasket','@easyCreditBBL','@LNBPro','@EuroCup','@VNL','@SerieB','@2Bundesliga','@Ligue2','@SkyBetEFL','@EmiratesFACup','@coppaitalia','@DFBPokal','@CopadelRey','@TrendyolSuperLig','@1Lig','@BSL','@ING Basketbol Süper Ligi','@basketbolsuperligi','@SultanlarLigi','@efeleague','@AFL','@NRL','@IPL','@ICC','@ECB','@Wimbledon','@RolandGarros','@usopen','@ATPTour','@Dakar','@FIAWEC','@FormulaE','@F2','@MXGP','@ISU','@FIS','@biathlon','@Kings League','@KingsLeague'],
+          }
+          aday = {}
+          for g, hs in grp.items():
+              for h in hs:
+                  if ' ' in h: continue
+                  r = api('channels', part='id', forHandle=h)
+                  for it in r.get('items', []):
+                      if it['id'] not in known: aday.setdefault(it['id'], (g, h))
+          aramalar = [('CIZGI','official cartoon channel full episodes'),('CIZGI','çizgi film resmi kanal tüm bölümler'),('CIZGI','kids animation official channel'),('CIZGI','çizgi film yeni bölüm resmi'),
+                      ('FILM','Türk filmi tek parça full HD resmi'),('FILM','yerli komedi filmi full izle'),('FILM','Yeşilçam filmi tek parça restorasyonlu'),('FILM','Türk filmleri resmi kanal'),
+                      ('SPOR','maç özeti resmi kanal geniş özet'),('SPOR','official highlights league'),('SPOR','extended highlights official')]
+          for g, q in aramalar:
+              r = api('search', part='snippet', type='channel', q=q, maxResults=25, regionCode='TR')
+              for it in r.get('items', []):
+                  c = it['snippet']['channelId']
+                  if c not in known: aday.setdefault(c, (g, q))
+          print('aday', len(aday))
+          ids = list(aday)
+          for i in range(0, len(ids), 50):
+              r = api('channels', part='snippet,statistics,brandingSettings', id=','.join(ids[i:i+50]))
+              for it in sorted(r.get('items', []), key=lambda x: -int(x['statistics'].get('subscriberCount', 0))):
+                  s = int(it['statistics'].get('subscriberCount', 0))
+                  if s < 100000: continue
+                  print('#####', aday[it['id']][0], '|', it['id'], '|', it['snippet']['title'], '|', it['snippet'].get('customUrl'), '| abone', s, '| video', it['statistics'].get('videoCount'), '|', it['snippet'].get('country'), '| kaynak:', aday[it['id']][1])
+                  print('     ', (it['snippet'].get('description') or '')[:200].replace('\n', ' '))
