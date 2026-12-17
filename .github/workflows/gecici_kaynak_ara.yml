@@ -39,31 +39,34 @@ jobs:
               r = api('channels', part='id', forHandle=h)
               for it in r.get('items', []): known.add(it['id'])
           print('bilinen', len(known))
-          grp = {
-           'CIZGI': ['@peppapig','@PeppaPigOfficial','@Bluey','@BlueyOfficialChannel','@PJMasksOfficial','@PJMasks','@PawPatrol','@PawPatrolOfficial','@MashaBearEN','@MashaveKoca Ayi','@MashaveKocaAyi','@Cocomelon','@pokemon','@TomandJerry','@LooneyTunes','@Ben10','@MiraculousLadybug','@pororo','@tayo','@SuperWings','@LeoandTig','@RafadanTayfa','@pepee','@KralSakir','@MaysaveBulut','@smurfs','@shaunthesheep','@ZigandSharko','@Grizzy','@ninjago','@lego','@SonicTheHedgehog','@Garfield','@PinkPanther','@WoodyWoodpecker','@ThomasAndFriends','@FiremanSam','@BobTheBuilder','@PeterRabbit','@Moomin','@CuriousGeorge','@Caillou','@Barbapapa','@Niloya','@kukuli','@AkilliTavsanMomo','@ElifinDusleri','@KardesimOzi','@Pirilim','@AslanTRT','@BizimOkul','@Kelogaln','@Keloglan','@HeyDuggee','@Ricky Zoom','@RickyZoom','@Blippi','@ScoobyDoo','@CartoonNetwork','@cartoonnetworkturkiye','@DisneyJunior','@BabyShark','@pinkfong','@Hellokitty','@SpongeBob','@Teletubbies','@Trolls','@Minions','@DreamWorksTV','@Mashaandthebear','@Roblox','@Brave Bunnies','@BraveBunnies','@Kiko','@MolangOfficial','@Molang','@TheOctonauts','@BingBunny','@Bing','@Pocoyo','@PocoyoTurkce','@MaxandRuby','@Maya the Bee','@MayatheBee','@Heidi','@Vicky','@TomTheCat','@Talking Tom','@TalkingTom','@Pingu','@BadanamuTR','@Gigglebellies'],
-           'SPOR': ['@Eredivisie','@SuperLeagueGreece','@Allsvenskan','@Superligaen','@Eliteserien','@aleagues','@ADMIRALBundesliga','@SwissFootballLeague','@Brasileirao','@OfficialPDC','@WorldSnookerTour','@WRC','@IndyCar','@NASCAR','@WandaDiamondLeague','@WorldAthletics','@WTTGlobal','@BWFTV','@UFC','@UCI','@WNBA','@ihfhandball','@ChampionsLeague','@NBL','@ACBCOM','@LegaBasket','@easyCreditBBL','@LNBPro','@EuroCup','@VNL','@SerieB','@2Bundesliga','@Ligue2','@SkyBetEFL','@EmiratesFACup','@coppaitalia','@DFBPokal','@CopadelRey','@TrendyolSuperLig','@1Lig','@BSL','@ING Basketbol Süper Ligi','@basketbolsuperligi','@SultanlarLigi','@efeleague','@AFL','@NRL','@IPL','@ICC','@ECB','@Wimbledon','@RolandGarros','@usopen','@ATPTour','@Dakar','@FIAWEC','@FormulaE','@F2','@MXGP','@ISU','@FIS','@biathlon','@Kings League','@KingsLeague'],
-          }
-          aday = {}
-          for g, hs in grp.items():
-              for h in hs:
-                  if ' ' in h: continue
-                  r = api('channels', part='id', forHandle=h)
-                  for it in r.get('items', []):
-                      if it['id'] not in known: aday.setdefault(it['id'], (g, h))
-          aramalar = [('CIZGI','official cartoon channel full episodes'),('CIZGI','çizgi film resmi kanal tüm bölümler'),('CIZGI','kids animation official channel'),('CIZGI','çizgi film yeni bölüm resmi'),
-                      ('FILM','Türk filmi tek parça full HD resmi'),('FILM','yerli komedi filmi full izle'),('FILM','Yeşilçam filmi tek parça restorasyonlu'),('FILM','Türk filmleri resmi kanal'),
-                      ('SPOR','maç özeti resmi kanal geniş özet'),('SPOR','official highlights league'),('SPOR','extended highlights official')]
-          for g, q in aramalar:
-              r = api('search', part='snippet', type='channel', q=q, maxResults=25, regionCode='TR')
-              for it in r.get('items', []):
-                  c = it['snippet']['channelId']
-                  if c not in known: aday.setdefault(c, (g, q))
-          print('aday', len(aday))
-          ids = list(aday)
-          for i in range(0, len(ids), 50):
-              r = api('channels', part='snippet,statistics,brandingSettings', id=','.join(ids[i:i+50]))
-              for it in sorted(r.get('items', []), key=lambda x: -int(x['statistics'].get('subscriberCount', 0))):
-                  s = int(it['statistics'].get('subscriberCount', 0))
-                  if s < 100000: continue
-                  print('#####', aday[it['id']][0], '|', it['id'], '|', it['snippet']['title'], '|', it['snippet'].get('customUrl'), '| abone', s, '| video', it['statistics'].get('videoCount'), '|', it['snippet'].get('country'), '| kaynak:', aday[it['id']][1])
-                  print('     ', (it['snippet'].get('description') or '')[:200].replace('\n', ' '))
+          ck=[k for k in d['kanallar'] if k.get('tur')=='cizgi'][0]['youtube']
+          cids=[x for x in ck if x.startswith('UC')]
+          for i in range(0,len(cids),50):
+              r=api('channels',part='snippet',id=','.join(cids[i:i+50]))
+              print('BILINEN CIZGI:', ' ; '.join(it['snippet']['title'] for it in r.get('items',[])))
+          tr=['@PeppaPigTurkce','@PeppaPigTurkiye','@PeppaPigTürkçe','@MashaKocaAyi','@MashaileKocaAyi','@PJMasksTurkce','@PJMasksTurkiye','@PawPatrolTurkce','@PawPatrolTurkiye','@ZigveSharko','@MolangTurkce','@BingTurkce','@TeletubbiesTurkce','@BlueyTurkce','@LeoveTig','@ArıMaya','@AriMaya','@MayaTurkce','@PocoyoTurkiye','@PocoyoTurkce','@CocomelonTurkce','@SheriffLabradorTurkce','@BabyBusTurkce','@pinkfongturkce','@BabySharkTurkce','@WoodyWoodpeckerTurkce','@ThomasveArkadaslari','@CuriousGeorgeTurkce','@Ben10Turkce','@CartoonNetworkTR','@SuperWingsTurkce','@RobocarPoliTurkce','@TayoTurkce','@PororoTurkce','@MiraculousTurkce','@ShauntheSheepTurkce','@OddbodsTurkce','@LarvaTurkce']
+          import re
+          def dur(s):
+              m=re.match(r'PT(?:(\d+)H)?(?:(\d+)M)?',s or ''); return int(m.group(1) or 0)*60+int(m.group(2) or 0) if m else 0
+          adaylar=['UCX8d_tK-HjGDQkAWUADy9sw']
+          for h in tr:
+              r=api('channels',part='id',forHandle=h)
+              for it in r.get('items',[]):
+                  print('TR HANDLE', h, it['id'], 'BILINEN' if it['id'] in known else '')
+                  if it['id'] not in known: adaylar.append(it['id'])
+          adaylar=adaylar[1:]+['UCu59yAFE8fM0sVNTipR4edw','UCAOtE1V7Ots4DjM8JLlrYgg','UCVzLLZkDuFGAE2BGdBuBNBg','UCSVSJ1OCSv5ClFgKFTHIDew','UCY2jUnU118sVkdj2xafiJ0g','UCUkslTRrWDdmZmncHpb9sLQ','UCK8bPFkXVfr_czCIEmZ8zYQ','UC_ja4FXMHxUiz8aR9Kcy62w','UCTyT2qgNMTKZ_Pmtg8nsMYA','UCR41wiSu8b8ThBjs6PZ-pRQ','UCB2aeGGPNj7l5Z71bYNqX-Q','UCyG6ZCj6weaA2_JvnUWWlVA','UCS0XOpwgLKOOr60foLaIlFg',
+             'UCISjo5ustdMBVKEuwMvT4Hw','UC2FPgoGMzJdDvsQqF8Bsiww','UCXXUp-0D44cb7dH6yGbNZeA','UCTmw4vYzENKRE5kiJVJgMzw','UCmw7e_6j2TSWCKeaZALjyuA','UCJsK-t3NDkG8g5WTrnfHbVw',
+             'UCNa8NxMgSm7m4Ii9d4QGk1Q','UCQk7fWv15ChjMJLCRVmtApw','UC9ckyA_A3MfXUa0ttxMoIZw','UC5G6kTnHXDz0WIBC2VGBOqg','UCRvCwDp_1DwOlOpnlJf9iYw','UC5lTEvtwu6SR3LMSmU9VZ2Q','UCY_5h5zaSwN7Or4kIJDYNXA','UCzRogd_oK3bzKvAW-4aLuPQ','UCjZh7FzztNo3up7mD75DAiQ','UCi9gZnvjkEq_iDPnQv9zlNQ','UC58LMAlfwtGRNR6Xpd4DlSA']
+          for i in range(0,len(adaylar),50):
+            r=api('channels',part='snippet,contentDetails,statistics',id=','.join(adaylar[i:i+50]))
+            for it in r.get('items',[]):
+              up=it['contentDetails']['relatedPlaylists']['uploads']
+              pl=api('playlistItems',part='contentDetails',playlistId=up,maxResults=10)
+              vids=[x['contentDetails']['videoId'] for x in pl.get('items',[])]
+              v=api('videos',part='snippet,contentDetails',id=','.join(vids))
+              pls=api('playlists',part='snippet,contentDetails',channelId=it['id'],maxResults=25)
+              print('#####',it['id'],it['snippet']['title'],it['snippet'].get('customUrl'),it['statistics'].get('subscriberCount'),it['statistics'].get('videoCount'),it['snippet'].get('country'),'BILINEN' if it['id'] in known else '')
+              print('   ', (it['snippet'].get('description') or '')[:250].replace('\n',' '))
+              print('    PL:', ' ; '.join(x['snippet']['title']+'('+str(x['contentDetails']['itemCount'])+')' for x in pls.get('items',[])))
+              for x in v.get('items',[])[:6]:
+                  print('    -',dur(x['contentDetails']['duration']),'dk |',x['snippet']['publishedAt'][:10],'|',x['snippet'].get('defaultAudioLanguage'),'|',x['snippet']['title'][:90])
