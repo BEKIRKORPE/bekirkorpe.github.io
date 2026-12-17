@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-17 03:34 UTC",
+ "kontrol": "2026-12-17 10:35 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,13 +12,13 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 218,
+   "acik": 216,
    "belirsiz": 164,
-   "kapali": 29
+   "kapali": 31
   },
   "Kazakistan": {
-   "acik": 11,
-   "belirsiz": 31,
+   "acik": 8,
+   "belirsiz": 34,
    "kapali": 2
   },
   "Türkmenistan": {
@@ -44,6 +44,10 @@
   {
    "ulke": "Rusya",
    "ad": "2x2 (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "5 minut tishiny (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -107,15 +111,15 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Muzhskoy HD (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Nevskiy (1080p)"
   },
   {
    "ulke": "Rusya",
    "ad": "Nostalgia (Russia) (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Otkritiy mir. Zdorove (576p)"
   },
   {
    "ulke": "Rusya",
@@ -139,7 +143,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Skoraya pomoshch (1080p)"
+   "ad": "Shef (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -154,12 +158,16 @@
    "ad": "TNT4 (576p)"
   },
   {
-   "ulke": "Kazakistan",
-   "ad": "Abai TV (720p)"
+   "ulke": "Rusya",
+   "ad": "Volleyball (1080p)"
   },
   {
    "ulke": "Kazakistan",
    "ad": "RTG int."
+  },
+  {
+   "ulke": "Kazakistan",
+   "ad": "Silk Way Cinema (1080p) [Geo-blocked]"
   },
   {
    "ulke": "Kırgızistan",
