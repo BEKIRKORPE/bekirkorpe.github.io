@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-17 16:58 UTC",
+ "kontrol": "2026-12-17 21:31 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,13 +12,13 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 219,
-   "belirsiz": 162,
-   "kapali": 30
+   "acik": 216,
+   "belirsiz": 159,
+   "kapali": 36
   },
   "Kazakistan": {
-   "acik": 11,
-   "belirsiz": 32,
+   "acik": 12,
+   "belirsiz": 31,
    "kapali": 1
   },
   "Türkmenistan": {
@@ -59,6 +59,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Balabol (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Cartoon Classics (Russia)"
   },
   {
@@ -68,6 +72,10 @@
   {
    "ulke": "Rusya",
    "ad": "Channel 8 (Russia) (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "DocuBox Russia"
   },
   {
    "ulke": "Rusya",
@@ -87,6 +95,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "FON TV (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Illusion+ (576p)"
   },
   {
@@ -103,15 +115,19 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "MMA-TV.com (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Mosfilm Gold Collection (576p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "Muzhskoy HD (1080p)"
+   "ad": "Nasha Tema (1080p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "Nasha Tema (1080p)"
+   "ad": "National Geographic (Russia) (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -124,6 +140,14 @@
   {
    "ulke": "Rusya",
    "ad": "Patriot (720p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Perviy otdel (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Pes (1080p)"
   },
   {
    "ulke": "Rusya",
