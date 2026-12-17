@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-17 10:35 UTC",
+ "kontrol": "2026-12-17 16:58 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,14 +12,14 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 216,
-   "belirsiz": 164,
-   "kapali": 31
+   "acik": 219,
+   "belirsiz": 162,
+   "kapali": 30
   },
   "Kazakistan": {
-   "acik": 8,
-   "belirsiz": 34,
-   "kapali": 2
+   "acik": 11,
+   "belirsiz": 32,
+   "kapali": 1
   },
   "Türkmenistan": {
    "acik": 8,
@@ -51,11 +51,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "555 (720p)"
+   "ad": "6 TV Gorlovka (720p) [Geo-blocked]"
   },
   {
    "ulke": "Rusya",
-   "ad": "Balabol (1080p)"
+   "ad": "555 (720p)"
   },
   {
    "ulke": "Rusya",
@@ -87,10 +87,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "FON TV (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Illusion+ (576p)"
   },
   {
@@ -115,6 +111,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Nasha Tema (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Nevskiy (1080p)"
   },
   {
@@ -127,14 +127,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Perviy otdel (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Pes (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Radio Shanson (720p) [Not 24/7]"
   },
   {
@@ -144,6 +136,10 @@
   {
    "ulke": "Rusya",
    "ad": "Shef (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Skoraya pomoshch (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -164,10 +160,6 @@
   {
    "ulke": "Kazakistan",
    "ad": "RTG int."
-  },
-  {
-   "ulke": "Kazakistan",
-   "ad": "Silk Way Cinema (1080p) [Geo-blocked]"
   },
   {
    "ulke": "Kırgızistan",
