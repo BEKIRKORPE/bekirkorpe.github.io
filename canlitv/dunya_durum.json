@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-17 21:31 UTC",
+ "kontrol": "2026-12-18 01:02 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,9 +12,9 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 216,
-   "belirsiz": 159,
-   "kapali": 36
+   "acik": 220,
+   "belirsiz": 158,
+   "kapali": 33
   },
   "Kazakistan": {
    "acik": 12,
@@ -95,10 +95,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "FON TV (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Illusion+ (576p)"
   },
   {
@@ -123,10 +119,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Nasha Tema (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "National Geographic (Russia) (1080p)"
   },
   {
@@ -144,10 +136,6 @@
   {
    "ulke": "Rusya",
    "ad": "Perviy otdel (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Pes (1080p)"
   },
   {
    "ulke": "Rusya",
