@@ -29,7 +29,7 @@
 "2026-12-16T15:54:14"
 ],
 "nowtv.tr": [
-3,
+4,
 "2026-12-17T09:51:23"
 ],
 "a2tv.tr": [
@@ -65,7 +65,7 @@
 "2026-12-14T13:10:33"
 ],
 "trt3.tr": [
-1,
+2,
 "2026-12-17T20:42:32"
 ],
 "trtspor.tr": [
@@ -101,7 +101,7 @@
 "2026-12-17T09:51:23"
 ],
 "startv.tr": [
-1,
+2,
 "2026-12-17T20:42:32"
 ],
 "eurostar.tr": [
@@ -132,7 +132,8 @@
 "https://tv-trt2.medya.trt.com.tr/master.m3u8?app=web"
 ],
 "trt3.tr": [
-"https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F418740351278f04c94b243"
+"https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F418740351278f04c94b243",
+"https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F418740351278f04c94b243&app=web"
 ],
 "nowtv.tr": [
 "https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=3hAR-xkJk4pT6bq08Parhw&e=1797551320&app=web",
@@ -155,7 +156,7 @@
 "trt1.tr": "2026-12-15T10:53:34",
 "kn music tv": "2026-12-17T23:57:16",
 "kraltv.tr": "2026-12-17T09:51:23",
-"nowtv.tr": "2026-12-17T20:42:32",
+"nowtv.tr": "2026-12-18T04:59:52",
 "bnt 2": "2026-12-14T13:10:33",
 "trtbelgesel.tr": "2026-12-17T23:57:16",
 "xezer tv": "2026-12-17T23:57:16",
@@ -163,7 +164,7 @@
 "trtsporyildiz.tr": "2026-12-17T23:57:16",
 "kanal7.tr": "2026-12-15T10:53:34",
 "kanald.tr": "2026-12-15T10:53:34",
-"trt3.tr": "2026-12-17T20:42:32",
+"trt3.tr": "2026-12-18T04:59:52",
 "trtspor.tr": "2026-12-16T04:58:07",
 "tv85.tr": "2026-12-14T13:10:33",
 "13eme rue": "2026-12-15T10:53:34",
@@ -171,6 +172,6 @@
 "tgrteurope.tr": "2026-12-17T16:21:35",
 "tele 5": "2026-12-16T04:58:07",
 "3tv": "2026-12-17T23:57:16",
-"startv.tr": "2026-12-17T20:42:32",
+"startv.tr": "2026-12-18T04:59:52",
 "eurostar.tr": "2026-12-17T23:57:16"
 }
