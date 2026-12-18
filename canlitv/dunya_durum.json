@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-18 07:12 UTC",
+ "kontrol": "2026-12-18 14:25 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -13,13 +13,13 @@
   },
   "Rusya": {
    "acik": 200,
-   "belirsiz": 174,
-   "kapali": 37
+   "belirsiz": 178,
+   "kapali": 33
   },
   "Kazakistan": {
-   "acik": 12,
+   "acik": 11,
    "belirsiz": 31,
-   "kapali": 1
+   "kapali": 2
   },
   "Türkmenistan": {
    "acik": 8,
@@ -75,10 +75,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "DocuBox Russia"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Evrokino (576p)"
   },
   {
@@ -92,10 +88,6 @@
   {
    "ulke": "Rusya",
    "ad": "First Music Channel Russia (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "FON TV (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -115,19 +107,15 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "MMA-TV.com (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Mosfilm Gold Collection (576p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "Nasha Tema (1080p)"
+   "ad": "Muzhskoy HD (1080p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "National Geographic (Russia) (1080p)"
+   "ad": "Nasha Tema (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -136,10 +124,6 @@
   {
    "ulke": "Rusya",
    "ad": "Nostalgia (Russia) (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Novorossiya TV (1080p) [Geo-blocked]"
   },
   {
    "ulke": "Rusya",
@@ -171,6 +155,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Skoraya pomoshch (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Solovyov Live (1080p)"
   },
   {
@@ -182,12 +170,12 @@
    "ad": "TNT4 (576p)"
   },
   {
-   "ulke": "Rusya",
-   "ad": "Volleyball (1080p)"
+   "ulke": "Kazakistan",
+   "ad": "RTG int."
   },
   {
    "ulke": "Kazakistan",
-   "ad": "RTG int."
+   "ad": "Silk Way Cinema (1080p) [Geo-blocked]"
   },
   {
    "ulke": "Kırgızistan",
