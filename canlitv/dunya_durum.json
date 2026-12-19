@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-19 14:40 UTC",
+ "kontrol": "2026-12-19 18:52 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,14 +12,14 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 200,
+   "acik": 201,
    "belirsiz": 177,
-   "kapali": 34
+   "kapali": 33
   },
   "Kazakistan": {
-   "acik": 12,
+   "acik": 11,
    "belirsiz": 31,
-   "kapali": 1
+   "kapali": 2
   },
   "Türkmenistan": {
    "acik": 8,
@@ -79,15 +79,15 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "FightBox Rossiya"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "First Music Channel (1080p)"
   },
   {
    "ulke": "Rusya",
    "ad": "First Music Channel Russia (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "FON TV (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -135,10 +135,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Pes (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Radio Shanson (720p) [Not 24/7]"
   },
   {
@@ -172,6 +168,10 @@
   {
    "ulke": "Rusya",
    "ad": "Volleyball (1080p)"
+  },
+  {
+   "ulke": "Kazakistan",
+   "ad": "Abai TV (720p)"
   },
   {
    "ulke": "Kazakistan",
