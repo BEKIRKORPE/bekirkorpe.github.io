@@ -57,6 +57,10 @@ https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-843
 https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=U4_b6RSM9RMpAzjF4Tl5ng&e=1797704693
 #EXTINF:-1 tvg-id="NOWTV.tr" group-title="Ulusal",NOW
 https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608
+#EXTINF:-1 tvg-id="NOWTV.tr" group-title="Ulusal",NOW
+https://nowtv-live.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=U4_b6RSM9RMpAzjF4Tl5ng&e=1797704693
+#EXTINF:-1 tvg-id="NOWTV.tr" group-title="Ulusal",NOW
+https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=U4_b6RSM9RMpAzjF4Tl5ng&e=1797704693&app=web
 #EXTINF:-1 tvg-id="TV8.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png" group-title="Ulusal",TV8
 https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
 #EXTINF:-1 tvg-id="TV8.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png" group-title="Ulusal",TV8
