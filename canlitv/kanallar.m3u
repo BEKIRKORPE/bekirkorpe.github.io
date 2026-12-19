@@ -322,7 +322,7 @@ https://www.youtube.com/embed/live_stream?channel=UCjpoTfA8TXO6QfAWiAB67eA
 #EXTINF:-1 tvg-id="CBC.az" group-title="Azerbaijan",CBC
 https://www.youtube.com/embed/live_stream?channel=UC0tSbzhYGtLtm8V58t-GT4g
 #EXTINF:-1 tvg-id="CBCSport.az" group-title="Azerbaijan",CBC Sport
-https://www.youtube.com/embed/live_stream?channel=UCwS4U80zng72tL7cLLYeaAQ
+https://www.youtube.com/embed/live_stream?channel=UCwS4U80zng72tL7cLLYeaAQ&v=CdQ570eFU_4
 # --- GEM kanalları: iptv-org'da resmî olmayan yayınlar, çalışmıyor (Bekir, 11 Kas 2026). Sadece gizleme satırı, adres yok → robot dokunmaz ---
 #KAPALI|#EXTINF:-1 tvg-id="GEM24B.tr@SD" tvg-logo="https://i.imgur.com/8LgdPst.png" group-title="Iran",GEM 24B
 #KAPALI|#EXTINF:-1 tvg-id="GEMBollywood.tr@SD" tvg-logo="https://i.imgur.com/2XASeBk.png" group-title="Iran",GEM Bollywood
