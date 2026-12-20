@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-19 22:34 UTC",
+ "kontrol": "2026-12-20 01:27 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,14 +12,14 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 204,
-   "belirsiz": 176,
+   "acik": 203,
+   "belirsiz": 177,
    "kapali": 31
   },
   "Kazakistan": {
-   "acik": 9,
-   "belirsiz": 32,
-   "kapali": 3
+   "acik": 11,
+   "belirsiz": 19,
+   "kapali": 1
   },
   "Türkmenistan": {
    "acik": 8,
@@ -56,10 +56,6 @@
   {
    "ulke": "Rusya",
    "ad": "555 (720p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Balabol (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -115,6 +111,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Nasha Tema (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Nevskiy (1080p)"
   },
   {
@@ -128,6 +128,10 @@
   {
    "ulke": "Rusya",
    "ad": "Perviy otdel (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Pes (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -158,20 +162,8 @@
    "ad": "TNT4 (576p)"
   },
   {
-   "ulke": "Rusya",
-   "ad": "Volleyball (1080p)"
-  },
-  {
-   "ulke": "Kazakistan",
-   "ad": "QazSport (480p) [Geo-blocked]"
-  },
-  {
    "ulke": "Kazakistan",
    "ad": "RTG int."
-  },
-  {
-   "ulke": "Kazakistan",
-   "ad": "Silk Way Cinema (1080p) [Geo-blocked]"
   },
   {
    "ulke": "Kırgızistan",
