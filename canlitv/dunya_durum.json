@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-20 13:49 UTC",
+ "kontrol": "2026-12-20 18:51 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,13 +12,13 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 200,
-   "belirsiz": 177,
-   "kapali": 34
+   "acik": 201,
+   "belirsiz": 178,
+   "kapali": 32
   },
   "Kazakistan": {
-   "acik": 10,
-   "belirsiz": 20,
+   "acik": 11,
+   "belirsiz": 19,
    "kapali": 1
   },
   "Türkmenistan": {
@@ -48,10 +48,6 @@
   {
    "ulke": "Rusya",
    "ad": "5 minut tishiny (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "6 TV Gorlovka (720p) [Geo-blocked]"
   },
   {
    "ulke": "Rusya",
@@ -112,10 +108,6 @@
   {
    "ulke": "Rusya",
    "ad": "Muzhskoy HD (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Nasha Tema (1080p)"
   },
   {
    "ulke": "Rusya",
