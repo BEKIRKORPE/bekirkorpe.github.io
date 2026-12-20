@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-20 07:08 UTC",
+ "kontrol": "2026-12-20 13:49 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,9 +12,9 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 199,
+   "acik": 200,
    "belirsiz": 177,
-   "kapali": 35
+   "kapali": 34
   },
   "Kazakistan": {
    "acik": 10,
@@ -56,14 +56,6 @@
   {
    "ulke": "Rusya",
    "ad": "555 (720p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "A1 (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "A2 (576p)"
   },
   {
    "ulke": "Rusya",
@@ -160,6 +152,10 @@
   {
    "ulke": "Rusya",
    "ad": "Shef (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Skoraya pomoshch (1080p)"
   },
   {
    "ulke": "Rusya",
