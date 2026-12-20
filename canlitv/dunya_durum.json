@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-20 01:27 UTC",
+ "kontrol": "2026-12-20 07:08 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,13 +12,13 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 203,
+   "acik": 199,
    "belirsiz": 177,
-   "kapali": 31
+   "kapali": 35
   },
   "Kazakistan": {
-   "acik": 11,
-   "belirsiz": 19,
+   "acik": 10,
+   "belirsiz": 20,
    "kapali": 1
   },
   "Türkmenistan": {
@@ -59,6 +59,18 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "A1 (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "A2 (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Balabol (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Cartoon Classics (Russia)"
   },
   {
@@ -87,10 +99,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "FON TV (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Illusion+ (576p)"
   },
   {
@@ -108,6 +116,10 @@
   {
    "ulke": "Rusya",
    "ad": "Mosfilm Gold Collection (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Muzhskoy HD (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -147,7 +159,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Skoraya pomoshch (1080p)"
+   "ad": "Shef (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -160,6 +172,10 @@
   {
    "ulke": "Rusya",
    "ad": "TNT4 (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Volleyball (1080p)"
   },
   {
    "ulke": "Kazakistan",
