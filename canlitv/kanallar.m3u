@@ -605,6 +605,13 @@ https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
 https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8
 #EXTINF:-1 tvg-id="MojTV.tr" tvg-country="TR" group-title="Yeni",Moj TV
 https://mojhls.wns.live/hls/stream.m3u8
+# ---- Yeni (otomatik) ----
+#EXTINF:-1 tvg-id="KayiTV.tr" tvg-country="TR" group-title="Yeni",Kayi TV
+https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
+#EXTINF:-1 tvg-id="ShowTurk.tr" tvg-country="TR" group-title="Yeni",Show Turk
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8
+#EXTINF:-1 tvg-id="ANews.tr" tvg-country="TR" group-title="Yeni",A News
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
 # --- Robot ek yedekler (yedek_ara.py yazar, elle düzenlemeyin) ---
 #EXTINF:-1 tvg-id="TV4.tr" group-title="Ulusal",TV4
 https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
@@ -621,8 +628,6 @@ https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
 #EXTINF:-1 tvg-id="24HorasCatalunya.es" group-title="Yeni",24 Horas Catalunya
 https://ztnr.rtve.es/ztnr/4952053.m3u8
 #EXTINF:-1 tvg-id="France24.fr" group-title="Yeni",France 24 Spanish
-https://freem3u.xyz/api/live/play.m3u8?vid=10007
-#EXTINF:-1 tvg-id="France24.fr" group-title="Yeni",France 24 Spanish
 https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8
 #EXTINF:-1 tvg-id="France24.fr" group-title="Yeni",France 24 Spanish
 https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_5000.m3u8
@@ -632,6 +637,8 @@ https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_2300.m3u8
 https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_2300.m3u8
 #EXTINF:-1 tvg-id="France24.fr" group-title="Yeni",France 24 Spanish
 https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_900.m3u8
+#EXTINF:-1 tvg-id="France24.fr" group-title="Yeni",France 24 Spanish
+https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_900.m3u8
 #EXTINF:-1 tvg-id="La2Catalunya.es" group-title="Yeni",La 2 Catalunya
 https://rtvelivestream.rtve.es/rtvesec/cat/la2_cat_main_dvr.m3u8
 #EXTINF:-1 tvg-id="TVEStar.es" group-title="Yeni",TVE Star
@@ -641,16 +648,11 @@ https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
 #EXTINF:-1 tvg-id="PowerTV.tr" group-title="Yeni",Power TV
 https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist.m3u8
 # --- Robot ek yedekler sonu ---
-# ---- Yeni (otomatik) ----
-#EXTINF:-1 tvg-id="KayiTV.tr" tvg-country="TR" group-title="Yeni",Kayi TV
-https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
-#EXTINF:-1 tvg-id="ShowTurk.tr" tvg-country="TR" group-title="Yeni",Show Turk
-https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8
-#EXTINF:-1 tvg-id="ANews.tr" tvg-country="TR" group-title="Yeni",A News
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
 # --- Dünya: kapalı (dunya_kontrol.py yazar, elle düzenlemeyin) ---
 #KAPALI|#EXTINF:-1 tvg-id="RTGint.ru@SD" tvg-logo="https://i.imgur.com/ZpUNou4.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Travel",RTG int.
 #KAPALI|http://213.91.179.28:8000/play/a0bw
+#KAPALI|#EXTINF:-1 tvg-id="SilkWayCinema.kz@SD" tvg-logo="https://www.cableman.ru/sites/default/files/Silk-way-CINEMA.png" group-title="Movies",Silk Way Cinema (1080p) [Geo-blocked]
+#KAPALI|https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
 #KAPALI|#EXTINF:-1 tvg-id="RTGint.ru@SD" tvg-logo="https://i.imgur.com/ZpUNou4.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Travel",RTG int.
 #KAPALI|http://213.91.179.28:8000/play/a0bw
 #KAPALI|#EXTINF:-1 tvg-id="1HDMusicTelevision.ru@HD" tvg-logo="https://i.imgur.com/4Ww7CsR.png" group-title="Music",1HD Music Television (1080p)
@@ -671,6 +673,8 @@ https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/a
 #KAPALI|http://45.11.139.43:8555/8kanal/index.m3u8
 #KAPALI|#EXTINF:-1 tvg-id="Evrokino.ru@SD" tvg-logo="https://i.imgur.com/8LPtPf6.png" group-title="Movies",Evrokino (576p)
 #KAPALI|http://176.118.197.101/Evrokino/index.m3u8
+#KAPALI|#EXTINF:-1 tvg-id="FONTV.ru@HD" tvg-logo="https://play-lh.googleusercontent.com/J0YeRB884koVfecR2mp43Y2mbNtRVTSSOiq2U1gkITJ9IxzIM4VA71Rqbh3UlREI4mCnlxGHm4wxoujt5ZH1AQ" group-title="Sports",FON TV (1080p)
+#KAPALI|https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
 #KAPALI|#EXTINF:-1 tvg-id="FightBox.nl@Rossiya" tvg-logo="https://i.imgur.com/mRsnztA.png" group-title="Sports",FightBox Rossiya
 #KAPALI|http://194.213.121.1:4321/udp/228.0.0.229:1234
 #KAPALI|#EXTINF:-1 tvg-id="FirstMusicChannel.by@SD" tvg-logo="https://i.imgur.com/YdyFJrl.png" group-title="Music",First Music Channel (1080p)
@@ -707,10 +711,6 @@ https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/a
 #KAPALI|http://176.118.197.101/START_AIR/index.m3u8
 #KAPALI|#EXTINF:-1 tvg-id="Saphire.ru@SD" tvg-logo="https://i.imgur.com/NMOBvle.png" group-title="Series",Saphire (1080p)
 #KAPALI|http://77.232.131.211/Sapfir/manifest.m3u8
-#KAPALI|#EXTINF:-1 tvg-id="Shef.ru@SD" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/shef_llive.jpg" group-title="Series",Shef (1080p)
-#KAPALI|https://cdn-dvr.ntv.ru/Shef/index.m3u8
-#KAPALI|#EXTINF:-1 tvg-id="Skorayapomoshch.ru@SD" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/skoraya_pom_llive.jpg" group-title="Series",Skoraya pomoshch (1080p)
-#KAPALI|https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8
 #KAPALI|#EXTINF:-1 tvg-id="SolovyovLive.ru@SD" tvg-logo="https://images.iptv.rt.ru/images/d7efm08mifeaf9jacb30.png" group-title="Undefined",Solovyov Live (1080p)
 #KAPALI|https://stream.smotrim.ru/hls2/solovievlive/playlist_6.m3u8
 #KAPALI|#EXTINF:-1 tvg-id="TNT4.ru@SD" tvg-logo="https://i.imgur.com/gBokU5i.png" group-title="Entertainment",TNT4 (576p)

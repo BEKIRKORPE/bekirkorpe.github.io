@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-20 18:51 UTC",
+ "kontrol": "2026-12-20 22:50 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,14 +12,14 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 201,
-   "belirsiz": 178,
-   "kapali": 32
+   "acik": 200,
+   "belirsiz": 180,
+   "kapali": 31
   },
   "Kazakistan": {
    "acik": 11,
-   "belirsiz": 19,
-   "kapali": 1
+   "belirsiz": 18,
+   "kapali": 2
   },
   "Türkmenistan": {
    "acik": 8,
@@ -87,6 +87,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "FON TV (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Illusion+ (576p)"
   },
   {
@@ -143,14 +147,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Shef (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Skoraya pomoshch (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Solovyov Live (1080p)"
   },
   {
@@ -168,6 +164,10 @@
   {
    "ulke": "Kazakistan",
    "ad": "RTG int."
+  },
+  {
+   "ulke": "Kazakistan",
+   "ad": "Silk Way Cinema (1080p) [Geo-blocked]"
   },
   {
    "ulke": "Kırgızistan",
