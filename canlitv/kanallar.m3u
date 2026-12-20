@@ -394,6 +394,8 @@ http://flussonic.izone.az/xezertv/index.m3u8
 https://yayin2.canlitv.fun/live/xezertv.stream/playlist.m3u8?hash=62d73cfb044b604a7f9b3f95709b5440
 #EXTINF:-1 tvg-id="SpaceTV.az@SD" group-title="Azerbaijan",Space TV
 https://operativmm.az/tvs/space/stream8/index.m3u8
+#EXTINF:-1 tvg-id="SpaceTV.az@SD" group-title="Azerbaijan",Space TV
+https://operativmm.az/tvs/space/stream8/index.m3u8?app=web
 # --- Toplu ek yedek adresler: Free-TV/IPTV + iptv-org (3 Ara 2026). Kanal başına en çok 7 adres; imzalı/süreli adresler eklenmedi ---
 #EXTINF:-1 tvg-id="Kanal7.tr" group-title="Ulusal",Kanal 7
 https://kanal7.blutv.com/blutv_kanal7_live/live.m3u8

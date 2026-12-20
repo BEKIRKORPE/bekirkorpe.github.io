@@ -6,15 +6,15 @@
 "a2tv.tr": "2026-12-17T23:57:16",
 "kanal 33": "2026-12-17T16:21:35",
 "ibbtv.tr": "2026-12-12T04:04:45",
-"akittv.tr": "2026-12-14T13:10:33",
+"akittv.tr": "2026-12-20T13:08:14",
 "_deneme": {
 "akittv.tr": [
 1,
-"2026-12-14T13:10:33"
+"2026-12-20T13:08:14"
 ],
 "tv8.tr": [
 1,
-"2026-12-17T09:51:23"
+"2026-12-20T13:08:14"
 ],
 "trt1.tr": [
 2,
@@ -45,7 +45,7 @@
 "2026-12-19T15:48:03"
 ],
 "xezer tv": [
-2,
+3,
 "2026-12-19T22:27:54"
 ],
 "trt2.tr": [
@@ -105,8 +105,12 @@
 "2026-12-18T20:58:40"
 ],
 "eurostar.tr": [
-1,
+2,
 "2026-12-20T06:55:55"
+],
+"spacetv.az": [
+1,
+"2026-12-20T13:08:14"
 ]
 },
 "_eklenen": {
@@ -146,6 +150,9 @@
 "startv.tr": [
 "https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8l4w3lst4co5&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&app=web",
 "https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5&app=web"
+],
+"spacetv.az": [
+"https://operativmm.az/tvs/space/stream8/index.m3u8?app=web"
 ]
 },
 "_kotu": {
@@ -156,14 +163,14 @@
 "https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=j1gnVGE072H2mpRvYibf1w&e=1797506725&app=web"
 ]
 },
-"tv8.tr": "2026-12-17T09:51:23",
+"tv8.tr": "2026-12-20T13:08:14",
 "trt1.tr": "2026-12-15T10:53:34",
 "kn music tv": "2026-12-19T22:27:54",
 "kraltv.tr": "2026-12-17T09:51:23",
 "nowtv.tr": "2026-12-19T15:48:03",
 "bnt 2": "2026-12-14T13:10:33",
 "trtbelgesel.tr": "2026-12-19T22:27:54",
-"xezer tv": "2026-12-20T06:55:55",
+"xezer tv": "2026-12-20T13:08:14",
 "trt2.tr": "2026-12-15T10:53:34",
 "trtsporyildiz.tr": "2026-12-17T23:57:16",
 "kanal7.tr": "2026-12-15T10:53:34",
@@ -177,5 +184,6 @@
 "tele 5": "2026-12-16T04:58:07",
 "3tv": "2026-12-17T23:57:16",
 "startv.tr": "2026-12-19T05:29:43",
-"eurostar.tr": "2026-12-20T06:55:55"
+"eurostar.tr": "2026-12-20T13:08:14",
+"spacetv.az": "2026-12-20T13:08:14"
 }
