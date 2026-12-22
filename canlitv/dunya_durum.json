@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-22 02:26 UTC",
+ "kontrol": "2026-12-22 09:34 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,13 +12,13 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 201,
-   "belirsiz": 160,
-   "kapali": 50
+   "acik": 220,
+   "belirsiz": 159,
+   "kapali": 32
   },
   "Kazakistan": {
-   "acik": 10,
-   "belirsiz": 20,
+   "acik": 12,
+   "belirsiz": 18,
    "kapali": 1
   },
   "Türkmenistan": {
@@ -47,10 +47,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "5 minut tishiny (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "6 TV Gorlovka (720p) [Geo-blocked]"
   },
   {
@@ -75,74 +71,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "City Eden AutoGid [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden Birma Play [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden Classic Music [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden KinoAction [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden KinoArt [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden KinoAsia [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden KinoDetektiv [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden KinoDok [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden KinoDrama [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden KinoFantastika [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden KinoKlassika [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden KinoKomediya [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden KinoMistika [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden MedZdrav [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden Play [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden Recepty Gurmana [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden Sirtaki TV [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Evrokino (576p)"
   },
   {
@@ -156,10 +84,6 @@
   {
    "ulke": "Rusya",
    "ad": "First Music Channel Russia (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "FON TV (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -220,6 +144,10 @@
   {
    "ulke": "Rusya",
    "ad": "Shef (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Skoraya pomoshch (1080p)"
   },
   {
    "ulke": "Rusya",
