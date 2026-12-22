@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-22 09:34 UTC",
+ "kontrol": "2026-12-22 17:16 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,13 +12,13 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 220,
-   "belirsiz": 159,
-   "kapali": 32
+   "acik": 214,
+   "belirsiz": 164,
+   "kapali": 33
   },
   "Kazakistan": {
-   "acik": 12,
-   "belirsiz": 18,
+   "acik": 11,
+   "belirsiz": 19,
    "kapali": 1
   },
   "Türkmenistan": {
@@ -39,46 +39,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "1HD Music Television (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "2x2 (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "6 TV Gorlovka (720p) [Geo-blocked]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "555 (720p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Balabol (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Cartoon Classics (Russia)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Channel 4 (Russia) (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Channel 8 (Russia) (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Evrokino (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "FightBox Rossiya"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "First Music Channel (1080p)"
   },
   {
@@ -87,23 +47,19 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Illusion+ (576p)"
+   "ad": "1HD Music Television (1080p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "Komedia (576p)"
+   "ad": "5 minut tishiny (1080p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "LenTV24"
+   "ad": "Balabol (1080p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "Mir Seriala (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Mosfilm Gold Collection (576p)"
+   "ad": "Channel 4 (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -111,15 +67,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Nevskiy (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Nostalgia (Russia) (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Patriot (720p)"
+   "ad": "Nasha Tema (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -128,14 +76,6 @@
   {
    "ulke": "Rusya",
    "ad": "Pes (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Radio Shanson (720p) [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Retro (576p)"
   },
   {
    "ulke": "Rusya",
@@ -159,11 +99,75 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Volleyball (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Patriot (720p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "555 (720p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "2x2 (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Channel 8 (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Evrokino (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Illusion+ (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Komedia (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Mir Seriala (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Mosfilm Gold Collection (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Nostalgia (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Retro (576p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "TNT4 (576p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "Volleyball (1080p)"
+   "ad": "FightBox Rossiya"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Cartoon Classics"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "LenTV24"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Radio Shanson (720p) [Not 24/7]"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "6 TV Gorlovka (720p) [Geo-blocked]"
   },
   {
    "ulke": "Kazakistan",
