@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-21 19:59 UTC",
+ "kontrol": "2026-12-22 02:26 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,13 +12,13 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 199,
-   "belirsiz": 161,
-   "kapali": 51
+   "acik": 201,
+   "belirsiz": 160,
+   "kapali": 50
   },
   "Kazakistan": {
-   "acik": 11,
-   "belirsiz": 19,
+   "acik": 10,
+   "belirsiz": 20,
    "kapali": 1
   },
   "Türkmenistan": {
@@ -159,6 +159,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "FON TV (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Illusion+ (576p)"
   },
   {
@@ -180,10 +184,6 @@
   {
    "ulke": "Rusya",
    "ad": "Muzhskoy HD (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Nasha Tema (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -220,10 +220,6 @@
   {
    "ulke": "Rusya",
    "ad": "Shef (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Skoraya pomoshch (1080p)"
   },
   {
    "ulke": "Rusya",
