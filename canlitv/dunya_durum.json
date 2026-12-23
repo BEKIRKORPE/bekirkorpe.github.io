@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-23 18:15 UTC",
+ "kontrol": "2026-12-23 23:32 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -17,9 +17,9 @@
    "kapali": 32
   },
   "Kazakistan": {
-   "acik": 10,
+   "acik": 12,
    "belirsiz": 5,
-   "kapali": 3
+   "kapali": 1
   },
   "Türkmenistan": {
    "acik": 8,
@@ -59,10 +59,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Balabol (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Cartoon Classics"
   },
   {
@@ -91,6 +87,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "FON TV (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Illusion+ (576p)"
   },
   {
@@ -115,10 +115,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Nasha Tema (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Nevskiy (1080p)"
   },
   {
@@ -131,7 +127,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Perviy otdel (1080p)"
+   "ad": "Pes (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Radio 1 (Russia) (720p) [Geo-blocked]"
   },
   {
    "ulke": "Rusya",
@@ -147,7 +147,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Skoraya pomoshch (1080p)"
+   "ad": "Shef (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -167,15 +167,7 @@
   },
   {
    "ulke": "Kazakistan",
-   "ad": "Balapan HD (1080p)"
-  },
-  {
-   "ulke": "Kazakistan",
    "ad": "RTG int."
-  },
-  {
-   "ulke": "Kazakistan",
-   "ad": "Silk Way Cinema (1080p) [Geo-blocked]"
   },
   {
    "ulke": "Kırgızistan",
