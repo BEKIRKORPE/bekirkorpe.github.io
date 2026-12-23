@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-23 02:56 UTC",
+ "kontrol": "2026-12-23 10:56 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,14 +12,14 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 233,
-   "belirsiz": 131,
-   "kapali": 31
+   "acik": 227,
+   "belirsiz": 134,
+   "kapali": 34
   },
   "Kazakistan": {
    "acik": 11,
-   "belirsiz": 5,
-   "kapali": 3
+   "belirsiz": 6,
+   "kapali": 2
   },
   "Türkmenistan": {
    "acik": 8,
@@ -59,7 +59,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Balabol (1080p)"
+   "ad": "A1 (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "A2 (576p)"
   },
   {
    "ulke": "Rusya",
@@ -115,7 +119,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Nasha Tema (1080p)"
+   "ad": "Muzhskoy HD (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Nevskiy (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -127,7 +135,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Perviy otdel (1080p)"
+   "ad": "Pes (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -147,6 +155,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Skoraya pomoshch (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Solovyov Live (1080p)"
   },
   {
@@ -159,11 +171,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "TV PRO"
-  },
-  {
-   "ulke": "Kazakistan",
-   "ad": "Jibek Joly HD (1080p)"
+   "ad": "Volleyball (1080p)"
   },
   {
    "ulke": "Kazakistan",
