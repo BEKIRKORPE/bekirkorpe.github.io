@@ -13,7 +13,7 @@
 "2026-12-20T13:08:14"
 ],
 "tv8.tr": [
-3,
+4,
 "2026-12-22T17:28:13"
 ],
 "trt1.tr": [
@@ -21,7 +21,7 @@
 "2026-12-14T13:10:33"
 ],
 "kn music tv": [
-2,
+3,
 "2026-12-22T22:22:00"
 ],
 "kraltv.tr": [
@@ -29,7 +29,7 @@
 "2026-12-16T15:54:14"
 ],
 "nowtv.tr": [
-3,
+4,
 "2026-12-22T17:28:13"
 ],
 "a2tv.tr": [
@@ -53,15 +53,15 @@
 "2026-12-14T13:10:33"
 ],
 "trtsporyildiz.tr": [
-2,
-"2026-12-22T02:54:12"
+1,
+"2026-12-23T16:44:16"
 ],
 "kanal7.tr": [
 2,
 "2026-12-14T13:10:33"
 ],
 "kanald.tr": [
-1,
+2,
 "2026-12-23T09:13:41"
 ],
 "trt3.tr": [
@@ -69,11 +69,11 @@
 "2026-12-17T20:42:32"
 ],
 "trtspor.tr": [
-2,
+3,
 "2026-12-23T02:46:30"
 ],
 "tv85.tr": [
-3,
+4,
 "2026-12-22T17:28:13"
 ],
 "13eme rue": [
@@ -101,11 +101,11 @@
 "2026-12-17T09:51:23"
 ],
 "startv.tr": [
-2,
+3,
 "2026-12-23T02:46:30"
 ],
 "eurostar.tr": [
-3,
+4,
 "2026-12-22T17:28:13"
 ],
 "spacetv.az": [
@@ -144,16 +144,8 @@
 "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F418740351278f04c94b243&app=web"
 ],
 "nowtv.tr": [
-"https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=3hAR-xkJk4pT6bq08Parhw&e=1797551320&app=web",
-"https://nowtv-live.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=3hAR-xkJk4pT6bq08Parhw&e=1797551320",
-"https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=6DkAzPzn7FmWTj70sKfeDQ&e=1797631798&app=web",
-"https://nowtv-live.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=6DkAzPzn7FmWTj70sKfeDQ&e=1797631798",
-"https://nowtv-live.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=U4_b6RSM9RMpAzjF4Tl5ng&e=1797704693",
-"https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=U4_b6RSM9RMpAzjF4Tl5ng&e=1797704693&app=web",
-"https://nowtv-live.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=7i1KndQxxdE9FyYKqCoeLA&e=1798000508",
-"https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=7i1KndQxxdE9FyYKqCoeLA&e=1798000508&app=web",
-"https://nowtv-live.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=109k2H9dLgU8x-y1J5Yvbw&e=1798025262",
-"https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=109k2H9dLgU8x-y1J5Yvbw&e=1798025262&app=web"
+"https://nowtv-live.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=X_lfNM5ANDvv3bgelm-F1w&e=1798055566",
+"https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=X_lfNM5ANDvv3bgelm-F1w&e=1798055566&app=web"
 ],
 "startv.tr": [
 "https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8l4w3lst4co5&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&app=web",
@@ -167,38 +159,42 @@
 "nowtv.tr": [
 "https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=3hAR-xkJk4pT6bq08Parhw&e=1797551320&app=web",
 "https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=6DkAzPzn7FmWTj70sKfeDQ&e=1797631798&app=web",
+"https://nowtv-live.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=109k2H9dLgU8x-y1J5Yvbw&e=1798025262",
 "https://nowtv-live.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=3hAR-xkJk4pT6bq08Parhw&e=1797551320",
 "https://nowtv-live.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=6DkAzPzn7FmWTj70sKfeDQ&e=1797631798",
+"https://nowtv-live.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=7i1KndQxxdE9FyYKqCoeLA&e=1798000508",
 "https://nowtv-live.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=E-xHs8SB3lGu4RlFlT1wcQ&e=1797534754",
 "https://nowtv-live.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=U4_b6RSM9RMpAzjF4Tl5ng&e=1797704693",
 "https://nowtv-live.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=j1gnVGE072H2mpRvYibf1w&e=1797506725",
+"https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=109k2H9dLgU8x-y1J5Yvbw&e=1798025262&app=web",
+"https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=7i1KndQxxdE9FyYKqCoeLA&e=1798000508&app=web",
 "https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=E-xHs8SB3lGu4RlFlT1wcQ&e=1797534754&app=web",
 "https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=U4_b6RSM9RMpAzjF4Tl5ng&e=1797704693&app=web",
 "https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=j1gnVGE072H2mpRvYibf1w&e=1797506725&app=web"
 ]
 },
-"tv8.tr": "2026-12-23T09:13:41",
+"tv8.tr": "2026-12-23T16:44:16",
 "trt1.tr": "2026-12-15T10:53:34",
-"kn music tv": "2026-12-23T09:13:41",
+"kn music tv": "2026-12-23T16:44:16",
 "kraltv.tr": "2026-12-17T09:51:23",
-"nowtv.tr": "2026-12-23T09:13:41",
+"nowtv.tr": "2026-12-23T16:44:16",
 "bnt 2": "2026-12-14T13:10:33",
 "trtbelgesel.tr": "2026-12-19T22:27:54",
 "xezer tv": "2026-12-20T13:08:14",
 "trt2.tr": "2026-12-15T10:53:34",
-"trtsporyildiz.tr": "2026-12-22T09:55:48",
+"trtsporyildiz.tr": "2026-12-23T16:44:16",
 "kanal7.tr": "2026-12-15T10:53:34",
-"kanald.tr": "2026-12-23T09:13:41",
+"kanald.tr": "2026-12-23T16:44:16",
 "trt3.tr": "2026-12-18T11:10:19",
-"trtspor.tr": "2026-12-23T09:13:41",
-"tv85.tr": "2026-12-23T09:13:41",
+"trtspor.tr": "2026-12-23T16:44:16",
+"tv85.tr": "2026-12-23T16:44:16",
 "13eme rue": "2026-12-15T10:53:34",
 "bel rtl": "2026-12-14T13:10:33",
 "tgrteurope.tr": "2026-12-17T16:21:35",
 "tele 5": "2026-12-16T04:58:07",
 "3tv": "2026-12-17T23:57:16",
-"startv.tr": "2026-12-23T09:13:41",
-"eurostar.tr": "2026-12-23T09:13:41",
+"startv.tr": "2026-12-23T16:44:16",
+"eurostar.tr": "2026-12-23T16:44:16",
 "spacetv.az": "2026-12-20T13:08:14",
 "fx.tr": "2026-12-22T17:28:13"
 }
