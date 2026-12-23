@@ -52,15 +52,11 @@ https://ciner-live.ercdn.net/showtv/showtv.m3u8
 #EXTINF:-1 tvg-id="ShowTV.tr" tvg-logo="https://i.imgur.com/1l7SCCu.png" group-title="Ulusal",Show TV
 https://ciner-live.daioncdn.net/showtv/showtv.m3u8
 #EXTINF:-1 tvg-id="NOWTV.tr" group-title="Ulusal",NOW
-https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=X_lfNM5ANDvv3bgelm-F1w&e=1798055566
+https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=P6OyKm2-6SvhapHK1VIsCA&e=1798075403
 #EXTINF:-1 tvg-id="NOWTV.tr" group-title="Ulusal",NOW
-https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=X_lfNM5ANDvv3bgelm-F1w&e=1798055566
+https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=P6OyKm2-6SvhapHK1VIsCA&e=1798075403
 #EXTINF:-1 tvg-id="NOWTV.tr" group-title="Ulusal",NOW
 https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608
-#EXTINF:-1 tvg-id="NOWTV.tr" group-title="Ulusal",NOW
-https://nowtv-live.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=X_lfNM5ANDvv3bgelm-F1w&e=1798055566
-#EXTINF:-1 tvg-id="NOWTV.tr" group-title="Ulusal",NOW
-https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=X_lfNM5ANDvv3bgelm-F1w&e=1798055566&app=web
 #EXTINF:-1 tvg-id="TV8.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png" group-title="Ulusal",TV8
 https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
 #EXTINF:-1 tvg-id="TV8.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png" group-title="Ulusal",TV8
