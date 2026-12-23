@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-23 10:56 UTC",
+ "kontrol": "2026-12-23 18:15 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -12,14 +12,14 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 227,
-   "belirsiz": 134,
-   "kapali": 34
+   "acik": 230,
+   "belirsiz": 133,
+   "kapali": 32
   },
   "Kazakistan": {
-   "acik": 11,
-   "belirsiz": 6,
-   "kapali": 2
+   "acik": 10,
+   "belirsiz": 5,
+   "kapali": 3
   },
   "Türkmenistan": {
    "acik": 8,
@@ -59,11 +59,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "A1 (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "A2 (576p)"
+   "ad": "Balabol (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -95,10 +91,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "FON TV (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Illusion+ (576p)"
   },
   {
@@ -123,6 +115,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Nasha Tema (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Nevskiy (1080p)"
   },
   {
@@ -135,7 +131,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Pes (1080p)"
+   "ad": "Perviy otdel (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -148,10 +144,6 @@
   {
    "ulke": "Rusya",
    "ad": "Saphire (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Shef (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -172,6 +164,10 @@
   {
    "ulke": "Rusya",
    "ad": "Volleyball (1080p)"
+  },
+  {
+   "ulke": "Kazakistan",
+   "ad": "Balapan HD (1080p)"
   },
   {
    "ulke": "Kazakistan",
