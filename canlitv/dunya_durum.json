@@ -1,9 +1,9 @@
 {
- "kontrol": "2026-12-24 11:59 UTC",
+ "kontrol": "2026-12-24 19:16 UTC",
  "ulkeler": {
   "Azerbaycan": {
-   "acik": 4,
-   "belirsiz": 4,
+   "acik": 3,
+   "belirsiz": 5,
    "kapali": 0
   },
   "Özbekistan": {
@@ -12,14 +12,14 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 227,
-   "belirsiz": 132,
-   "kapali": 36
+   "acik": 220,
+   "belirsiz": 131,
+   "kapali": 40
   },
   "Kazakistan": {
-   "acik": 11,
+   "acik": 10,
    "belirsiz": 5,
-   "kapali": 2
+   "kapali": 3
   },
   "Türkmenistan": {
    "acik": 8,
@@ -59,10 +59,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Balabol (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Cartoon Classics"
   },
   {
@@ -72,6 +68,10 @@
   {
    "ulke": "Rusya",
    "ad": "Channel 8 (Russia) (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "City Eden KinoAction [Not 24/7]"
   },
   {
    "ulke": "Rusya",
@@ -95,6 +95,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Gulli Girl (576p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Illusion+ (576p)"
   },
   {
@@ -115,11 +119,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Muzhskoy HD (1080p)"
+   "ad": "Nasha Tema (1080p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "Nasha Tema (1080p)"
+   "ad": "Nevskiy (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -159,10 +163,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Skoraya pomoshch (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Solovyov Live (1080p)"
   },
   {
@@ -171,15 +171,35 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "STS (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "TiJi (Russia) (576p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "TNT4 (576p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "TV PRO"
+   "ad": "TNT (Russia) (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "TV-3 (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "VIVA Russia (1080p)"
   },
   {
    "ulke": "Rusya",
    "ad": "Volleyball (1080p)"
+  },
+  {
+   "ulke": "Kazakistan",
+   "ad": "Balapan HD (1080p)"
   },
   {
    "ulke": "Kazakistan",
