@@ -73,7 +73,7 @@
 "2026-12-24T08:34:33"
 ],
 "tv85.tr": [
-2,
+3,
 "2026-12-24T01:56:08"
 ],
 "13eme rue": [
@@ -191,6 +191,9 @@
 ],
 "trt1.tr": [
 "https://tv-trt1.medya.trt.com.tr/master.m3u8?app=web"
+],
+"tv85.tr": [
+"https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=tv8bucuk_web&app=web"
 ]
 },
 "tv8.tr": "2026-12-24T15:59:07",
@@ -207,7 +210,7 @@
 "kanald.tr": "2026-12-23T16:44:16",
 "trt3.tr": "2026-12-24T08:34:33",
 "trtspor.tr": "2026-12-24T15:59:07",
-"tv85.tr": "2026-12-24T08:34:33",
+"tv85.tr": "2026-12-24T21:10:19",
 "13eme rue": "2026-12-15T10:53:34",
 "bel rtl": "2026-12-14T13:10:33",
 "tgrteurope.tr": "2026-12-17T16:21:35",
