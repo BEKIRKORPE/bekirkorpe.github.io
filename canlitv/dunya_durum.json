@@ -1,9 +1,9 @@
 {
- "kontrol": "2026-12-24 19:16 UTC",
+ "kontrol": "2026-12-24 23:48 UTC",
  "ulkeler": {
   "Azerbaycan": {
-   "acik": 3,
-   "belirsiz": 5,
+   "acik": 4,
+   "belirsiz": 4,
    "kapali": 0
   },
   "Özbekistan": {
@@ -12,14 +12,14 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 220,
-   "belirsiz": 131,
+   "acik": 222,
+   "belirsiz": 129,
    "kapali": 40
   },
   "Kazakistan": {
-   "acik": 10,
+   "acik": 11,
    "belirsiz": 5,
-   "kapali": 3
+   "kapali": 2
   },
   "Türkmenistan": {
    "acik": 8,
@@ -71,10 +71,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "City Eden KinoAction [Not 24/7]"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Evrokino (576p)"
   },
   {
@@ -119,6 +115,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Muzhskoy HD (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Nasha Tema (1080p)"
   },
   {
@@ -143,10 +143,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Radio 1 (Russia) (720p) [Geo-blocked]"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Radio Shanson (720p) [Not 24/7]"
   },
   {
@@ -159,7 +155,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Shef (1080p)"
+   "ad": "Skoraya pomoshch (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -187,6 +183,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "TV PRO"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "TV-3 (576p)"
   },
   {
@@ -199,11 +199,7 @@
   },
   {
    "ulke": "Kazakistan",
-   "ad": "Balapan HD (1080p)"
-  },
-  {
-   "ulke": "Kazakistan",
-   "ad": "Jibek Joly HD (1080p)"
+   "ad": "QazSport (480p) [Geo-blocked]"
   },
   {
    "ulke": "Kazakistan",
