@@ -1,9 +1,9 @@
 {
- "kontrol": "2026-12-25 15:13 UTC",
+ "kontrol": "2026-12-25 20:53 UTC",
  "ulkeler": {
   "Azerbaycan": {
-   "acik": 4,
-   "belirsiz": 4,
+   "acik": 3,
+   "belirsiz": 5,
    "kapali": 0
   },
   "Özbekistan": {
@@ -12,14 +12,14 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 224,
-   "belirsiz": 130,
-   "kapali": 37
+   "acik": 223,
+   "belirsiz": 134,
+   "kapali": 34
   },
   "Kazakistan": {
-   "acik": 10,
+   "acik": 9,
    "belirsiz": 5,
-   "kapali": 3
+   "kapali": 4
   },
   "Türkmenistan": {
    "acik": 8,
@@ -111,14 +111,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Muzhskoy HD (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Nevskiy (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Nostalgia (Russia) (576p)"
   },
   {
@@ -182,8 +174,8 @@
    "ad": "TV-3 (576p)"
   },
   {
-   "ulke": "Rusya",
-   "ad": "Volleyball (1080p)"
+   "ulke": "Kazakistan",
+   "ad": "Abai TV (720p)"
   },
   {
    "ulke": "Kazakistan",
@@ -191,11 +183,11 @@
   },
   {
    "ulke": "Kazakistan",
-   "ad": "Jibek Joly HD (1080p)"
+   "ad": "RTG int."
   },
   {
    "ulke": "Kazakistan",
-   "ad": "RTG int."
+   "ad": "Silk Way Cinema (1080p) [Geo-blocked]"
   },
   {
    "ulke": "Kırgızistan",
