@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-24 23:48 UTC",
+ "kontrol": "2026-12-25 06:59 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 4,
@@ -13,13 +13,13 @@
   },
   "Rusya": {
    "acik": 222,
-   "belirsiz": 129,
-   "kapali": 40
+   "belirsiz": 132,
+   "kapali": 37
   },
   "Kazakistan": {
-   "acik": 11,
+   "acik": 12,
    "belirsiz": 5,
-   "kapali": 2
+   "kapali": 1
   },
   "Türkmenistan": {
    "acik": 8,
@@ -59,6 +59,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Balabol (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Cartoon Classics"
   },
   {
@@ -84,10 +88,6 @@
   {
    "ulke": "Rusya",
    "ad": "First Music Channel Russia (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "FON TV (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -155,10 +155,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Skoraya pomoshch (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Solovyov Live (1080p)"
   },
   {
@@ -183,23 +179,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "TV PRO"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "TV-3 (576p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "VIVA Russia (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Volleyball (1080p)"
-  },
-  {
-   "ulke": "Kazakistan",
-   "ad": "QazSport (480p) [Geo-blocked]"
   },
   {
    "ulke": "Kazakistan",
