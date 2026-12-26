@@ -533,8 +533,6 @@ http://54.36.110.140/live3/live3.m3u8
 #EXTINF:-1 tvg-id="MekameleenTV.tr" tvg-country="TR" group-title="Yeni",Mekameleen TV
 https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
 # ---- Yeni (otomatik) ----
-#EXTINF:-1 tvg-id="BirTV.tr" tvg-country="TR" group-title="Yeni",Bir TV
-https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="Number1Ask.tr" tvg-country="TR" group-title="Yeni",Number 1 Ask
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
 #EXTINF:-1 tvg-id="Number1Damar.tr" tvg-country="TR" group-title="Yeni",Number 1 Damar
