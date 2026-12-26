@@ -575,6 +575,8 @@ https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m
 https://canli.sercemtv.com.tr/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="SozcuTV.tr" tvg-country="TR" group-title="Yeni",Sozcu TV
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8
+#EXTINF:-1 tvg-id="SozcuTV.tr" group-title="Haber",Sözcü TV
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8?app=web
 #EXTINF:-1 tvg-id="TempoTV.tr" tvg-country="TR" group-title="Yeni",Tempo TV
 https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8
 # ---- Yeni (otomatik) ----
