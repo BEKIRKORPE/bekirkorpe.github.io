@@ -13,11 +13,11 @@
 "2026-12-20T13:08:14"
 ],
 "tv8.tr": [
-2,
+3,
 "2026-12-25T07:57:47"
 ],
 "trt1.tr": [
-3,
+4,
 "2026-12-25T01:21:27"
 ],
 "kn music tv": [
@@ -29,7 +29,7 @@
 "2026-12-16T15:54:14"
 ],
 "nowtv.tr": [
-3,
+4,
 "2026-12-25T01:21:27"
 ],
 "a2tv.tr": [
@@ -53,8 +53,8 @@
 "2026-12-14T13:10:33"
 ],
 "trtsporyildiz.tr": [
-4,
-"2026-12-23T16:44:16"
+1,
+"2026-12-26T00:58:32"
 ],
 "kanal7.tr": [
 2,
@@ -101,11 +101,11 @@
 "2026-12-17T09:51:23"
 ],
 "startv.tr": [
-1,
+2,
 "2026-12-25T15:37:37"
 ],
 "eurostar.tr": [
-2,
+3,
 "2026-12-25T07:57:47"
 ],
 "spacetv.az": [
@@ -117,7 +117,7 @@
 "2026-12-21T21:44:10"
 ],
 "disneyjr.tr": [
-1,
+2,
 "2026-12-25T15:37:37"
 ],
 "deluxelounge.de": [
@@ -129,7 +129,7 @@
 "2026-12-25T20:55:36"
 ],
 "anews.tr": [
-1,
+2,
 "2026-12-25T15:37:37"
 ],
 "sozcutv.tr": [
@@ -171,7 +171,9 @@
 "https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=P6OyKm2-6SvhapHK1VIsCA&e=1798075403&app=web",
 "https://nowtv-live.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=P6OyKm2-6SvhapHK1VIsCA&e=1798075403",
 "https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=JTJ8ODSvLM8zGWcpTI20qQ&e=1798167822&app=web",
-"https://nowtv-live.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=JTJ8ODSvLM8zGWcpTI20qQ&e=1798167822"
+"https://nowtv-live.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=JTJ8ODSvLM8zGWcpTI20qQ&e=1798167822",
+"https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=asDGf4aZP3rmlUYlUTb5yw&e=1798254235&app=web",
+"https://nowtv-live.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=asDGf4aZP3rmlUYlUTb5yw&e=1798254235"
 ],
 "startv.tr": [
 "https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8l4w3lst4co5&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&app=web",
@@ -213,16 +215,16 @@
 "https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=tv8bucuk_web&app=web"
 ]
 },
-"tv8.tr": "2026-12-25T15:37:37",
-"trt1.tr": "2026-12-25T15:37:37",
+"tv8.tr": "2026-12-26T00:58:32",
+"trt1.tr": "2026-12-26T00:58:32",
 "kn music tv": "2026-12-25T15:37:37",
 "kraltv.tr": "2026-12-17T09:51:23",
-"nowtv.tr": "2026-12-25T15:37:37",
+"nowtv.tr": "2026-12-26T00:58:32",
 "bnt 2": "2026-12-14T13:10:33",
 "trtbelgesel.tr": "2026-12-19T22:27:54",
 "xezer tv": "2026-12-20T13:08:14",
 "trt2.tr": "2026-12-15T10:53:34",
-"trtsporyildiz.tr": "2026-12-24T15:59:07",
+"trtsporyildiz.tr": "2026-12-26T00:58:32",
 "kanal7.tr": "2026-12-15T10:53:34",
 "kanald.tr": "2026-12-23T16:44:16",
 "trt3.tr": "2026-12-24T08:34:33",
@@ -233,14 +235,14 @@
 "tgrteurope.tr": "2026-12-17T16:21:35",
 "tele 5": "2026-12-16T04:58:07",
 "3tv": "2026-12-17T23:57:16",
-"startv.tr": "2026-12-25T15:37:37",
-"eurostar.tr": "2026-12-25T15:37:37",
+"startv.tr": "2026-12-26T00:58:32",
+"eurostar.tr": "2026-12-26T00:58:32",
 "spacetv.az": "2026-12-20T13:08:14",
 "fx.tr": "2026-12-22T17:28:13",
-"disneyjr.tr": "2026-12-25T15:37:37",
+"disneyjr.tr": "2026-12-26T00:58:32",
 "deluxelounge.de": "2026-12-25T01:21:27",
 "trtcocuk.tr": "2026-12-25T20:55:36",
-"anews.tr": "2026-12-25T15:37:37",
+"anews.tr": "2026-12-26T00:58:32",
 "sozcutv.tr": "2026-12-25T20:55:36",
 "diemasport.bg": "2026-12-25T20:55:36"
 }
