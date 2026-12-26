@@ -1,10 +1,10 @@
 {
- "kontrol": "2026-12-25 20:53 UTC",
+ "kontrol": "2026-12-26 01:47 UTC",
  "ulkeler": {
   "Azerbaycan": {
-   "acik": 3,
-   "belirsiz": 5,
-   "kapali": 0
+   "acik": 10,
+   "belirsiz": 9,
+   "kapali": 1
   },
   "Özbekistan": {
    "acik": 2,
@@ -12,14 +12,14 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 223,
-   "belirsiz": 134,
+   "acik": 227,
+   "belirsiz": 130,
    "kapali": 34
   },
   "Kazakistan": {
-   "acik": 9,
-   "belirsiz": 5,
-   "kapali": 4
+   "acik": 11,
+   "belirsiz": 4,
+   "kapali": 3
   },
   "Türkmenistan": {
    "acik": 8,
@@ -33,6 +33,10 @@
   }
  },
  "kapali": [
+  {
+   "ulke": "Azerbaycan",
+   "ad": "AnewZ TV"
+  },
   {
    "ulke": "Özbekistan",
    "ad": "Milliy (480p) [Not 24/7]"
@@ -55,10 +59,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Balabol (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Cartoon Classics"
   },
   {
@@ -68,6 +68,10 @@
   {
    "ulke": "Rusya",
    "ad": "Channel 8 (Russia) (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "DocuBox Russia"
   },
   {
    "ulke": "Rusya",
@@ -84,6 +88,10 @@
   {
    "ulke": "Rusya",
    "ad": "First Music Channel Russia (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "FON TV (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -111,19 +119,15 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Muzhskoy HD (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Nostalgia (Russia) (576p)"
   },
   {
    "ulke": "Rusya",
    "ad": "Patriot (720p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Perviy otdel (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Pes (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -140,10 +144,6 @@
   {
    "ulke": "Rusya",
    "ad": "Shef (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Skoraya pomoshch (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -174,20 +174,20 @@
    "ad": "TV-3 (576p)"
   },
   {
+   "ulke": "Rusya",
+   "ad": "Volleyball (1080p)"
+  },
+  {
    "ulke": "Kazakistan",
    "ad": "Abai TV (720p)"
   },
   {
    "ulke": "Kazakistan",
-   "ad": "Balapan HD (1080p)"
+   "ad": "QazSport (480p) [Geo-blocked]"
   },
   {
    "ulke": "Kazakistan",
    "ad": "RTG int."
-  },
-  {
-   "ulke": "Kazakistan",
-   "ad": "Silk Way Cinema (1080p) [Geo-blocked]"
   },
   {
    "ulke": "Kırgızistan",
