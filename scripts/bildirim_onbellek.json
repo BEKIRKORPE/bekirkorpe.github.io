@@ -13,7 +13,7 @@
 "2026-12-20T13:08:14"
 ],
 "tv8.tr": [
-1,
+2,
 "2026-12-26T14:11:32"
 ],
 "trt1.tr": [
@@ -133,7 +133,7 @@
 "2026-12-25T15:37:37"
 ],
 "sozcutv.tr": [
-3,
+4,
 "2026-12-25T20:55:36"
 ],
 "diemasport.bg": [
@@ -145,7 +145,7 @@
 "2026-12-26T14:11:32"
 ],
 "krt.tr": [
-1,
+2,
 "2026-12-26T14:11:32"
 ]
 },
@@ -229,9 +229,18 @@
 ],
 "tv85.tr": [
 "https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=tv8bucuk_web&app=web"
+],
+"sozcutv.tr": [
+"https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8?app=web"
+],
+"krt.tr": [
+"https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8?app=web"
+],
+"tv8.tr": [
+"https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3&app=web"
 ]
 },
-"tv8.tr": "2026-12-26T14:11:32",
+"tv8.tr": "2026-12-26T18:57:01",
 "trt1.tr": "2026-12-26T14:11:32",
 "kn music tv": "2026-12-25T15:37:37",
 "kraltv.tr": "2026-12-17T09:51:23",
@@ -259,8 +268,8 @@
 "deluxelounge.de": "2026-12-25T01:21:27",
 "trtcocuk.tr": "2026-12-26T14:11:32",
 "anews.tr": "2026-12-26T14:11:32",
-"sozcutv.tr": "2026-12-26T14:11:32",
+"sozcutv.tr": "2026-12-26T18:57:01",
 "diemasport.bg": "2026-12-26T14:11:32",
 "cbcsport.az": "2026-12-26T14:11:32",
-"krt.tr": "2026-12-26T14:11:32"
+"krt.tr": "2026-12-26T18:57:01"
 }
