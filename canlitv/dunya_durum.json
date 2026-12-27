@@ -1,9 +1,9 @@
 {
- "kontrol": "2026-12-27 00:02 UTC",
+ "kontrol": "2026-12-27 06:35 UTC",
  "ulkeler": {
   "Azerbaycan": {
-   "acik": 10,
-   "belirsiz": 9,
+   "acik": 9,
+   "belirsiz": 10,
    "kapali": 1
   },
   "Özbekistan": {
@@ -13,12 +13,12 @@
   },
   "Rusya": {
    "acik": 223,
-   "belirsiz": 131,
-   "kapali": 37
+   "belirsiz": 130,
+   "kapali": 38
   },
   "Kazakistan": {
-   "acik": 11,
-   "belirsiz": 5,
+   "acik": 9,
+   "belirsiz": 7,
    "kapali": 2
   },
   "Türkmenistan": {
@@ -51,7 +51,15 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "5 minut tishiny (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "6 TV Gorlovka (720p) [Geo-blocked]"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "360° (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -123,10 +131,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Nasha Tema (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Nostalgia (Russia) (576p)"
   },
   {
@@ -152,6 +156,10 @@
   {
    "ulke": "Rusya",
    "ad": "Saphire (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Shef (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -186,12 +194,8 @@
    "ad": "TV-3 (576p)"
   },
   {
-   "ulke": "Rusya",
-   "ad": "Volleyball (1080p)"
-  },
-  {
    "ulke": "Kazakistan",
-   "ad": "Jibek Joly HD (1080p)"
+   "ad": "Balapan HD (1080p)"
   },
   {
    "ulke": "Kazakistan",
