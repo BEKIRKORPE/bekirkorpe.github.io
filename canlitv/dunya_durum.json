@@ -1,9 +1,9 @@
 {
- "kontrol": "2026-12-26 20:28 UTC",
+ "kontrol": "2026-12-27 00:02 UTC",
  "ulkeler": {
   "Azerbaycan": {
-   "acik": 8,
-   "belirsiz": 11,
+   "acik": 10,
+   "belirsiz": 9,
    "kapali": 1
   },
   "Özbekistan": {
@@ -12,13 +12,13 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 220,
-   "belirsiz": 133,
-   "kapali": 38
+   "acik": 223,
+   "belirsiz": 131,
+   "kapali": 37
   },
   "Kazakistan": {
-   "acik": 12,
-   "belirsiz": 4,
+   "acik": 11,
+   "belirsiz": 5,
    "kapali": 2
   },
   "Türkmenistan": {
@@ -48,10 +48,6 @@
   {
    "ulke": "Rusya",
    "ad": "2x2 (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "5 minut tishiny (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -99,6 +95,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "FON TV (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Gulli Girl (576p)"
   },
   {
@@ -123,7 +123,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Nevskiy (1080p)"
+   "ad": "Nasha Tema (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -152,10 +152,6 @@
   {
    "ulke": "Rusya",
    "ad": "Saphire (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Shef (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -195,11 +191,11 @@
   },
   {
    "ulke": "Kazakistan",
-   "ad": "RTG int."
+   "ad": "Jibek Joly HD (1080p)"
   },
   {
    "ulke": "Kazakistan",
-   "ad": "Silk Way Cinema (1080p) [Geo-blocked]"
+   "ad": "RTG int."
   },
   {
    "ulke": "Kırgızistan",
