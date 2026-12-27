@@ -1,9 +1,9 @@
 {
- "kontrol": "2026-12-27 19:11 UTC",
+ "kontrol": "2026-12-27 23:17 UTC",
  "ulkeler": {
   "Azerbaycan": {
-   "acik": 9,
-   "belirsiz": 10,
+   "acik": 10,
+   "belirsiz": 9,
    "kapali": 1
   },
   "Özbekistan": {
@@ -12,14 +12,14 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 223,
-   "belirsiz": 133,
-   "kapali": 35
+   "acik": 210,
+   "belirsiz": 142,
+   "kapali": 39
   },
   "Kazakistan": {
-   "acik": 9,
-   "belirsiz": 7,
-   "kapali": 2
+   "acik": 11,
+   "belirsiz": 6,
+   "kapali": 1
   },
   "Türkmenistan": {
    "acik": 8,
@@ -51,6 +51,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "5 minut tishiny (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "6 TV Gorlovka (720p) [Geo-blocked]"
   },
   {
@@ -75,7 +79,15 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "DocuBox Russia"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Evrokino (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "FightBox Rossiya"
   },
   {
    "ulke": "Rusya",
@@ -84,6 +96,10 @@
   {
    "ulke": "Rusya",
    "ad": "First Music Channel Russia (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "FON TV (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -111,15 +127,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Muzhskoy HD (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Nasha Tema (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Nevskiy (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -128,6 +136,10 @@
   {
    "ulke": "Rusya",
    "ad": "Patriot (720p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Perviy otdel (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -182,12 +194,12 @@
    "ad": "TV-3 (576p)"
   },
   {
-   "ulke": "Kazakistan",
-   "ad": "RTG int."
+   "ulke": "Rusya",
+   "ad": "Volleyball (1080p)"
   },
   {
    "ulke": "Kazakistan",
-   "ad": "Silk Way Cinema (1080p) [Geo-blocked]"
+   "ad": "RTG int."
   },
   {
    "ulke": "Kırgızistan",
