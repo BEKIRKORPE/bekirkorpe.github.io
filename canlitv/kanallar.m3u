@@ -515,10 +515,10 @@ https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8
 # ---- Yeni (otomatik) ----
 #EXTINF:-1 tvg-id="KonyaOlayTV.tr" tvg-country="TR" group-title="Yeni",Konya Olay TV
 https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8
-#EXTINF:-1 tvg-id="KRT.tr" tvg-country="TR" group-title="Yeni",KRT
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
 #EXTINF:-1 tvg-id="KRT.tr" group-title="Yeni",KRT
 https://www.youtube.com/embed/live_stream?channel=UCVKWwHoLwUMMa80cu_1uapA&v=JPtAM-KCNck
+#EXTINF:-1 tvg-id="KRT.tr" tvg-country="TR" group-title="Yeni",KRT
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
 #EXTINF:-1 tvg-id="LalegulTV.tr" tvg-country="TR" group-title="Yeni",Lalegul TV
 https://lbl.netmedya.net/hls/lalegultv.m3u8
 # ---- Yeni (otomatik) ----
