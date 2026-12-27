@@ -55,6 +55,10 @@ https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-843
 https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=Wwou5bGKDimE89LyJxpo7g&e=1798399596
 #EXTINF:-1 tvg-id="NOWTV.tr" group-title="Ulusal",NOW
 https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608
+#EXTINF:-1 tvg-id="NOWTV.tr" group-title="Ulusal",NOW
+https://nowtv-live.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=Wwou5bGKDimE89LyJxpo7g&e=1798399596
+#EXTINF:-1 tvg-id="NOWTV.tr" group-title="Ulusal",NOW
+https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=Wwou5bGKDimE89LyJxpo7g&e=1798399596&app=web
 #EXTINF:-1 tvg-id="TV8.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png" group-title="Ulusal",TV8
 https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
 #EXTINF:-1 tvg-id="TV8.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png" group-title="Ulusal",TV8
@@ -310,6 +314,8 @@ https://www.youtube.com/embed/live_stream?channel=UCzgrZ-CndOoylh2_e72nSBQ&v=WX2
 https://www.youtube.com/embed/live_stream?channel=UCkQV7uH1Otv47CZz6tD3jGQ&v=32y7IEtD5OU&oncelik=1
 #EXTINF:-1 tvg-id="SozcuTV.tr" group-title="Haber",Sözcü TV
 https://www.youtube.com/embed/live_stream?channel=UCOulx_rep5O4i9y6AyDqVvw&v=ztmY_cCtUl0
+#EXTINF:-1 tvg-id="SozcuTV.tr" group-title="Haber",Sözcü TV
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8
 #EXTINF:-1 tvg-id="UlkeTV.tr" group-title="Haber",Ülke TV
 https://www.youtube.com/embed/live_stream?channel=UCi65FGbYYj-OzJm2luB_fNQ&v=ZjNKzPq0Fww
 # --- Azerbaycan: resmî YouTube kanalları (Bekir, 10 Ara 2026). Bu 4 kanalın adresleri sadece Azerbaycan içinden açılıyor; canlıysa robot (yt_canli.py) Türkiye'de açık yayını bulup ekler ---
