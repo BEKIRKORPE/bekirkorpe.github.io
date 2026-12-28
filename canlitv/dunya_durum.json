@@ -1,33 +1,33 @@
 {
- "kontrol": "2026-12-27 23:17 UTC",
+ "kontrol": "2026-12-28 03:20 UTC",
  "ulkeler": {
   "Azerbaycan": {
-   "acik": 10,
+   "acik": 11,
    "belirsiz": 9,
    "kapali": 1
   },
   "Özbekistan": {
-   "acik": 2,
+   "acik": 3,
    "belirsiz": 5,
    "kapali": 1
   },
   "Rusya": {
-   "acik": 210,
-   "belirsiz": 142,
-   "kapali": 39
+   "acik": 223,
+   "belirsiz": 131,
+   "kapali": 36
   },
   "Kazakistan": {
    "acik": 11,
    "belirsiz": 6,
-   "kapali": 1
+   "kapali": 2
   },
   "Türkmenistan": {
-   "acik": 8,
+   "acik": 9,
    "belirsiz": 0,
    "kapali": 0
   },
   "Kırgızistan": {
-   "acik": 1,
+   "acik": 2,
    "belirsiz": 6,
    "kapali": 1
   }
@@ -60,10 +60,6 @@
   {
    "ulke": "Rusya",
    "ad": "555 (720p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Balabol (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -127,7 +123,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Nasha Tema (1080p)"
+   "ad": "Nevskiy (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -136,10 +132,6 @@
   {
    "ulke": "Rusya",
    "ad": "Patriot (720p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Perviy otdel (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -159,10 +151,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Shef (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Skoraya pomoshch (1080p)"
   },
   {
@@ -179,7 +167,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "TiJi (Russia) (576p)"
+   "ad": "TiJi (576p)"
   },
   {
    "ulke": "Rusya",
@@ -196,6 +184,10 @@
   {
    "ulke": "Rusya",
    "ad": "Volleyball (1080p)"
+  },
+  {
+   "ulke": "Kazakistan",
+   "ad": "Abai TV (720p)"
   },
   {
    "ulke": "Kazakistan",
