@@ -13,30 +13,37 @@ a{color:#047857}ul{padding-left:1.2em}
 </head>
 <body>
 <h1>Namaz Vakti Gizlilik Politikası</h1>
-<p class="meta">Son güncelleme: 30 Eylül 2026 | <a href="#en">English version below</a></p>
+<p class="meta">Son güncelleme: 28 Aralık 2026 | <a href="#en">English version below</a></p>
 <p>Bu gizlilik politikası, KorpeSoft Teknoloji (geliştirici: Bekir Körpe) tarafından geliştirilen <strong>Namaz Vakti</strong> Android uygulaması (paket adı: com.korpesoft.namazvakti) için geçerlidir. Uygulama namaz vakitlerini, ezan hatırlatmalarını, kıble yönünü, Kur'an bölümünü, hatim ve tesbih takibini ve hava durumunu sunar.</p>
 
 <h2>1. Konum</h2>
 <ul>
 <li>Uygulama, bulunduğunuz yere göre namaz vakitlerini hesaplamak, kıble yönünü göstermek ve hava durumunu getirmek için konum izni ister. İzin vermezseniz şehri elle seçebilirsiniz.</li>
-<li>Konumunuz yalnızca cihazınızda saklanır; KorpeSoft'un herhangi bir sunucusunda kaydedilmez veya saklanmaz. Konum yalnızca aşağıda açıklanan hava durumu isteği için kullanılır.</li>
+<li>Konumunuz cihazınızda saklanır; KorpeSoft'un herhangi bir sunucusunda kaydedilmez veya saklanmaz. Uygulama yalnızca yaklaşık konum izni ister. Koordinat, aşağıda sayılan işler için ilgili hizmetlere HTTPS ile gönderilir; adınız veya cihaz kodunuz eklenmez.</li>
 <li>Hava durumu için koordinat, KorpeSoft'un Cloudflare üzerinde çalışan hava hizmetine veya bu hizmete ulaşılamazsa doğrudan MET Norway (Norveç Meteoroloji Enstitüsü) hava servisine HTTPS ile gönderilir. KorpeSoft'un hava hizmeti koordinatı yaklaşık 5 km'ye yuvarlar; konumunuzu, IP adresinizi veya cihaz bilgilerinizi kaydetmez ve saklamaz. Aynı bölgedeki sonuçlar en fazla 30 dakika ortak önbellekte tutulur. MET Norway verileri kendi <a href="https://www.met.no/en/About-us/privacy">gizlilik politikasına</a> göre işler.</li>
+<li><strong>Namaz vakitleri:</strong> Türkiye'de ilçenizin vakit tablosu ezanvakti.emushaf.net hizmetinden, yalnızca ilçe kodu gönderilerek alınır. Bu hizmet yanıt vermezse veya Türkiye dışındaysanız koordinat api.aladhan.com hizmetine gönderilir.</li>
+<li><strong>Yakındaki camiler:</strong> Çevrenizdeki camileri bulmak için koordinat OpenStreetMap verisi sunan sunuculara gönderilir: overpass-api.de, overpass.kumi.systems, overpass.private.coffee, maps.mail.ru (Rusya) ve gerekirse nominatim.openstreetmap.org. Liste telefonda saklanır ve konumunuz değişince arka planda yenilenebilir. Cami haritasının görüntüleri tile.openstreetmap.org adresinden yüklenir.</li>
 </ul>
 
 <h2>2. Ezan ve bildirimler</h2>
 <p>Ezan ve vakit hatırlatmaları için uygulama bildirim, alarm ve ön plan hizmeti (medya oynatma) izinlerini kullanır. Bu izinler yalnızca ezanı çalmak ve hatırlatma göstermek içindir; hiçbir veri toplanmaz veya gönderilmez.</p>
 
 <h2>3. Cihazda saklanan bilgiler</h2>
-<p>Alarm ve ezan ayarlarınız, seçtiğiniz şehir veya konum, hatim ve tesbih kayıtlarınız ile uygulama tercihleriniz yalnızca cihazınızda, uygulamanın özel depolama alanında saklanır. Hava durumu isteği dışında hiçbiri cihazınızdan gönderilmez. Uygulama hesap açmanızı istemez; adınız, e-posta adresiniz, rehberiniz veya dosyalarınız gibi kişisel bilgilere erişmez.</p>
+<p>Alarm ve ezan ayarlarınız, seçtiğiniz şehir veya konum, hatim ve tesbih kayıtlarınız ile uygulama tercihleriniz yalnızca cihazınızda, uygulamanın özel depolama alanında saklanır. 1. maddede sayılan konum istekleri ve aşağıda anlatılan ortak hatim dışında bunlar cihazınızdan gönderilmez. Uygulama hesap açmanızı istemez; adınız, e-posta adresiniz, rehberiniz veya dosyalarınız gibi kişisel bilgilere erişmez.</p>
 
 <h2>4. Reklamlar ve üçüncü taraf hizmetler</h2>
 <p>Uygulama Google AdMob reklamlarını ve Google User Messaging Platform (UMP) izin yönetimini kullanır. Google bu hizmetler aracılığıyla reklam sunumu, ölçüm, sahtekarlığı önleme ve analiz amacıyla IP adresi, cihaz ve reklam tanımlayıcıları (Reklam Kimliği), uygulama etkileşimleri ve teşhis bilgileri gibi verileri toplayabilir ve işleyebilir. Ayrıntılar: <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> ve <a href="https://policies.google.com/technologies/partner-sites">Google'ın iş ortağı uygulamalarındaki veri kullanımı</a>. Reklam tercihlerinizi Android ayarlarından Reklam Kimliği'ni sıfırlayarak veya silerek yönetebilirsiniz.</p>
+<ul>
+<li><strong>Mekke ve Medine canlı yayını:</strong> Yayın ekranını açtığınızda görüntü YouTube oynatıcısıyla gösterilir; Google IP adresinizi, cihaz bilgilerini ve izleme bilgilerini işleyebilir ve çerez kullanabilir. YouTube açılmazsa yayın cdn-globecast.akamaized.net adresinden alınır.</li>
+<li><strong>Kur'an metni, meal ve ses:</strong> api.alquran.cloud, mp3quran.net ve archive.org; <strong>tarihte bugün:</strong> Wikimedia. Bu sunucular, her internet bağlantısında olduğu gibi IP adresinizi görebilir.</li>
+<li><strong>Ortak hatim:</strong> Ortak hatim başlatır veya bir hatime katılırsanız yazdığınız isim, hatmin adı, aldığınız cüzler ve cihaz kodunuz istatistik sistemimizin bulunduğu Supabase sunucusunda saklanır. İsminizi, "Anonim hatim" seçilmemişse aynı hatme katılanlar görür. Gerçek adınızı yazmak zorunda değilsiniz. Hatimden ayrıldığınızda isminiz katılımcı listesinden silinir; okuyup tamamladığınız cüzlerin kaydı hatim silinene kadar kalır. 120 günden eski hatimler, yeni bir hatim başlatıldığında silinir.</li>
+</ul>
 
 <h2>5. Veri güvenliği</h2>
-<p>Uygulamanın internet bağlantılarının tamamı şifreli HTTPS (TLS) ile yapılır; şifresiz bağlantılar uygulamada kapalıdır. Kayıtlarınız Android'in uygulamaya özel, diğer uygulamaların erişemediği depolama alanında tutulur. KorpeSoft'un kullanıcı hesabı, profil veya kişisel veri toplayan bir sunucusu yoktur; bu nedenle sunucu tarafında sızabilecek bir kullanıcı verisi bulunmaz. Uygulama kişisel verilerinizi satmaz.</p>
+<p>Uygulamanın internet bağlantılarının tamamı şifreli HTTPS (TLS) ile yapılır; şifresiz bağlantılar uygulamada kapalıdır. Kayıtlarınız Android'in uygulamaya özel, diğer uygulamaların erişemediği depolama alanında tutulur. Uygulamada kullanıcı hesabı veya profil yoktur. İstatistik, hata, görüş ve ortak hatim kayıtları dışarıdan okunamayan bir veritabanında tutulur. Uygulama kişisel verilerinizi satmaz.</p>
 
 <h2>6. Verilerin saklanması ve silinmesi</h2>
-<p>KorpeSoft sizinle ilgili hiçbir veriyi sunucularında saklamaz. Cihazdaki kayıtları dilediğiniz zaman <strong>Android Ayarlar → Uygulamalar → Namaz Vakti → Depolama → Verileri temizle</strong> yoluyla veya uygulamayı kaldırarak tamamen silebilirsiniz. Google tarafından reklam amacıyla işlenen verilerin saklanması ve silinmesi Google'ın politikalarına tabidir.</p>
+<p>Cihazdaki kayıtları dilediğiniz zaman <strong>Android Ayarlar → Uygulamalar → Namaz Vakti → Depolama → Verileri temizle</strong> yoluyla veya uygulamayı kaldırarak silebilirsiniz. Sunucudaki istatistik, hata, görüş ve ortak hatim kayıtlarınızın silinmesi için aşağıdaki e-posta adresine yazabilirsiniz. Google tarafından reklam amacıyla işlenen verilerin saklanması ve silinmesi Google'ın politikalarına tabidir.</p>
 
 <h2>7. Çocuklar</h2>
 <p>Uygulama 13 yaşından küçük çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri toplamaz.</p>
@@ -44,36 +51,70 @@ a{color:#047857}ul{padding-left:1.2em}
 <h2>8. Değişiklikler</h2>
 <p>Uygulamanın veri kullanımı değişirse bu politika güncellenir ve "Son güncelleme" tarihi değiştirilir.</p>
 
-<h2>9. İletişim</h2>
+<h2>9. Kullanım istatistikleri ve hata kayıtları</h2>
+<p>Uygulamanın nasıl kullanıldığını görmek ve hataları düzeltmek için Google Firebase (Analytics, Cloud Messaging) ve KorpeSoft'un kendi istatistik sistemi kullanılır. KorpeSoft'un kayıtları, hizmet sağlayıcımız Supabase'in sunucularında tutulur. Gönderilen bilgiler şunlardır:</p>
+<ul>
+<li><strong>Cihaz kodu:</strong> cihaz kimliğinden üretilen, geri çevrilemeyen bir özet kod, Firebase kurulum kimliği ve bildirim belirteci. Belirteç, uygulamanın telefondan kaldırılıp kaldırılmadığını anlamak için kullanılır.</li>
+<li><strong>Kullanım bilgileri:</strong> ilk açılış zamanı, günlük açılış sayısı ve kullanım süresi, uygulama sürümü, cihaz modeli, Android sürümü ve dil.</li>
+<li><strong>Uygulama içi olaylar:</strong> hangi ekran veya özelliklerin kullanıldığı (Firebase Analytics). Google bu hizmet kapsamında IP adresinden yaklaşık konum (şehir veya bölge) çıkarabilir.</li>
+<li><strong>Hata kayıtları:</strong> uygulama çöker veya donarsa hatanın türü, kısaltılmış mesajı ve kodun hangi satırında olduğu, bellek durumu, cihaz modeli ve sürüm.</li>
+<li><strong>Görüşleriniz:</strong> uygulama içinden görüş bildirirseniz verdiğiniz yıldız ve yazdığınız yorum.</li>
+<li><strong>"Uygulamalarımız" menüsü:</strong> bir uygulama kartına dokunulduğunda, cihaz kodu olmadan yalnızca toplam sayaç ve ülke kodu.</li>
+</ul>
+<p>İbadet kayıtlarınız (tesbih, kişisel hatim, alarm ayarları) bu istatistiklere eklenmez.</p>
+
+<h2>10. Verilerin yurt dışına aktarılması</h2>
+<p>Kullanılan hizmetlerin sunucuları Türkiye dışındadır; bu nedenle yukarıda sayılan veriler yurt dışına aktarılır:</p>
+<ul>
+<li><strong>Supabase</strong> (istatistik ve hata kayıtları): Birleşik Krallık (Londra)</li>
+<li><strong>Google</strong> (reklam, Google Play ve kullanılıyorsa Firebase): ABD ve Google'ın veri merkezlerinin bulunduğu diğer ülkeler</li>
+<li><strong>Konum ve içerik hizmetleri</strong> (1. ve 4. maddelerde sayılanlar): Norveç, Almanya, Rusya, ABD ve bu hizmetlerin bulunduğu diğer ülkeler</li>
+</ul>
+<p>KorpeSoft'a gönderilen veriler şifreli bağlantı (HTTPS) ile aktarılır. KorpeSoft verilerinizi satmaz.</p>
+
+<h2>11. KVKK aydınlatma bilgileri ve haklarınız</h2>
+<p><strong>Veri sorumlusu:</strong> Bekir Körpe (KorpeSoft Teknoloji, bireysel geliştirici), Ankara, Türkiye.</p>
+<p><strong>Amaç ve hukuki sebep:</strong> Uygulamanın özelliklerini sunmak (KVKK m. 5/2-c); kullanımı ölçmek, hataları gidermek ve kötüye kullanımı önlemek (KVKK m. 5/2-f, meşru menfaat). Kişiselleştirilmiş reklam için onay gereken yerlerde Google'ın onay penceresi gösterilir.</p>
+<p><strong>Saklama:</strong> İstatistik ve hata kayıtları, uygulamayı geliştirmek için gerekli olduğu sürece saklanır; silinmesini istediğinizde silinir.</p>
+<p><strong>Haklarınız:</strong> 6698 sayılı Kanun'un 11. maddesine göre verilerinizin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini veya silinmesini isteme, aktarıldığı kişileri bilme ve işlemeye itiraz etme hakkınız vardır. Bunun için <a href="mailto:korpe.bekir71@gmail.com">korpe.bekir71@gmail.com</a> adresine yazabilirsiniz. Kayıtlar adınızla tutulmadığı için, size ait olanı bulabilmek üzere telefon modeli ve ilk kurulum tarihi gibi ek bilgi isteyebiliriz.</p>
+
+<h2>12. İletişim</h2>
 <p>KorpeSoft Teknoloji – Bekir Körpe<br>Ankara, Türkiye<br>E-posta: <a href="mailto:korpe.bekir71@gmail.com">korpe.bekir71@gmail.com</a></p>
 
 <hr>
 
 <h1 id="en">Namaz Vakti Privacy Policy</h1>
-<p class="meta">Last updated: September 30, 2026</p>
+<p class="meta">Last updated: December 28, 2026</p>
 <p>This privacy policy applies to the <strong>Namaz Vakti</strong> (Prayer Times) Android app (package name: com.korpesoft.namazvakti), developed by KorpeSoft Teknoloji (developer: Bekir Körpe). The app provides prayer times, adhan reminders, qibla direction, a Quran section, khatm and tasbih tracking, and weather.</p>
 
 <h2>1. Location</h2>
 <ul>
 <li>The app requests location permission to calculate prayer times for your location, show the qibla direction and fetch the weather. If you do not grant it, you can select your city manually.</li>
-<li>Your location is stored only on your device; it is never logged or stored on any KorpeSoft server. It is used only for the weather request described below.</li>
+<li>Your location is stored on your device; it is never logged or stored on any KorpeSoft server. The app only requests approximate location. Coordinates are sent over HTTPS to the services below for the purposes listed; your name or device code is not added.</li>
 <li>For weather, coordinates are sent over HTTPS to KorpeSoft's weather service running on Cloudflare or, if that service is unreachable, directly to the MET Norway (Norwegian Meteorological Institute) weather service. KorpeSoft's weather service rounds coordinates to about 5 km and does not log or store your location, IP address or device information. Results for the same area are kept in a shared cache for at most 30 minutes. MET Norway processes data under its own <a href="https://www.met.no/en/About-us/privacy">privacy policy</a>.</li>
+<li><strong>Prayer times:</strong> in Türkiye the timetable of your district is fetched from ezanvakti.emushaf.net using only a district code. If that service does not respond, or you are outside Türkiye, coordinates are sent to api.aladhan.com.</li>
+<li><strong>Nearby mosques:</strong> coordinates are sent to servers offering OpenStreetMap data: overpass-api.de, overpass.kumi.systems, overpass.private.coffee, maps.mail.ru (Russia) and, if needed, nominatim.openstreetmap.org. The list is kept on the phone and may be refreshed in the background when your location changes. Map images are loaded from tile.openstreetmap.org.</li>
 </ul>
 
 <h2>2. Adhan and notifications</h2>
 <p>For adhan and prayer reminders the app uses notification, alarm and foreground service (media playback) permissions. They are used only to play the adhan and show reminders; no data is collected or sent.</p>
 
 <h2>3. Information stored on the device</h2>
-<p>Your alarm and adhan settings, selected city or location, khatm and tasbih records and app preferences are stored only on your device, in the app's private storage. Apart from the weather request, none of them leave your device. The app does not require an account and does not access personal information such as your name, email, contacts or files.</p>
+<p>Your alarm and adhan settings, selected city or location, khatm and tasbih records and app preferences are stored only on your device, in the app's private storage. Apart from the location requests listed in section 1 and the shared khatm described below, they do not leave your device. The app does not require an account and does not access personal information such as your name, email, contacts or files.</p>
 
 <h2>4. Ads and third-party services</h2>
 <p>The app uses Google AdMob ads and the Google User Messaging Platform (UMP) for consent management. Through these services Google may collect and process data such as IP address, device and advertising identifiers (Advertising ID), app interactions and diagnostics for ad delivery, measurement, fraud prevention and analytics. Details: <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">How Google uses data from partner apps</a>. You can manage ad choices by resetting or deleting your Advertising ID in Android settings.</p>
+<ul>
+<li><strong>Mecca and Medina live stream:</strong> the stream is shown with the YouTube player; Google may process your IP address, device and viewing information and may use cookies. If YouTube does not open, the stream comes from cdn-globecast.akamaized.net.</li>
+<li><strong>Quran text, translations and audio:</strong> api.alquran.cloud, mp3quran.net and archive.org; <strong>on this day:</strong> Wikimedia. These servers can see your IP address, as with any internet connection.</li>
+<li><strong>Shared khatm:</strong> if you start or join one, the name you type, the khatm title, the parts you take and your device code are stored on the Supabase server that also hosts our statistics. Other participants can see your name unless names are hidden. You do not have to use your real name. When you leave, your name is removed from the participant list; records of parts you completed remain until the khatm is deleted. Khatms older than 120 days are deleted when a new one is started.</li>
+</ul>
 
 <h2>5. Data security</h2>
-<p>All of the app's internet connections use encrypted HTTPS (TLS); unencrypted connections are disabled in the app. Your records are kept in Android's app-private storage, which other apps cannot access. KorpeSoft has no server that collects user accounts, profiles or personal data, so there is no server-side user data that could be breached. The app does not sell your personal data.</p>
+<p>All of the app's internet connections use encrypted HTTPS (TLS); unencrypted connections are disabled in the app. Your records are kept in Android's app-private storage, which other apps cannot access. The app has no user accounts or profiles. Statistics, error, feedback and shared khatm records are kept in a database that cannot be read from outside. The app does not sell your personal data.</p>
 
 <h2>6. Data retention and deletion</h2>
-<p>KorpeSoft does not store any data about you on its servers. You can delete on-device records at any time via <strong>Android Settings → Apps → Namaz Vakti → Storage → Clear data</strong>, or by uninstalling the app. Retention and deletion of data processed by Google for advertising is governed by Google's policies.</p>
+<p>You can delete on-device records at any time via <strong>Android Settings → Apps → Namaz Vakti → Storage → Clear data</strong>, or by uninstalling the app. To have your statistics, error, feedback and shared khatm records on the server deleted, write to the email address below. Retention and deletion of data processed by Google for advertising is governed by Google's policies.</p>
 
 <h2>7. Children</h2>
 <p>The app is not directed at children under 13 and does not knowingly collect personal data from children.</p>
@@ -81,7 +122,30 @@ a{color:#047857}ul{padding-left:1.2em}
 <h2>8. Changes</h2>
 <p>If the app's data practices change, this policy will be updated and the "Last updated" date will change.</p>
 
-<h2>9. Contact</h2>
+<h2>9. Usage statistics and error records</h2>
+<p>To see how the app is used and to fix errors, we use Google Firebase (Analytics, Cloud Messaging) and KorpeSoft's own statistics system. KorpeSoft's records are kept on the servers of our provider Supabase. The following is sent:</p>
+<ul>
+<li><strong>Device code:</strong> an irreversible hash derived from the device ID, the Firebase installation ID and the push token. The token is used to detect whether the app was uninstalled.</li>
+<li><strong>Usage information:</strong> first launch time, daily number of launches and usage time, app version, device model, Android version and language.</li>
+<li><strong>In-app events:</strong> which screens or features are used (Firebase Analytics). Google may derive an approximate location (city or region) from the IP address.</li>
+<li><strong>Error records:</strong> if the app crashes or freezes, the type of error, a shortened message, the code line, memory state, device model and version.</li>
+<li><strong>Feedback:</strong> the stars and comment you send from within the app.</li>
+<li><strong>"Our apps" menu:</strong> when an app card is tapped, only a total counter and country code, without the device code.</li>
+</ul>
+
+<h2>10. International data transfers</h2>
+<p>The servers of these services are outside Türkiye:</p>
+<ul>
+<li><strong>Supabase</strong> (statistics and error records): United Kingdom (London)</li>
+<li><strong>Google</strong> (ads, Google Play and, where used, Firebase): USA and other countries where Google has data centres</li>
+<li><strong>Location and content services</strong> (listed in sections 1 and 4): Norway, Germany, Russia, USA and other countries where they operate</li>
+</ul>
+<p>Data sent to KorpeSoft is transferred over HTTPS. KorpeSoft does not sell your data.</p>
+
+<h2>11. Your rights</h2>
+<p>The data controller is Bekir Körpe (KorpeSoft Teknoloji, individual developer), Ankara, Türkiye. Statistics and error records are kept as long as needed to improve the app and are deleted on request. You may ask for access, correction or deletion, or object to processing, by writing to <a href="mailto:korpe.bekir71@gmail.com">korpe.bekir71@gmail.com</a>. As records are not kept under your name, we may ask for details such as phone model and first install date to find yours.</p>
+
+<h2>12. Contact</h2>
 <p>KorpeSoft Teknoloji – Bekir Körpe<br>Ankara, Türkiye<br>Email: <a href="mailto:korpe.bekir71@gmail.com">korpe.bekir71@gmail.com</a></p>
 </body>
 </html>

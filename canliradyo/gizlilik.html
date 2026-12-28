@@ -20,7 +20,7 @@
 </head>
 <body>
   <h1>Radyonix — Gizlilik Politikası</h1>
-  <div class="date">Son güncelleme: Aralık 2026</div>
+  <div class="date">Son güncelleme: 28 Aralık 2026</div>
 
   <p>Bu gizlilik politikası, <strong>Korpesoft Teknoloji</strong> tarafından geliştirilen
   <strong>Radyonix</strong> (com.korpesoft.canliradyo) uygulamasının verileri nasıl ele aldığını açıklar.
@@ -55,7 +55,7 @@
 
   <h2>4. Satın Alma (Google Play)</h2>
   <p>"Reklamları kaldır" satın alması Google Play üzerinden yapılır. Ödeme bilgileriniz bize iletilmez. Satın almanın
-  sayılması için Google Play'in verdiği anonim satın alma kaydı (ürün ve tarih) istatistik sistemimize gönderilir.</p>
+  sayılması için Google Play'in verdiği satın alma kaydı (ürün, tarih, sipariş numarası ve satın alma belirteci) istatistik sistemimize gönderilir.</p>
 
   <h2>5. Anonim Kullanım İstatistiği</h2>
   <p>Uygulamanın kaç cihazda kullanıldığını görmek için kurulum, günlük açılış sayısı ve kullanım süresi
@@ -69,9 +69,36 @@
 
   <h2>7. Verilerin Silinmesi</h2>
   <p>Favoriler ve son dinlenenler cihazınızdadır; uygulamayı silmek veya uygulama verilerini temizlemek bunları
-  tamamen siler. Anonim istatistik kayıtları kimliğinizle ilişkilendirilemez; silinmesini isterseniz aşağıdaki adresten bize yazabilirsiniz.</p>
+  tamamen siler. İstatistik kayıtları adınızla tutulmaz; silinmesini isterseniz aşağıdaki adresten bize yazabilirsiniz.</p>
 
-  <h2>8. İletişim</h2>
+  <h2>8. Kullanım istatistikleri ve hata kayıtları</h2>
+<p>Uygulamanın nasıl kullanıldığını görmek ve hataları düzeltmek için Google Firebase (Analytics, Cloud Messaging, Crashlytics) ve KorpeSoft'un kendi istatistik sistemi kullanılır. KorpeSoft'un kayıtları, hizmet sağlayıcımız Supabase'in sunucularında tutulur. Gönderilen bilgiler şunlardır:</p>
+<ul>
+<li><strong>Cihaz kodu:</strong> cihaz kimliğinden üretilen, geri çevrilemeyen bir özet kod, Firebase kurulum kimliği ve bildirim belirteci. Belirteç, uygulamanın telefondan kaldırılıp kaldırılmadığını anlamak için kullanılır.</li>
+<li><strong>Kullanım bilgileri:</strong> ilk açılış zamanı, günlük açılış sayısı ve kullanım süresi, uygulama sürümü, cihaz modeli, Android sürümü ve dil.</li>
+<li><strong>Uygulama içi olaylar:</strong> hangi ekran veya özelliklerin kullanıldığı (Firebase Analytics). Google bu hizmet kapsamında IP adresinden yaklaşık konum (şehir veya bölge) çıkarabilir.</li>
+<li><strong>Hata kayıtları:</strong> uygulama çöker veya donarsa hatanın türü, kısaltılmış mesajı ve kodun hangi satırında olduğu, bellek durumu, cihaz modeli ve sürüm.</li>
+<li><strong>Satın alma kaydı:</strong> ürün, tarih, Google Play sipariş numarası ve satın alma belirteci. Kart ve ödeme bilgileriniz bize ulaşmaz.</li>
+<li><strong>"Uygulamalarımız" menüsü:</strong> bir uygulama kartına dokunulduğunda, cihaz kodu olmadan yalnızca toplam sayaç ve ülke kodu.</li>
+<li><strong>Canlı İstek:</strong> bu bölümü kullanırsanız aradığınız şarkı adı, istediğiniz şarkı ve cihaz kodunuz ortak sıra ve kota için Supabase sunucusunda saklanır; arama YouTube'da yapılır ve şarkılar YouTube oynatıcısıyla çalınır. Google bu sırada IP adresinizi, cihaz ve izleme bilgilerini işleyebilir.</li>
+</ul>
+
+<h2>9. Verilerin yurt dışına aktarılması</h2>
+<p>Kullanılan hizmetlerin sunucuları Türkiye dışındadır; bu nedenle yukarıda sayılan veriler yurt dışına aktarılır:</p>
+<ul>
+<li><strong>Supabase</strong> (istatistik ve hata kayıtları): Birleşik Krallık (Londra)</li>
+<li><strong>Google</strong> (reklam, Google Play ve kullanılıyorsa Firebase): ABD ve Google'ın veri merkezlerinin bulunduğu diğer ülkeler</li>
+<li><strong>Radyo yayınları ve radio-browser.info:</strong> sunucular radyoların bulunduğu ülkelerdedir ve IP adresinizi görebilir</li>
+</ul>
+<p>KorpeSoft'a gönderilen veriler şifreli bağlantı (HTTPS) ile aktarılır. KorpeSoft verilerinizi satmaz.</p>
+
+<h2>10. KVKK aydınlatma bilgileri ve haklarınız</h2>
+<p><strong>Veri sorumlusu:</strong> Bekir Körpe (KorpeSoft Teknoloji, bireysel geliştirici), Ankara, Türkiye.</p>
+<p><strong>Amaç ve hukuki sebep:</strong> Uygulamanın özelliklerini sunmak (KVKK m. 5/2-c); kullanımı ölçmek, hataları gidermek ve kötüye kullanımı önlemek (KVKK m. 5/2-f, meşru menfaat). Kişiselleştirilmiş reklam için onay gereken yerlerde Google'ın onay penceresi gösterilir.</p>
+<p><strong>Saklama:</strong> İstatistik ve hata kayıtları, uygulamayı geliştirmek için gerekli olduğu sürece saklanır; silinmesini istediğinizde silinir.</p>
+<p><strong>Haklarınız:</strong> 6698 sayılı Kanun'un 11. maddesine göre verilerinizin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini veya silinmesini isteme, aktarıldığı kişileri bilme ve işlemeye itiraz etme hakkınız vardır. Bunun için <a href="mailto:korpe.bekir71@gmail.com">korpe.bekir71@gmail.com</a> adresine yazabilirsiniz. Kayıtlar adınızla tutulmadığı için, size ait olanı bulabilmek üzere telefon modeli ve ilk kurulum tarihi gibi ek bilgi isteyebiliriz.</p>
+
+<h2>11. İletişim</h2>
   <p>Sorularınız için: <a href="mailto:korpe.bekir71@gmail.com">korpe.bekir71@gmail.com</a></p>
 
   <footer>© 2026 Korpesoft Teknoloji — Ankara</footer>

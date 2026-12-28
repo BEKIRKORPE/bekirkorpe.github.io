@@ -20,7 +20,7 @@
 </head>
 <body>
   <h1>Sinyal Avcısı — Gizlilik Politikası</h1>
-  <div class="date">Son güncelleme: 15 Ekim 2026</div>
+  <div class="date">Son güncelleme: 28 Aralık 2026</div>
 
   <p>Bu gizlilik politikası, <strong>Korpesoft Teknoloji</strong> tarafından geliştirilen
   <strong>Sinyal Avcısı</strong> (com.korpesoft.sinyalavcisi) uygulamasının kişisel verileri
@@ -28,9 +28,7 @@
 
   <div class="box">
     <strong>Özet:</strong> Sinyal Avcısı sinyal ölçümlerinizi ve hareket verilerinizi
-    yalnızca cihazınızda, anlık olarak işler. Geliştirici olarak sizden kişisel veri toplamıyor,
-    saklamıyor veya satmıyoruz. Uygulamada yalnızca reklam gösterimi (Google AdMob) ve internet
-    hız testi için üçüncü taraf hizmetler devreye girer; bunlar aşağıda açıklanmıştır.
+    yalnızca cihazınızda, anlık olarak işler. Ölçümlerinizi ve konumunuzu almıyor, verilerinizi satmıyoruz. Reklam (Google AdMob), internet hız testi ile kullanım istatistikleri ve hata kayıtları için kullanılan hizmetler aşağıda açıklanmıştır.
   </div>
 
   <h2>1. İzinler ve Kullanım Amaçları</h2>
@@ -45,13 +43,12 @@
       ile "sabit ölçüm" modları arasında geçiş yapmak için kullanılır. Bu veri yalnızca cihazda
       işlenir, saklanmaz.</li>
     <li><strong>İnternet izni:</strong> (a) İnternet hız testi için bir test sunucusuna bağlanmak,
-      (b) reklam göstermek için kullanılır.</li>
+      (b) reklam göstermek, (c) kullanım istatistiği ve hata kaydı göndermek için kullanılır.</li>
   </ul>
 
   <h2>2. Sinyal ve Ölçüm Verileri</h2>
   <p>Sinyal gücü, operatör, şebeke türü ve ölçüm sonuçları cihazınızda anlık olarak işlenir ve
-  ekranda gösterilir. Bu veriler bize ait bir sunucuya gönderilmez; kullanıcı verisi için bir
-  sunucumuz bulunmamaktadır.</p>
+  ekranda gösterilir. Bu veriler bize ait bir sunucuya gönderilmez.</p>
 
   <h2>3. İnternet Hız Testi</h2>
   <p>Hız testi özelliğini kullandığınızda, indirme hızını ölçmek için üçüncü taraf bir test
@@ -69,22 +66,44 @@
   silerek sınırlayabilirsiniz.</p>
 
   <h2>5. Veri Paylaşımı ve Satışı</h2>
-  <p>Geliştirici olarak kişisel verilerinizi toplamıyor, satmıyor veya üçüncü taraflarla
-  pazarlama amacıyla paylaşmıyoruz. Veri işleyen tek üçüncü taraflar, yukarıda belirtilen reklam
-  (Google AdMob) ve hız testi hizmetleridir.</p>
+  <p>Verilerinizi satmıyor veya pazarlama amacıyla paylaşmıyoruz. Veri işleyen üçüncü taraflar reklam (Google AdMob), hız testi (Cloudflare) ve istatistik (Supabase) hizmetleridir.</p>
 
   <h2>6. Çocukların Gizliliği</h2>
   <p>Uygulama çocuklara yönelik değildir ve bilerek 13 yaş altı kullanıcılardan veri toplamaz.</p>
 
   <h2>7. Veri Saklama ve Silme</h2>
-  <p>Uygulama kişisel verilerinizi bir sunucuda saklamaz. Cihazınızdaki yerel ayar ve kayıtlar,
+  <p>Sunucuda yalnızca aşağıda açıklanan istatistik ve hata kayıtları saklanır; silinmesini isteyebilirsiniz. Cihazınızdaki yerel ayar ve kayıtlar,
   uygulamayı kaldırdığınızda silinir.</p>
 
   <h2>8. Değişiklikler</h2>
   <p>Bu politika zaman zaman güncellenebilir. Güncellemeler bu sayfada yayınlanır ve "Son
   güncelleme" tarihi değişir.</p>
 
-  <h2>9. İletişim</h2>
+  <h2>9. Kullanım istatistikleri ve hata kayıtları</h2>
+<p>Uygulamanın nasıl kullanıldığını görmek ve hataları düzeltmek için KorpeSoft'un kendi istatistik sistemi kullanılır. KorpeSoft'un kayıtları, hizmet sağlayıcımız Supabase'in sunucularında tutulur. Gönderilen bilgiler şunlardır:</p>
+<ul>
+<li><strong>Cihaz kodu:</strong> cihaz kimliğinden üretilen, geri çevrilemeyen bir özet kod. Adınız, e-postanız veya telefon numaranız değildir.</li>
+<li><strong>Kullanım bilgileri:</strong> ilk açılış zamanı, günlük açılış sayısı ve kullanım süresi, uygulama sürümü, cihaz modeli, Android sürümü ve dil.</li>
+<li><strong>Hata kayıtları:</strong> uygulama çöker veya donarsa hatanın türü, kısaltılmış mesajı ve kodun hangi satırında olduğu, bellek durumu, cihaz modeli ve sürüm.</li>
+</ul>
+<p>Konumunuz, operatörünüz ve sinyal ölçümleriniz bu kayıtlara eklenmez.</p>
+
+<h2>10. Verilerin yurt dışına aktarılması</h2>
+<p>Kullanılan hizmetlerin sunucuları Türkiye dışındadır; bu nedenle yukarıda sayılan veriler yurt dışına aktarılır:</p>
+<ul>
+<li><strong>Supabase</strong> (istatistik ve hata kayıtları): Birleşik Krallık (Londra)</li>
+<li><strong>Google</strong> (reklam, Google Play ve kullanılıyorsa Firebase): ABD ve Google'ın veri merkezlerinin bulunduğu diğer ülkeler</li>
+<li><strong>Cloudflare</strong> (hız testi): bağlandığınız sırada size yakın sunucu; Türkiye dışında olabilir</li>
+</ul>
+<p>KorpeSoft'a gönderilen veriler şifreli bağlantı (HTTPS) ile aktarılır. KorpeSoft verilerinizi satmaz.</p>
+
+<h2>11. KVKK aydınlatma bilgileri ve haklarınız</h2>
+<p><strong>Veri sorumlusu:</strong> Bekir Körpe (KorpeSoft Teknoloji, bireysel geliştirici), Ankara, Türkiye.</p>
+<p><strong>Amaç ve hukuki sebep:</strong> Uygulamanın özelliklerini sunmak (KVKK m. 5/2-c); kullanımı ölçmek, hataları gidermek ve kötüye kullanımı önlemek (KVKK m. 5/2-f, meşru menfaat). Kişiselleştirilmiş reklam için onay gereken yerlerde Google'ın onay penceresi gösterilir.</p>
+<p><strong>Saklama:</strong> İstatistik ve hata kayıtları, uygulamayı geliştirmek için gerekli olduğu sürece saklanır; silinmesini istediğinizde silinir.</p>
+<p><strong>Haklarınız:</strong> 6698 sayılı Kanun'un 11. maddesine göre verilerinizin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini veya silinmesini isteme, aktarıldığı kişileri bilme ve işlemeye itiraz etme hakkınız vardır. Bunun için <a href="mailto:korpe.bekir71@gmail.com">korpe.bekir71@gmail.com</a> adresine yazabilirsiniz. Kayıtlar adınızla tutulmadığı için, size ait olanı bulabilmek üzere telefon modeli ve ilk kurulum tarihi gibi ek bilgi isteyebiliriz.</p>
+
+<h2>12. İletişim</h2>
   <p>Sorularınız için: <a href="mailto:korpe.bekir71@gmail.com">korpe.bekir71@gmail.com</a><br>
   Korpesoft Teknoloji</p>
 

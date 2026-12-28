@@ -4,19 +4,19 @@
 <style>body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:0 auto;padding:24px 18px;color:#17221D}h1{font-size:1.5rem}h2{font-size:1.1rem;margin-top:1.6em}</style></head>
 <body>
 <h1>Gizlilik Politikası</h1>
-<p><b>Uygulama:</b> Rangeo Plus (com.korpesoft.sarjharitasi)<br><b>Geliştirici:</b> Bekir Körpe – Korpesoft Teknoloji<br><b>Son güncelleme:</b> 21 Ekim 2026</p>
+<p><b>Uygulama:</b> Rangeo Plus (com.korpesoft.rangeoplus)<br><b>Geliştirici:</b> Bekir Körpe – Korpesoft Teknoloji<br><b>Son güncelleme:</b> 28 Aralık 2026</p>
 
 <h2>Topladığımız bilgiler</h2>
-<p>Uygulama hesap açmanı istemez ve adın, e-postan gibi kişisel bilgileri toplamaz.</p>
+<p>Uygulama hesap açmanı istemez; adın, e-postan gibi bilgileri sormaz. Kullanım istatistikleri ve hata kayıtları aşağıda açıklanmıştır.</p>
 
 <h2>Konum</h2>
-<p>Yakınındaki şarj istasyonlarını göstermek için, izin verirsen cihazının konumunu kullanırız. Konumun yalnızca cihazında, mesafe hesaplamak için kullanılır. Sunucularımıza gönderilmez ve saklanmaz. Konum iznini istediğin zaman telefon ayarlarından kapatabilirsin; uygulama haritayı konumsuz da gösterir.</p>
+<p>Yakınındaki şarj istasyonlarını göstermek için, izin verirsen cihazının konumunu kullanırız. Mesafeler cihazında hesaplanır; konumun sunucularımıza gönderilmez ve saklanmaz. Harita hareket ettikçe, baktığın bölgenin harita parçaları harita sunucularından istenir. Otoparkları açtığında ekrandaki bölgenin sınırları gerekirse OpenStreetMap verisi sunan sunuculara (maps.mail.ru (Rusya), overpass-api.de, overpass.kumi.systems), adres aradığında yazdığın metin nominatim.openstreetmap.org adresine gönderilebilir. Konum iznini istediğin zaman telefon ayarlarından kapatabilirsin; uygulama haritayı konumsuz da gösterir.</p>
 
 <h2>Şarj istasyonu verileri</h2>
-<p>İstasyon bilgileri EPDK Serbest Erişim Platformu, Open Charge Map (CC BY 4.0) ve OpenStreetMap katkıcılarından (ODbL) alınır ve günde bir kez indirilip cihazında saklanır. Bu indirme sırasında senden kişisel bilgi gönderilmez. Harita görüntüleri OpenStreetMap sunucularından yüklenir; bu sunucular standart olarak IP adresini görebilir.</p>
+<p>İstasyon bilgileri EPDK Serbest Erişim Platformu, Open Charge Map (CC BY 4.0) ve OpenStreetMap katkıcılarından (ODbL) alınır ve günde bir kez indirilip cihazında saklanır. Bu indirme sırasında senden kişisel bilgi gönderilmez. Harita görüntüleri OpenFreeMap, OpenStreetMap ve uydu görünümünde Esri (ArcGIS) sunucularından yüklenir; bu sunucular standart olarak IP adresini görebilir.</p>
 
 <h2>İstasyon bildirimleri</h2>
-<p>İstersen eksik bir istasyon ekleyebilir veya bir istasyonun çalışıp çalışmadığını bildirebilirsin. Bu durumda yalnızca bildirdiğin istasyonun konumu ve bilgileri (ad, operatör, soket tipi, güç, not) ile cihazında rastgele üretilen ve kimliğinle bağlantısı olmayan bir kod gönderilir. Bu kod, aynı kişinin bir istasyonu birden fazla kez doğrulamasını önlemek için kullanılır. Senin konumun gönderilmez. Bildirimler Supabase (AB bölgesi) sunucularında saklanır. Notlar herkese açık gösterilmez; istasyon bilgileri ise haritada herkesle paylaşılır.</p>
+<p>İstersen eksik bir istasyon ekleyebilir veya bir istasyonun çalışıp çalışmadığını bildirebilirsin. Bu durumda yalnızca bildirdiğin istasyonun konumu ve bilgileri (ad, operatör, soket tipi, güç, not) ile cihazında rastgele üretilen ve kimliğinle bağlantısı olmayan bir kod gönderilir. Bu kod, aynı kişinin bir istasyonu birden fazla kez doğrulamasını önlemek için kullanılır. Senin konumun gönderilmez. Bildirimler Supabase (Birleşik Krallık, Londra) sunucularında saklanır. Notlar herkese açık gösterilmez; istasyon bilgileri ise haritada herkesle paylaşılır.</p>
 
 <h2>Favoriler</h2>
 <p>Favori istasyonların yalnızca cihazında saklanır.</p>
@@ -32,6 +32,30 @@
 
 <h2>Değişiklikler</h2>
 <p>Bu politika değişirse güncel hali bu sayfada yayınlanır.</p>
+
+<h2>Kullanım istatistikleri ve hata kayıtları</h2>
+<p>Uygulamanın nasıl kullanıldığını görmek ve hataları düzeltmek için Google Firebase (Cloud Messaging) ve KorpeSoft'un kendi istatistik sistemi kullanılır. KorpeSoft'un kayıtları, hizmet sağlayıcımız Supabase'in sunucularında tutulur. Gönderilen bilgiler şunlardır:</p>
+<ul>
+<li><strong>Cihaz kodu:</strong> cihaz kimliğinden üretilen, geri çevrilemeyen bir özet kod, Firebase kurulum kimliği ve bildirim belirteci. Belirteç, uygulamanın telefondan kaldırılıp kaldırılmadığını anlamak için kullanılır.</li>
+<li><strong>Kullanım bilgileri:</strong> ilk açılış zamanı, günlük açılış sayısı ve kullanım süresi, uygulama sürümü, cihaz modeli, Android sürümü ve dil.</li>
+<li><strong>Hata kayıtları:</strong> uygulama çöker veya donarsa hatanın türü, kısaltılmış mesajı ve kodun hangi satırında olduğu, bellek durumu, cihaz modeli ve sürüm.</li>
+<li><strong>Satın alma kaydı:</strong> ürün, tarih, Google Play sipariş numarası ve satın alma belirteci. Kart ve ödeme bilgileriniz bize ulaşmaz.</li>
+</ul>
+
+<h2>Verilerin yurt dışına aktarılması</h2>
+<p>Kullanılan hizmetlerin sunucuları Türkiye dışındadır; bu nedenle yukarıda sayılan veriler yurt dışına aktarılır:</p>
+<ul>
+<li><strong>Supabase</strong> (istatistik ve hata kayıtları): Birleşik Krallık (Londra)</li>
+<li><strong>Google</strong> (reklam, Google Play ve kullanılıyorsa Firebase): ABD ve Google'ın veri merkezlerinin bulunduğu diğer ülkeler</li>
+<li><strong>Harita hizmetleri</strong> (yukarıda sayılanlar): ABD, Almanya, Rusya ve bu hizmetlerin bulunduğu diğer ülkeler</li>
+</ul>
+<p>KorpeSoft'a gönderilen veriler şifreli bağlantı (HTTPS) ile aktarılır. KorpeSoft verilerinizi satmaz.</p>
+
+<h2>KVKK aydınlatma bilgileri ve haklarınız</h2>
+<p><strong>Veri sorumlusu:</strong> Bekir Körpe (KorpeSoft Teknoloji, bireysel geliştirici), Ankara, Türkiye.</p>
+<p><strong>Amaç ve hukuki sebep:</strong> Uygulamanın özelliklerini sunmak (KVKK m. 5/2-c); kullanımı ölçmek, hataları gidermek ve kötüye kullanımı önlemek (KVKK m. 5/2-f, meşru menfaat). Kişiselleştirilmiş reklam için onay gereken yerlerde Google'ın onay penceresi gösterilir.</p>
+<p><strong>Saklama:</strong> İstatistik ve hata kayıtları, uygulamayı geliştirmek için gerekli olduğu sürece saklanır; silinmesini istediğinizde silinir.</p>
+<p><strong>Haklarınız:</strong> 6698 sayılı Kanun'un 11. maddesine göre verilerinizin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini veya silinmesini isteme, aktarıldığı kişileri bilme ve işlemeye itiraz etme hakkınız vardır. Bunun için <a href="mailto:korpe.bekir71@gmail.com">korpe.bekir71@gmail.com</a> adresine yazabilirsiniz. Kayıtlar adınızla tutulmadığı için, size ait olanı bulabilmek üzere telefon modeli ve ilk kurulum tarihi gibi ek bilgi isteyebiliriz.</p>
 
 <h2>İletişim</h2>
 <p>Sorular için: <a href="mailto:korpe.bekir71@gmail.com">korpe.bekir71@gmail.com</a></p>
