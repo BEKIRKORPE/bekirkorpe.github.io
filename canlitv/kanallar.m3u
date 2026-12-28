@@ -155,7 +155,7 @@ https://mn-nl.mncdn.com/tvnet/tvnet/playlist.m3u8
 #EXTINF:-1 tvg-id="TVNET.tr" tvg-logo="https://i.imgur.com/mQo8yWQ.png" group-title="Haber",TVNET
 https://tvnet-live.lg.mncdn.com/tvnet/tvnet/playlist.m3u8
 #EXTINF:-1 tvg-id="TVNET.tr" group-title="Haber",TVNET
-https://www.youtube.com/embed/live_stream?channel=UC8rh34IlJTN0lDZlTwzWzjg&v=3T9Kes_LK_I
+https://www.youtube.com/embed/live_stream?channel=UC8rh34IlJTN0lDZlTwzWzjg&v=qlp0WA6ilIY
 #EXTINF:-1 tvg-id="Tele1.tr" tvg-not="Kayyum nedeniyle Tele1 yayın yapılmamaktadır." tvg-logo="https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png" group-title="Haber",Tele1
 https://tele1-live.ercdn.net/tele1/tele1.m3u8?app=web
 #EXTINF:-1 tvg-id="Tele1.tr" tvg-not="Kayyum nedeniyle Tele1 yayın yapılmamaktadır." tvg-logo="https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png" group-title="Haber",Tele1
@@ -314,7 +314,7 @@ https://www.youtube.com/embed/live_stream?channel=UCOulx_rep5O4i9y6AyDqVvw&v=ztm
 https://www.youtube.com/embed/live_stream?channel=UCi65FGbYYj-OzJm2luB_fNQ&v=ZjNKzPq0Fww
 # --- Azerbaycan: resmî YouTube kanalları (Bekir, 10 Ara 2026). Bu 4 kanalın adresleri sadece Azerbaycan içinden açılıyor; canlıysa robot (yt_canli.py) Türkiye'de açık yayını bulup ekler ---
 #EXTINF:-1 tvg-id="IctimaiTV.az" group-title="Azerbaijan",İctimai TV
-https://www.youtube.com/embed/live_stream?channel=UCCYhaH52lUEmfUjX-_OBAHg&v=kpAX6nV0tfU
+https://www.youtube.com/embed/live_stream?channel=UCCYhaH52lUEmfUjX-_OBAHg
 #EXTINF:-1 tvg-id="RealTV.az" group-title="Azerbaijan",Real TV
 https://www.youtube.com/embed/live_stream?channel=UCjpoTfA8TXO6QfAWiAB67eA
 #EXTINF:-1 tvg-id="CBC.az" group-title="Azerbaijan",CBC
