@@ -310,8 +310,6 @@ https://www.youtube.com/embed/live_stream?channel=UCzgrZ-CndOoylh2_e72nSBQ&v=WX2
 https://www.youtube.com/embed/live_stream?channel=UCkQV7uH1Otv47CZz6tD3jGQ&v=32y7IEtD5OU&oncelik=1
 #EXTINF:-1 tvg-id="SozcuTV.tr" group-title="Haber",Sözcü TV
 https://www.youtube.com/embed/live_stream?channel=UCOulx_rep5O4i9y6AyDqVvw&v=ztmY_cCtUl0
-#EXTINF:-1 tvg-id="SozcuTV.tr" group-title="Haber",Sözcü TV
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8
 #EXTINF:-1 tvg-id="UlkeTV.tr" group-title="Haber",Ülke TV
 https://www.youtube.com/embed/live_stream?channel=UCi65FGbYYj-OzJm2luB_fNQ&v=ZjNKzPq0Fww
 # --- Azerbaycan: resmî YouTube kanalları (Bekir, 10 Ara 2026). Bu 4 kanalın adresleri sadece Azerbaycan içinden açılıyor; canlıysa robot (yt_canli.py) Türkiye'de açık yayını bulup ekler ---
