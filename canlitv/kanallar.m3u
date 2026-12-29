@@ -329,6 +329,15 @@ https://www.youtube.com/embed/live_stream?channel=UCjpoTfA8TXO6QfAWiAB67eA
 https://www.youtube.com/embed/live_stream?channel=UC0tSbzhYGtLtm8V58t-GT4g
 #EXTINF:-1 tvg-id="CBCSport.az" group-title="Azerbaijan",CBC Sport
 https://www.youtube.com/embed/live_stream?channel=UCwS4U80zng72tL7cLLYeaAQ&v=3tfZvLrDLkA
+# --- Çalışan adresi olmayanlar: 14 günde kimsede açılmadı, yeni adres bulunana kadar gizli (Bekir, 29 Ara 2026). Geri açmak için kanalın 2 gizleme satırını sil. Adres yok → robot dokunmaz ---
+#KAPALI|#EXTINF:-1 tvg-id="EuroStar.tr" group-title="Ulusal",Euro Star
+#KAPALI|#EXTINF:-1 group-title="Ulusal",Euro Star
+#KAPALI|#EXTINF:-1 tvg-id="SesTV.az" group-title="Azerbaijan",Ses TV
+#KAPALI|#EXTINF:-1 group-title="Azerbaijan",Ses TV
+#KAPALI|#EXTINF:-1 tvg-id="CinePlusClassic.fr" group-title="France",Cine+ Classic
+#KAPALI|#EXTINF:-1 group-title="France",Cine+ Classic
+#KAPALI|#EXTINF:-1 tvg-id="Pobeda.ru" group-title="Russia",Pobeda
+#KAPALI|#EXTINF:-1 group-title="Russia",Pobeda
 # --- GEM kanalları: iptv-org'da resmî olmayan yayınlar, çalışmıyor (Bekir, 11 Kas 2026). Sadece gizleme satırı, adres yok → robot dokunmaz ---
 #KAPALI|#EXTINF:-1 tvg-id="GEM24B.tr@SD" tvg-logo="https://i.imgur.com/8LgdPst.png" group-title="Iran",GEM 24B
 #KAPALI|#EXTINF:-1 tvg-id="GEMBollywood.tr@SD" tvg-logo="https://i.imgur.com/2XASeBk.png" group-title="Iran",GEM Bollywood
