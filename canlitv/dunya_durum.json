@@ -1,33 +1,33 @@
 {
- "kontrol": "2026-12-28 23:02 UTC",
+ "kontrol": "2026-12-29 04:58 UTC",
  "ulkeler": {
   "Azerbaycan": {
-   "acik": 10,
+   "acik": 11,
    "belirsiz": 9,
    "kapali": 1
   },
   "Özbekistan": {
-   "acik": 2,
+   "acik": 3,
    "belirsiz": 5,
    "kapali": 1
   },
   "Rusya": {
-   "acik": 220,
-   "belirsiz": 131,
-   "kapali": 39
+   "acik": 227,
+   "belirsiz": 130,
+   "kapali": 35
   },
   "Kazakistan": {
-   "acik": 11,
-   "belirsiz": 6,
-   "kapali": 1
+   "acik": 12,
+   "belirsiz": 4,
+   "kapali": 3
   },
   "Türkmenistan": {
-   "acik": 8,
+   "acik": 9,
    "belirsiz": 0,
    "kapali": 0
   },
   "Kırgızistan": {
-   "acik": 1,
+   "acik": 2,
    "belirsiz": 6,
    "kapali": 1
   }
@@ -48,10 +48,6 @@
   {
    "ulke": "Rusya",
    "ad": "2x2 (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "5 minut tishiny (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -99,10 +95,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "FON TV (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Gulli Girl (576p)"
   },
   {
@@ -127,7 +119,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Muzhskoy HD (1080p)"
+   "ad": "Nasha Tema (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -159,7 +151,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Skoraya pomoshch (1080p)"
+   "ad": "Shef (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -190,12 +182,12 @@
    "ad": "TV-3 (576p)"
   },
   {
-   "ulke": "Rusya",
-   "ad": "VIVA Russia (1080p)"
+   "ulke": "Kazakistan",
+   "ad": "Balapan HD (1080p)"
   },
   {
-   "ulke": "Rusya",
-   "ad": "Volleyball (1080p)"
+   "ulke": "Kazakistan",
+   "ad": "Jibek Joly HD (1080p)"
   },
   {
    "ulke": "Kazakistan",
