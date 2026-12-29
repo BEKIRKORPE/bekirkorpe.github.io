@@ -1,0 +1,71 @@
+{
+ "zaman": "2026-12-29 16:47 UTC",
+ "sonuc": [
+  {
+   "ulke": "TR",
+   "adres": "https://tv8-live.daioncdn.net/tv8/tv8.m3u8",
+   "durum": "engelli",
+   "neden": ""
+  },
+  {
+   "ulke": "DE",
+   "adres": "https://tv8-live.daioncdn.net/tv8/tv8.m3u8",
+   "durum": "engelli",
+   "neden": ""
+  },
+  {
+   "ulke": "AZ",
+   "adres": "https://tv8-live.daioncdn.net/tv8/tv8.m3u8",
+   "durum": "engelli",
+   "neden": ""
+  },
+  {
+   "ulke": "AZ",
+   "adres": "https://operativmm.az/tvs/space/stream8/index.m3u8",
+   "durum": "acik",
+   "neden": ""
+  },
+  {
+   "ulke": "AZ",
+   "adres": "https://az.tvstream.az/hls/stream8/stream.m3u8",
+   "durum": "acik",
+   "neden": ""
+  },
+  {
+   "ulke": "RU",
+   "adres": "https://rferl-ingest.akamaized.net/hls/live/2121657/tvmc05/master.m3u8",
+   "durum": "acik",
+   "neden": ""
+  },
+  {
+   "ulke": "BG",
+   "adres": "http://85.11.189.178:8080/bTV/index.m3u8",
+   "durum": "acik",
+   "neden": ""
+  },
+  {
+   "ulke": "TR",
+   "adres": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8",
+   "durum": "engelli",
+   "neden": ""
+  },
+  {
+   "ulke": "TR",
+   "adres": "https://parsa-tv.ya267961.workers.dev/Euro-Star",
+   "durum": "acik",
+   "neden": ""
+  },
+  {
+   "ulke": "TR",
+   "adres": "https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8",
+   "durum": "acik",
+   "neden": ""
+  },
+  {
+   "ulke": "DE",
+   "adres": "https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8",
+   "durum": "engelli",
+   "neden": ""
+  }
+ ]
+}
