@@ -5,6 +5,11 @@ import os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import kanal_kontrol as KK
 
+# 29.12.26 (Bekir): süreli adresler robot geç çalışınca ölüyordu, kullanıcıların yarıdan fazlası NOW'u açamadan çıkıyordu.
+# Süresiz çalışan adres (NOW TV satırındaki) hep İLK sırada durur, 720p hali yedektir. Bu iki adres silinmez.
+SABIT_ILK = "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8"
+SABIT_YEDEK = "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8"
+
 P = os.path.join(KK.ROOT, "canlitv", "kanallar.m3u")
 
 def main():
@@ -15,7 +20,7 @@ def main():
         print("NOW: sayfada adres bulunamadı, liste değişmedi"); return
     # imzasız (app=) hali de eklenir: TV8 gibi süresiz çalışıyorsa süre dolunca da açılır
     yalin = [re.sub(r"&(st|e)=[^&]*", "", u) for u in bul if "daioncdn" in u and "app=" in u]
-    adresler = list(dict.fromkeys(bul + yalin))
+    adresler = list(dict.fromkeys([SABIT_ILK] + bul + [SABIT_YEDEK] + yalin))
     s = open(P, encoding="utf-8").read().split("\n")
     out, i, yazildi = [], 0, False
     while i < len(s):
