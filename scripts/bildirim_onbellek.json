@@ -54,7 +54,7 @@
 ],
 "trtsporyildiz.tr": [
 1,
-"2026-12-28T16:57:24"
+"2026-12-29T22:22:10"
 ],
 "kanal7.tr": [
 3,
@@ -179,6 +179,14 @@
 "pobeda.ru": [
 1,
 "2026-12-29T16:30:14"
+],
+"atv.tr": [
+1,
+"2026-12-29T22:22:10"
+],
+"cinema.ru": [
+1,
+"2026-12-29T22:22:10"
 ]
 },
 "_eklenen": {
@@ -230,6 +238,10 @@
 ],
 "krt.tr": [
 "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8?app=web"
+],
+"atv.tr": [
+"http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8?app=web",
+"https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8?app=web"
 ]
 },
 "_kotu": {
@@ -281,7 +293,7 @@
 "trtbelgesel.tr": "2026-12-29T16:30:14",
 "xezer tv": "2026-12-20T13:08:14",
 "trt2.tr": "2026-12-29T08:03:47",
-"trtsporyildiz.tr": "2026-12-28T16:57:24",
+"trtsporyildiz.tr": "2026-12-29T22:22:10",
 "kanal7.tr": "2026-12-29T08:03:47",
 "kanald.tr": "2026-12-23T16:44:16",
 "trt3.tr": "2026-12-29T08:03:47",
@@ -311,5 +323,7 @@
 "sestv.az": "2026-12-29T16:30:14",
 "xezertv.az": "2026-12-29T16:30:14",
 "cineplusclassic.fr": "2026-12-29T16:30:14",
-"pobeda.ru": "2026-12-29T16:30:14"
+"pobeda.ru": "2026-12-29T16:30:14",
+"atv.tr": "2026-12-29T22:22:10",
+"cinema.ru": "2026-12-29T22:22:10"
 }
