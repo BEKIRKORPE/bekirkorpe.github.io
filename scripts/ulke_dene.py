@@ -22,6 +22,7 @@ import urllib.request
 API = "https://api.globalping.io/v1/measurements"
 NOKTA = 3              # ülke başına kaç bilgisayardan denenir
 HAK = [90]             # bir çalışmada en çok bu kadar deneme (nokta sayısı kadar düşer)
+iz = []                # sınama çıktısı: hangi adres ne cevap verdi (kısa)
 _evsiz = set()         # ev interneti noktası olmayan ülkeler
 _dur = [""]            # servis "hak doldu / üyelik gerekli" derse o çalışmada bir daha sorulmaz
 
@@ -95,6 +96,8 @@ def _olc(url, ulke, basliklar, istek, yontem="GET"):
         elif t.get("status") == "failed":
             out.append((0, "", None, ev))      # bağlanamadı
         # "offline": bilgisayar o an kapalı → sayılmaz
+        bas = t.get("headers") or {}
+        iz.append(f"{yontem} {t.get('statusCode')} {bas.get('content-type') or bas.get('Content-Type')} {bas.get('content-length') or bas.get('Content-Length')} {url[:160]} | {(t.get('rawBody') or t.get('rawOutput') or '')[:350]}")
     return out or "deneme noktaları cevap vermedi"
 
 
@@ -182,8 +185,9 @@ if __name__ == "__main__":   # python3 scripts/ulke_dene.py DE https://... | adr
     HAK[0] = 200
     son = []
     for ul, u in [(sys.argv[1], x) for x in sys.argv[2:]] or DENEME:
+        iz.clear()
         d, n = dene(u, ul, "https://tvstream.az/" if "tvstream.az" in u else None)
-        son.append(dict(ulke=ul, adres=u, durum=d, neden=n, ev=ul not in _evsiz))
+        son.append(dict(ulke=ul, adres=u, durum=d, neden=n, ev=ul not in _evsiz, iz=iz[:9] if d != "engelli" else []))
         print(ul, metin(d, n), u, flush=True)
     json.dump(dict(zaman=time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), sonuc=son),
               open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ulke_deneme_sonuc.json"), "w", encoding="utf-8"),
