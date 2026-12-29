@@ -144,7 +144,7 @@ def dene(url, ulke, referer=None, istek=_istek):
     return (d, n) if d != "kapali" else (d, "liste geliyor ama içindeki yayın açılmıyor")
 
 
-def _parca(url, g, ulke, b, istek):
+def _parca(url, g, ulke, b, istek, yeniden=True):
     """Yayının son görüntü parçası gerçekten geliyor mu? (Euro Star: listeler geliyordu ama görüntü gelmiyordu)"""
     p = [x.strip() for x in g.splitlines() if x.strip() and not x.strip().startswith("#")]
     if not p:
@@ -161,6 +161,10 @@ def _parca(url, g, ulke, b, istek):
         return "acik", ""
     if any(x in (400, 405, 501) for x in k):   # sunucu HEAD sorgusunu tanımıyor
         return "acik", "görüntü ayrıca doğrulanamadı"
+    if yeniden:   # canlı yayında parça birkaç saniyede değişir: listeyi bir kez daha alıp yeni parçayı dene
+        d, _, g2, _ = _adim(url, ulke, b, istek)
+        if d == "acik":
+            return _parca(url, g2, ulke, b, istek, False)
     return "kapali", f"liste geliyor ama görüntü gelmiyor ({max(k) or 'bağlantı yok'})"
 
 
@@ -178,7 +182,9 @@ DENEME = [("TR", "https://tv8-live.daioncdn.net/tv8/tv8.m3u8"), ("TR", "https://
           ("RU", "https://rferl-ingest.akamaized.net/hls/live/2121657/tvmc05/master.m3u8"),
           ("BG", "http://85.11.189.178:8080/bTV/index.m3u8"),
           ("TR", "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8"),
-          ("TR", "https://parsa-tv.ya267961.workers.dev/Euro-Star"), ("TR", "https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8"),
+          ("TR", "https://parsa-tv.ya267961.workers.dev/Euro-Star"), ("TR", "https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live/playlist.m3u8"),
+          ("DE", "https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live/playlist.m3u8"),
+          ("TR", "https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8"),
           ("DE", "https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8")]
 
 if __name__ == "__main__":   # python3 scripts/ulke_dene.py DE https://... | adres verilmezse sonucu bilinen adreslerle kendini sınar
