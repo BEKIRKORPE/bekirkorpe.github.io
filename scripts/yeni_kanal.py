@@ -98,6 +98,15 @@ def main():
     mevcut_url = {k["url"] for k in kayit}
     mevcut_ad |= {anahtar(re.search(r',(.*)$', s).group(1)) for s in satirlar if s.startswith("#EXTINF") and "," in s}
 
+    # 29.12.26: bilerek gizlenen kanallar ve kapatılan adresler (#KAPALI|, #YEDEK|: CNN Türk, KRT, Sözcü) yeniden eklenmez
+    for s in satirlar:
+        if s.startswith(("#KAPALI|", "#YEDEK|")):
+            s = s.split("|", 1)[1]
+            if s.startswith("#EXTINF") and "," in s:
+                mevcut_ad.add(anahtar(s.rsplit(",", 1)[-1]))
+            elif s.startswith("http"):
+                mevcut_url.add(s.strip())
+
     try:
         ON = json.load(open(ONBELLEK, encoding="utf-8"))
     except Exception:

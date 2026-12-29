@@ -310,8 +310,14 @@ https://www.youtube.com/embed/live_stream?channel=UCndsdUW_oPLqpQJY9J8oIRg&v=4WS
 https://www.youtube.com/embed/live_stream?channel=UCzgrZ-CndOoylh2_e72nSBQ&v=WX29nlgdqho
 #EXTINF:-1 tvg-id="TGRTBelgesel.tr" tvg-logo="https://i.imgur.com/VwWTnf0.png" group-title="Belgesel",TGRT Belgesel
 https://www.youtube.com/embed/live_stream?channel=UCkQV7uH1Otv47CZz6tD3jGQ&v=32y7IEtD5OU&oncelik=1
-#EXTINF:-1 tvg-id="SozcuTV.tr" group-title="Haber",Sözcü TV
+# --- Sözcü TV: yayın adresinin içi boş (süresi geçmiş), kanal YouTube'a ancak uzun beklemeden sonra geçiyordu, TV kutusunda hiç geçmiyordu (Bekir, 29 Ara 2026). CNN Türk'teki gibi yalnız resmî YouTube canlı yayınından açılır ---
+#KAPALI|#EXTINF:-1 tvg-id="SozcuTV.tr" group-title="Haber",Sözcü TV
+#KAPALI|#EXTINF:-1 group-title="Haber",Sözcü TV
+#KAPALI|#EXTINF:-1 group-title="Haber",Sozcu TV
+#EXTINF:-1 tvg-id="SozcuTVYT.tr" tvg-logo="https://i.imgur.com/BxpdvsG.png" group-title="Haber",Sözcü TV
 https://www.youtube.com/embed/live_stream?channel=UCOulx_rep5O4i9y6AyDqVvw&v=ztmY_cCtUl0
+#YEDEK|#EXTINF:-1 tvg-id="SozcuTV.tr" group-title="Haber",Sözcü TV
+#YEDEK|https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8
 #EXTINF:-1 tvg-id="UlkeTV.tr" group-title="Haber",Ülke TV
 https://www.youtube.com/embed/live_stream?channel=UCi65FGbYYj-OzJm2luB_fNQ&v=ZjNKzPq0Fww
 # --- Azerbaycan: resmî YouTube kanalları (Bekir, 10 Ara 2026). Bu 4 kanalın adresleri sadece Azerbaycan içinden açılıyor; canlıysa robot (yt_canli.py) Türkiye'de açık yayını bulup ekler ---
@@ -517,10 +523,13 @@ https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8
 # ---- Yeni (otomatik) ----
 #EXTINF:-1 tvg-id="KonyaOlayTV.tr" tvg-country="TR" group-title="Yeni",Konya Olay TV
 https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8
-#EXTINF:-1 tvg-id="KRT.tr" group-title="Yeni",KRT
+# --- KRT: yayın adresinin içi boş (süresi geçmiş), kanal YouTube'a ancak uzun beklemeden sonra geçiyordu, TV kutusunda hiç geçmiyordu (Bekir, 29 Ara 2026). CNN Türk'teki gibi yalnız resmî YouTube canlı yayınından açılır ---
+#KAPALI|#EXTINF:-1 tvg-id="KRT.tr" group-title="Haber",KRT
+#KAPALI|#EXTINF:-1 group-title="Haber",KRT
+#EXTINF:-1 tvg-id="KRTYT.tr" tvg-logo="https://i.imgur.com/9ZKqdQJ.png" group-title="Haber",KRT
 https://www.youtube.com/embed/live_stream?channel=UCVKWwHoLwUMMa80cu_1uapA&v=JPtAM-KCNck
-#EXTINF:-1 tvg-id="KRT.tr" tvg-country="TR" group-title="Yeni",KRT
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
+#YEDEK|#EXTINF:-1 tvg-id="KRT.tr" group-title="Haber",KRT
+#YEDEK|https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
 #EXTINF:-1 tvg-id="LalegulTV.tr" tvg-country="TR" group-title="Yeni",Lalegul TV
 https://lbl.netmedya.net/hls/lalegultv.m3u8
 # ---- Yeni (otomatik) ----
@@ -635,8 +644,6 @@ https://live.al-zahratv.com/live/playlist.m3u8
 #EXTINF:-1 tvg-id="MeltemTV.tr" tvg-country="TR" group-title="Yeni",Meltem TV
 https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8
 # ---- Yeni (otomatik) ----
-#EXTINF:-1 tvg-id="SozcuTV.tr" tvg-country="TR" group-title="Yeni",Sozcu TV
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8
 # --- Robot ek yedekler (yedek_ara.py yazar, elle düzenlemeyin) ---
 #EXTINF:-1 tvg-id="TV4.tr" group-title="Ulusal",TV4
 https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8

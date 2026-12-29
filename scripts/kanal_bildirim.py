@@ -31,6 +31,9 @@ ESIK_ULKE_TOPLAM = 3    # ya da yurt dışının toplamından en az bu kadar kul
 # Kullanıcıların çoğunun olduğu ülkeler (Avrupa + Azerbaycan/Türk dünyası). ABD vb. çok az kullanıcı olduğu için sayılmaz.
 ONEMLI_ULKE = {"DE", "AZ", "RU", "BG", "FR", "AT", "BE", "CH", "GR", "NL", "GB", "IT", "ES", "SE", "DK", "NO", "PL", "RO",
                "TM", "UZ", "KZ", "GE", "CY", "MK", "XK", "RS", "BA", "AL", "UA", "IR"}
+# Yalnız YouTube'dan açılan kanalların eski kimlikleri: listesini yenilememiş telefonlardan gelen bildirim sayılmaz,
+# yoksa robot çalışmayan eski adresi yeniden ekler (29.12.26: KRT, Sözcü)
+YALNIZ_YT = {"cnnturk.tr", "krt.tr", "sozcutv.tr"}
 YT_YASAK = {"nowtv.tr"}  # YouTube yayını Türkiye'de kapalı; asla YouTube yedeği eklenmez
 ESIK_POPULER_30DK = 20
 ESIK_KUCUK_GUN = 5
@@ -340,6 +343,7 @@ def main():
             ana.append({"kanal": k, "ad": x.get("ad") or "", "son30": 0, "son24": x["kisi"], "tr30": 0, "tr24": x["kisi"],
                         "yd30": 0, "yd24": 0, "tur": "tekrar",
                         "neden": f"düzeltmeden 1 saat sonra son 60 dakikada hâlâ {x['kisi']} kişi açamıyor"})
+    ana = [t for t in ana if t["kanal"].lower().split("@")[0] not in YALNIZ_YT]
     for t in ana:
         if t["kanal"] in ulkeler:
             t["ulke_metin"] = ulkeler[t["kanal"]]["ulke_metin"]
