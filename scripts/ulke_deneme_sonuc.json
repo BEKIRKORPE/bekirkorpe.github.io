@@ -1,89 +1,168 @@
 {
- "zaman": "2026-12-29 16:50 UTC",
+ "zaman": "2026-12-29 16:52 UTC",
  "sonuc": [
   {
    "ulke": "TR",
    "adres": "https://tv8-live.daioncdn.net/tv8/tv8.m3u8",
    "durum": "engelli",
    "neden": "",
-   "ev": true
+   "ev": true,
+   "iz": []
   },
   {
    "ulke": "TR",
    "adres": "https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3",
    "durum": "acik",
    "neden": "",
-   "ev": true
+   "ev": true,
+   "iz": [
+    "GET 200 application/vnd.apple.mpegurl None https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=2200000,AVERAGE-BANDWIDTH=2000000,RESOLUTION=1920x1080\ntv8_1080p.m3u8?&sid=91kizkg1kri1&app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3\n#EXT-X-STREAM-INF:BANDWIDTH=1050000,AVERAGE-BANDWIDTH=950000,RESOLUTION=1280x720\ntv8_720p.m3u8?&sid=91kizkg1kri1&app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3\n#EXT",
+    "GET 200 application/vnd.apple.mpegurl None https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=2200000,AVERAGE-BANDWIDTH=2000000,RESOLUTION=1920x1080\ntv8_1080p.m3u8?&sid=91kizkpwm9fn&app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3\n#EXT-X-STREAM-INF:BANDWIDTH=1050000,AVERAGE-BANDWIDTH=950000,RESOLUTION=1280x720\ntv8_720p.m3u8?&sid=91kizkpwm9fn&app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3\n#EXT",
+    "GET 200 application/vnd.apple.mpegurl None https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=2200000,AVERAGE-BANDWIDTH=2000000,RESOLUTION=1920x1080\ntv8_1080p.m3u8?&sid=91kizkt6d51a&app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3\n#EXT-X-STREAM-INF:BANDWIDTH=1050000,AVERAGE-BANDWIDTH=950000,RESOLUTION=1280x720\ntv8_720p.m3u8?&sid=91kizkt6d51a&app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3\n#EXT",
+    "GET 200 application/vnd.apple.mpegurl None https://tv8.daioncdn.net/tv8/tv8_1080p.m3u8?&sid=91kizkg1kri1&app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:12\n#EXT-X-MEDIA-SEQUENCE:11128400\n#EXT-X-DISCONTINUITY-SEQUENCE:146529\n#EXT-X-PROGRAM-DATE-TIME:2026-12-29T16:49:22.066Z\n#EXTINF:10.0\nhttps://tv8-live.daioncdn.net/tv8/tv8_1080p-1798562930000.ts?\n#EXTINF:10.0\nhttps://tv8-live.daioncdn.net/tv8/tv8_1080p-1798562940000.ts?\n#EXTINF:10.0\nhttps://tv8-live.da",
+    "GET 200 application/vnd.apple.mpegurl None https://tv8.daioncdn.net/tv8/tv8_1080p.m3u8?&sid=91kizkg1kri1&app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:12\n#EXT-X-MEDIA-SEQUENCE:11128400\n#EXT-X-DISCONTINUITY-SEQUENCE:146529\n#EXT-X-PROGRAM-DATE-TIME:2026-12-29T16:49:22.066Z\n#EXTINF:10.0\nhttps://tv8-live.daioncdn.net/tv8/tv8_1080p-1798562930000.ts?\n#EXTINF:10.0\nhttps://tv8-live.daioncdn.net/tv8/tv8_1080p-1798562940000.ts?\n#EXTINF:10.0\nhttps://tv8-live.da",
+    "GET 200 application/vnd.apple.mpegurl None https://tv8.daioncdn.net/tv8/tv8_1080p.m3u8?&sid=91kizkg1kri1&app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:12\n#EXT-X-MEDIA-SEQUENCE:11128400\n#EXT-X-DISCONTINUITY-SEQUENCE:146529\n#EXT-X-PROGRAM-DATE-TIME:2026-12-29T16:49:22.066Z\n#EXTINF:10.0\nhttps://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8_1080p-1798562930000.ts?\n#EXTINF:10.0\nhttps://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8_1080p-1798562940000.",
+    "HEAD 200 video/mp2t 2707764 https://tv8-live.daioncdn.net/tv8/tv8_1080p-1798563040000.ts? | HTTP/1.1 200\nDate: Tue, 29 Dec 2026 16:51:24 GMT\nContent-Type: video/mp2t\nContent-Length: 2707764\nConnection: close\nLast-Modified: Tue, 29 Dec 2026 16:51:15 GMT\nETag: \"6b33e503-295134\"\nx: HIT\nCache-Control: max-age=0, no-cache, no-store\nAccess-Control-Allow-Credentials: true\nServer: erSRV\nX-Edge: HIT\nAccept-Ranges: bytes",
+    "HEAD 200 video/mp2t 2707764 https://tv8-live.daioncdn.net/tv8/tv8_1080p-1798563040000.ts? | HTTP/1.1 200\nDate: Tue, 29 Dec 2026 16:51:24 GMT\nContent-Type: video/mp2t\nContent-Length: 2707764\nConnection: close\nLast-Modified: Tue, 29 Dec 2026 16:51:15 GMT\nETag: \"6b33e503-295134\"\nx: HIT\nCache-Control: max-age=0, no-cache, no-store\nAccess-Control-Allow-Credentials: true\nServer: erSRV\nX-Edge: HIT\nAccept-Ranges: bytes",
+    "HEAD 200 video/mp2t 2707764 https://tv8-live.daioncdn.net/tv8/tv8_1080p-1798563040000.ts? | HTTP/1.1 200\nDate: Tue, 29 Dec 2026 16:51:24 GMT\nContent-Type: video/mp2t\nContent-Length: 2707764\nConnection: close\nLast-Modified: Tue, 29 Dec 2026 16:51:15 GMT\nETag: \"6b33e503-295134\"\nx: MISS\nCache-Control: max-age=0, no-cache, no-store\nAccess-Control-Allow-Credentials: true\nServer: erSRV\nX-Edge: HIT\nAccept-Ranges: bytes"
+   ]
   },
   {
    "ulke": "DE",
    "adres": "https://tv8-live.daioncdn.net/tv8/tv8.m3u8",
    "durum": "engelli",
    "neden": "",
-   "ev": true
+   "ev": true,
+   "iz": []
   },
   {
    "ulke": "AZ",
    "adres": "https://tv8-live.daioncdn.net/tv8/tv8.m3u8",
    "durum": "engelli",
    "neden": "",
-   "ev": true
+   "ev": true,
+   "iz": []
   },
   {
    "ulke": "AZ",
    "adres": "https://operativmm.az/tvs/space/stream8/index.m3u8",
    "durum": "acik",
    "neden": "",
-   "ev": true
+   "ev": true,
+   "iz": [
+    "GET 200 application/vnd.apple.mpegurl None https://operativmm.az/tvs/space/stream8/index.m3u8 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:AVERAGE-BANDWIDTH=5360000,BANDWIDTH=6700000,RESOLUTION=1920x1080,FRAME-RATE=25.000,CODECS=\"avc1.4d4028,mp4a.40.2\",CLOSED-CAPTIONS=NONE\nstream.m3u8\n",
+    "GET 200 application/vnd.apple.mpegurl None https://operativmm.az/tvs/space/stream8/index.m3u8 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:AVERAGE-BANDWIDTH=5360000,BANDWIDTH=6700000,RESOLUTION=1920x1080,FRAME-RATE=25.000,CODECS=\"avc1.4d4028,mp4a.40.2\",CLOSED-CAPTIONS=NONE\nstream.m3u8\n",
+    "GET 200 application/vnd.apple.mpegurl None https://operativmm.az/tvs/space/stream8/index.m3u8 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:AVERAGE-BANDWIDTH=5360000,BANDWIDTH=6700000,RESOLUTION=1920x1080,FRAME-RATE=25.000,CODECS=\"avc1.4d4028,mp4a.40.2\",CLOSED-CAPTIONS=NONE\nstream.m3u8\n",
+    "GET 200 application/vnd.apple.mpegurl None https://operativmm.az/tvs/space/stream8/stream.m3u8 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:7\n#EXT-X-MEDIA-SEQUENCE:750214\n#EXT-X-DISCONTINUITY-SEQUENCE:15\n#EXT-X-PROGRAM-DATE-TIME:2026-12-29T16:50:37.732Z\n#EXTINF:6.00000,\nyd_seg750291.ts\n#EXT-X-PROGRAM-DATE-TIME:2026-12-29T16:50:43.732Z\n#EXTINF:6.00000,\nyd_seg750292.ts\n#EXT-X-PROGRAM-DATE-TIME:2026-12-29T16:50:49.732Z\n#EXTINF:6.00000,\nyd_seg",
+    "GET 200 application/vnd.apple.mpegurl None https://operativmm.az/tvs/space/stream8/stream.m3u8 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:7\n#EXT-X-MEDIA-SEQUENCE:750214\n#EXT-X-DISCONTINUITY-SEQUENCE:15\n#EXT-X-PROGRAM-DATE-TIME:2026-12-29T16:50:37.732Z\n#EXTINF:6.00000,\nyd_seg750291.ts\n#EXT-X-PROGRAM-DATE-TIME:2026-12-29T16:50:43.732Z\n#EXTINF:6.00000,\nyd_seg750292.ts\n#EXT-X-PROGRAM-DATE-TIME:2026-12-29T16:50:49.732Z\n#EXTINF:6.00000,\nyd_seg",
+    "GET 200 application/vnd.apple.mpegurl None https://operativmm.az/tvs/space/stream8/stream.m3u8 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:7\n#EXT-X-MEDIA-SEQUENCE:750214\n#EXT-X-DISCONTINUITY-SEQUENCE:15\n#EXT-X-PROGRAM-DATE-TIME:2026-12-29T16:50:37.732Z\n#EXTINF:6.00000,\nyd_seg750291.ts\n#EXT-X-PROGRAM-DATE-TIME:2026-12-29T16:50:43.732Z\n#EXTINF:6.00000,\nyd_seg750292.ts\n#EXT-X-PROGRAM-DATE-TIME:2026-12-29T16:50:49.732Z\n#EXTINF:6.00000,\nyd_seg",
+    "HEAD 200 video/mp2t 3669760 https://operativmm.az/tvs/space/stream8/yd_seg750300.ts | HTTP/1.1 200\nDate: Tue, 29 Dec 2026 16:51:34 GMT\nContent-Type: video/mp2t\nContent-Length: 3669760\nConnection: close\nServer: cloudflare\nlast-modified: Tue, 29 Dec 2026 16:51:27 GMT\nvary: Accept-Encoding\netag: \"6b33e50f-37ff00\"\nCache-Control: public, max-age=120\naccess-control-allow-origin: *\nx-tvs-cache: RELAY\nAccept-Ranges: bytes\nAge: 7\ncf-cache-st",
+    "HEAD 200 video/mp2t 3669760 https://operativmm.az/tvs/space/stream8/yd_seg750300.ts | HTTP/1.1 200\nDate: Tue, 29 Dec 2026 16:51:34 GMT\nContent-Type: video/mp2t\nContent-Length: 3669760\nConnection: close\nServer: cloudflare\nlast-modified: Tue, 29 Dec 2026 16:51:27 GMT\nvary: Accept-Encoding\netag: \"6b33e50f-37ff00\"\nCache-Control: public, max-age=120\naccess-control-allow-origin: *\nx-tvs-cache: RELAY\nAccept-Ranges: bytes\nAge: 7\ncf-cache-st",
+    "HEAD 200 video/mp2t 3669760 https://operativmm.az/tvs/space/stream8/yd_seg750300.ts | HTTP/1.1 200\nDate: Tue, 29 Dec 2026 16:51:34 GMT\nContent-Type: video/mp2t\nContent-Length: 3669760\nConnection: close\nServer: cloudflare\nlast-modified: Tue, 29 Dec 2026 16:51:27 GMT\nvary: Accept-Encoding\netag: \"6b33e50f-37ff00\"\nCache-Control: public, max-age=120\naccess-control-allow-origin: *\nx-tvs-cache: RELAY\nAccept-Ranges: bytes\nAge: 7\ncf-cache-st"
+   ]
   },
   {
    "ulke": "AZ",
    "adres": "https://az.tvstream.az/hls/stream8/stream.m3u8",
    "durum": "acik",
    "neden": "",
-   "ev": true
+   "ev": true,
+   "iz": [
+    "GET 200 application/vnd.apple.mpegurl None https://az.tvstream.az/hls/stream8/stream.m3u8 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-ALLOW-CACHE:NO\n#EXT-X-TARGETDURATION:4\n#EXT-X-MEDIA-SEQUENCE:7079\n#EXT-X-PROGRAM-DATE-TIME:2026-12-29T20:50:53.486+04:00\n#EXTINF:4.00000,\n9fc14029eb24_seg7079.ts\n#EXT-X-PROGRAM-DATE-TIME:2026-12-29T20:50:57.575+04:00\n#EXTINF:4.00000,\n9fc14029eb24_seg7080.ts\n#EXT-X-PROGRAM-DATE-TIME:2026-12-29T20:51:01.656+04:00\n#EXTI",
+    "GET 200 application/vnd.apple.mpegurl None https://az.tvstream.az/hls/stream8/stream.m3u8 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-ALLOW-CACHE:NO\n#EXT-X-TARGETDURATION:4\n#EXT-X-MEDIA-SEQUENCE:7079\n#EXT-X-PROGRAM-DATE-TIME:2026-12-29T20:50:53.486+04:00\n#EXTINF:4.00000,\n9fc14029eb24_seg7079.ts\n#EXT-X-PROGRAM-DATE-TIME:2026-12-29T20:50:57.575+04:00\n#EXTINF:4.00000,\n9fc14029eb24_seg7080.ts\n#EXT-X-PROGRAM-DATE-TIME:2026-12-29T20:51:01.656+04:00\n#EXTI",
+    "GET 200 application/vnd.apple.mpegurl None https://az.tvstream.az/hls/stream8/stream.m3u8 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-ALLOW-CACHE:NO\n#EXT-X-TARGETDURATION:4\n#EXT-X-MEDIA-SEQUENCE:7079\n#EXT-X-PROGRAM-DATE-TIME:2026-12-29T20:50:53.486+04:00\n#EXTINF:4.00000,\n9fc14029eb24_seg7079.ts\n#EXT-X-PROGRAM-DATE-TIME:2026-12-29T20:50:57.575+04:00\n#EXTINF:4.00000,\n9fc14029eb24_seg7080.ts\n#EXT-X-PROGRAM-DATE-TIME:2026-12-29T20:51:01.656+04:00\n#EXTI",
+    "HEAD 200 video/MP2T None https://az.tvstream.az/hls/stream8/9fc14029eb24_seg7088.ts | HTTP/1.1 200\nDate: Tue, 29 Dec 2026 16:51:40 GMT\nContent-Type: video/MP2T\nConnection: close\nServer: cloudflare\nNel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}\nAccess-Control-Allow-Credentials: true\nCache-Control: max-age=10, must-revalidate\nExpires: Tue, 29 Dec 2026 16:51:38 GMT\nVary: Origin\nAccess-Control-Allow-Methods: GET, HE",
+    "HEAD 200 video/MP2T None https://az.tvstream.az/hls/stream8/9fc14029eb24_seg7088.ts | HTTP/1.1 200\nDate: Tue, 29 Dec 2026 16:51:39 GMT\nContent-Type: video/MP2T\nConnection: close\nServer: cloudflare\nNel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}\nAccess-Control-Allow-Credentials: true\nCache-Control: max-age=10, must-revalidate\nExpires: Tue, 29 Dec 2026 16:51:38 GMT\nVary: Origin\nAccess-Control-Allow-Methods: GET, HE",
+    "HEAD 200 video/MP2T None https://az.tvstream.az/hls/stream8/9fc14029eb24_seg7088.ts | HTTP/1.1 200\nDate: Tue, 29 Dec 2026 16:51:39 GMT\nContent-Type: video/MP2T\nConnection: close\nServer: cloudflare\nNel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}\nAccess-Control-Allow-Credentials: true\nCache-Control: max-age=10, must-revalidate\nExpires: Tue, 29 Dec 2026 16:51:38 GMT\nVary: Origin\nAccess-Control-Allow-Methods: GET, HE"
+   ]
   },
   {
    "ulke": "RU",
    "adres": "https://rferl-ingest.akamaized.net/hls/live/2121657/tvmc05/master.m3u8",
    "durum": "acik",
    "neden": "",
-   "ev": true
+   "ev": true,
+   "iz": [
+    "GET 200 application/x-mpegURL 363 https://rferl-ingest.akamaized.net/hls/live/2121657/tvmc05/master.m3u8 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-INDEPENDENT-SEGMENTS\n#EXT-X-STREAM-INF:BANDWIDTH=7251200,AVERAGE-BANDWIDTH=6200000,CODECS=\"avc1.640028,mp4a.40.2\",RESOLUTION=1920x1080,FRAME-RATE=25\nhttps://rferl-ingest.akamaized.net/hls/live/2121657/tvmc05/playlist_1080.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=7251200,AVERAGE-BANDWIDTH=6200000,CODECS=\"avc1.640028,mp4a.40.2",
+    "GET 200 application/x-mpegURL 363 https://rferl-ingest.akamaized.net/hls/live/2121657/tvmc05/master.m3u8 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-INDEPENDENT-SEGMENTS\n#EXT-X-STREAM-INF:BANDWIDTH=7251200,AVERAGE-BANDWIDTH=6200000,CODECS=\"avc1.640028,mp4a.40.2\",RESOLUTION=1920x1080,FRAME-RATE=25\nhttps://rferl-ingest.akamaized.net/hls/live/2121657/tvmc05/playlist_1080.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=7251200,AVERAGE-BANDWIDTH=6200000,CODECS=\"avc1.640028,mp4a.40.2",
+    "GET 200 application/x-mpegURL 363 https://rferl-ingest.akamaized.net/hls/live/2121657/tvmc05/master.m3u8 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-INDEPENDENT-SEGMENTS\n#EXT-X-STREAM-INF:BANDWIDTH=7251200,AVERAGE-BANDWIDTH=6200000,CODECS=\"avc1.640028,mp4a.40.2\",RESOLUTION=1920x1080,FRAME-RATE=25\nhttps://rferl-ingest.akamaized.net/hls/live/2121657/tvmc05/playlist_1080.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=7251200,AVERAGE-BANDWIDTH=6200000,CODECS=\"avc1.640028,mp4a.40.2",
+    "GET 200 application/x-mpegURL 195 https://rferl-ingest.akamaized.net/hls/live/2121657/tvmc05/playlist_1080.m3u8 | #EXTM3U\n#EXT-X-ALLOW-CACHE:NO\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:10\n#EXT-X-MEDIA-SEQUENCE:1437072\n#EXT-X-DISCONTINUITY-SEQUENCE:5\n#EXTINF:10.00000,\n20260716T085623/playlist_1080/14370/playlist_1080_00072.ts\n#EXTINF:10.00000,\n20260716T085623/playlist_1080/14370/playlist_1080_00073.ts\n#EXTINF:10.00000,\n20260716T085623/playlist_1080/14370/playlist",
+    "GET 200 application/x-mpegURL 195 https://rferl-ingest.akamaized.net/hls/live/2121657/tvmc05/playlist_1080.m3u8 | #EXTM3U\n#EXT-X-ALLOW-CACHE:NO\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:10\n#EXT-X-MEDIA-SEQUENCE:1437072\n#EXT-X-DISCONTINUITY-SEQUENCE:5\n#EXTINF:10.00000,\n20260716T085623/playlist_1080/14370/playlist_1080_00072.ts\n#EXTINF:10.00000,\n20260716T085623/playlist_1080/14370/playlist_1080_00073.ts\n#EXTINF:10.00000,\n20260716T085623/playlist_1080/14370/playlist",
+    "GET 200 application/x-mpegURL 195 https://rferl-ingest.akamaized.net/hls/live/2121657/tvmc05/playlist_1080.m3u8 | #EXTM3U\n#EXT-X-ALLOW-CACHE:NO\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:10\n#EXT-X-MEDIA-SEQUENCE:1437072\n#EXT-X-DISCONTINUITY-SEQUENCE:5\n#EXTINF:10.00000,\n20260716T085623/playlist_1080/14370/playlist_1080_00072.ts\n#EXTINF:10.00000,\n20260716T085623/playlist_1080/14370/playlist_1080_00073.ts\n#EXTINF:10.00000,\n20260716T085623/playlist_1080/14370/playlist",
+    "HEAD 200 video/MP2T 7208484 https://rferl-ingest.akamaized.net/hls/live/2121657/tvmc05/20260716T085623/playlist_1080/14370/playlist_1080_00081.ts | HTTP/1.1 200\nContent-Length: 7208484\nLast-Modified: Tue, 29 Dec 2026 16:51:36 GMT\nETag: W/\"a0b035d6f2d48e1669477309c89aed57000\"\nx-served-by: origin-server-78649ffd9f-k7h8j\nx-lb-tried-servers: 10.4.19.195:8080\nx-msl-req-id: 12a7d343256a47505f47cc3a0ec92f5f\nx-cache-status: MISS\nCache-Control: public, max-age=31535981\nExpires: Wed, 29 Dec 2027 16:51:3",
+    "HEAD 200 video/MP2T 7208484 https://rferl-ingest.akamaized.net/hls/live/2121657/tvmc05/20260716T085623/playlist_1080/14370/playlist_1080_00081.ts | HTTP/1.1 200\nContent-Length: 7208484\nLast-Modified: Tue, 29 Dec 2026 16:51:36 GMT\nETag: W/\"a0b035d6f2d48e1669477309c89aed57000\"\nx-served-by: origin-server-78649ffd9f-k7h8j\nx-lb-tried-servers: 10.4.19.195:8080\nx-msl-req-id: 12a7d343256a47505f47cc3a0ec92f5f\nx-cache-status: MISS\nCache-Control: public, max-age=31535986\nExpires: Wed, 29 Dec 2027 16:51:3",
+    "HEAD 200 video/MP2T 7208484 https://rferl-ingest.akamaized.net/hls/live/2121657/tvmc05/20260716T085623/playlist_1080/14370/playlist_1080_00081.ts | HTTP/1.1 200\nContent-Length: 7208484\nLast-Modified: Tue, 29 Dec 2026 16:51:36 GMT\nETag: W/\"a0b035d6f2d48e1669477309c89aed57000\"\nx-served-by: origin-server-78649ffd9f-k7h8j\nx-lb-tried-servers: 10.4.19.195:8080\nx-msl-req-id: 12a7d343256a47505f47cc3a0ec92f5f\nx-cache-status: MISS\nCache-Control: public, max-age=31535986\nExpires: Wed, 29 Dec 2027 16:51:3"
+   ]
   },
   {
    "ulke": "BG",
    "adres": "http://85.11.189.178:8080/bTV/index.m3u8",
    "durum": "acik",
    "neden": "",
-   "ev": true
+   "ev": true,
+   "iz": [
+    "GET 200 application/vnd.apple.mpegurl 152 http://85.11.189.178:8080/bTV/index.m3u8 | #EXTM3U\n#EXT-X-STREAM-INF:CLOSED-CAPTIONS=NONE,RESOLUTION=1024x576,FRAME-RATE=25.000,AVERAGE-BANDWIDTH=5790000,BANDWIDTH=7240000\ntracks-v1a1/mono.m3u8\n",
+    "GET 200 application/vnd.apple.mpegurl 152 http://85.11.189.178:8080/bTV/index.m3u8 | #EXTM3U\n#EXT-X-STREAM-INF:CLOSED-CAPTIONS=NONE,RESOLUTION=1024x576,FRAME-RATE=25.000,AVERAGE-BANDWIDTH=5790000,BANDWIDTH=7240000\ntracks-v1a1/mono.m3u8\n",
+    "GET 200 application/vnd.apple.mpegurl 152 http://85.11.189.178:8080/bTV/index.m3u8 | #EXTM3U\n#EXT-X-STREAM-INF:CLOSED-CAPTIONS=NONE,RESOLUTION=1024x576,FRAME-RATE=25.000,AVERAGE-BANDWIDTH=5790000,BANDWIDTH=7240000\ntracks-v1a1/mono.m3u8\n",
+    "GET 200 application/vnd.apple.mpegurl 157 http://85.11.189.178:8080/bTV/tracks-v1a1/mono.m3u8 | #EXTM3U\n#EXT-X-TARGETDURATION:7\n#EXT-X-VERSION:3\n#EXT-X-MEDIA-SEQUENCE:25316\n#EXT-X-PROGRAM-DATE-TIME:2026-12-29T16:51:33Z\n#EXTINF:5.400,\n2026/12/29/16/51/33-05400.ts\n#EXTINF:5.400,\n2026/12/29/16/51/39-05400.ts\n#EXTINF:5.400,\n2026/12/29/16/51/44-05400.ts\n#EXTINF:5.400,\n2026/12/29/16/51/50-05400.ts\n",
+    "GET 200 application/vnd.apple.mpegurl 157 http://85.11.189.178:8080/bTV/tracks-v1a1/mono.m3u8 | #EXTM3U\n#EXT-X-TARGETDURATION:7\n#EXT-X-VERSION:3\n#EXT-X-MEDIA-SEQUENCE:25316\n#EXT-X-PROGRAM-DATE-TIME:2026-12-29T16:51:33Z\n#EXTINF:5.400,\n2026/12/29/16/51/33-05400.ts\n#EXTINF:5.400,\n2026/12/29/16/51/39-05400.ts\n#EXTINF:5.400,\n2026/12/29/16/51/44-05400.ts\n#EXTINF:5.400,\n2026/12/29/16/51/50-05400.ts\n",
+    "GET 200 application/vnd.apple.mpegurl 157 http://85.11.189.178:8080/bTV/tracks-v1a1/mono.m3u8 | #EXTM3U\n#EXT-X-TARGETDURATION:7\n#EXT-X-VERSION:3\n#EXT-X-MEDIA-SEQUENCE:25316\n#EXT-X-PROGRAM-DATE-TIME:2026-12-29T16:51:33Z\n#EXTINF:5.400,\n2026/12/29/16/51/33-05400.ts\n#EXTINF:5.400,\n2026/12/29/16/51/39-05400.ts\n#EXTINF:5.400,\n2026/12/29/16/51/44-05400.ts\n#EXTINF:5.400,\n2026/12/29/16/51/50-05400.ts\n",
+    "HEAD 200 video/MP2T 3928448 http://85.11.189.178:8080/bTV/tracks-v1a1/2026/12/29/16/51/50-05400.ts | HTTP/1.1 200\nConnection: close\nDate: Tue, 29 Dec 2026 16:52:01 GMT\nContent-Length: 3928448\nServer: Streamer 21.03\nX-Route-Time: 330\nX-Run-Time: 66\nAccess-Control-Allow-Origin: *\nAccess-Control-Allow-Methods: GET, PUT, DELETE, OPTIONS\nAccess-Control-Expose-Headers: Server, range, X-Run-Time, Content-Length, Location\nAccess-Control-Allow-Headers: x-v",
+    "HEAD 200 video/MP2T 3928448 http://85.11.189.178:8080/bTV/tracks-v1a1/2026/12/29/16/51/50-05400.ts | HTTP/1.1 200\nConnection: close\nDate: Tue, 29 Dec 2026 16:52:01 GMT\nContent-Length: 3928448\nServer: Streamer 21.03\nX-Route-Time: 258\nX-Run-Time: 61\nAccess-Control-Allow-Origin: *\nAccess-Control-Allow-Methods: GET, PUT, DELETE, OPTIONS\nAccess-Control-Expose-Headers: Server, range, X-Run-Time, Content-Length, Location\nAccess-Control-Allow-Headers: x-v",
+    "HEAD 200 video/MP2T 3928448 http://85.11.189.178:8080/bTV/tracks-v1a1/2026/12/29/16/51/50-05400.ts | HTTP/1.1 200\nConnection: close\nDate: Tue, 29 Dec 2026 16:52:01 GMT\nContent-Length: 3928448\nServer: Streamer 21.03\nX-Route-Time: 325\nX-Run-Time: 57\nAccess-Control-Allow-Origin: *\nAccess-Control-Allow-Methods: GET, PUT, DELETE, OPTIONS\nAccess-Control-Expose-Headers: Server, range, X-Run-Time, Content-Length, Location\nAccess-Control-Allow-Headers: x-v"
+   ]
   },
   {
    "ulke": "TR",
    "adres": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8",
    "durum": "engelli",
    "neden": "",
-   "ev": true
+   "ev": true,
+   "iz": []
   },
   {
    "ulke": "TR",
    "adres": "https://parsa-tv.ya267961.workers.dev/Euro-Star",
    "durum": "acik",
    "neden": "",
-   "ev": true
+   "ev": true,
+   "iz": [
+    "GET 302 None 0 https://parsa-tv.ya267961.workers.dev/Euro-Star | HTTP/1.1 302\nDate: Tue, 29 Dec 2026 16:52:08 GMT\nContent-Length: 0\nConnection: close\nLocation: https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live/playlist.m3u8?st=CGk2ZLENHuNGhPgix-OE5g&e=1798649337\nReport-To: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=nyRh%2BADmVXRxbinm8YWQMMRC3NyUXk",
+    "GET 302 None 0 https://parsa-tv.ya267961.workers.dev/Euro-Star | HTTP/1.1 302\nDate: Tue, 29 Dec 2026 16:52:08 GMT\nContent-Length: 0\nConnection: close\nLocation: https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live/playlist.m3u8?st=CGk2ZLENHuNGhPgix-OE5g&e=1798649337\nReport-To: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=jFEeJvc1TioXXxShM0OKJNNNseReIDmy",
+    "GET 302 None 0 https://parsa-tv.ya267961.workers.dev/Euro-Star | HTTP/1.1 302\nDate: Tue, 29 Dec 2026 16:52:08 GMT\nContent-Length: 0\nConnection: close\nLocation: https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live/playlist.m3u8?st=CGk2ZLENHuNGhPgix-OE5g&e=1798649337\nReport-To: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2BBiVvOLUXtrJ4KBtrn%2FBI8JIlD%2",
+    "GET 200 application/vnd.apple.mpegurl None https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live/playlist.m3u8?st=CGk2ZLENHuNGhPgix-OE5g&e=1798649337 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=7676566,CODECS=\"avc1.42c01f,mp4a.40.2\",RESOLUTION=1280x720\nchunklist.m3u8?st=CGk2ZLENHuNGhPgix-OE5g&e=1798649337\n",
+    "GET 200 application/vnd.apple.mpegurl None https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live/playlist.m3u8?st=CGk2ZLENHuNGhPgix-OE5g&e=1798649337 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=7676566,CODECS=\"avc1.42c01f,mp4a.40.2\",RESOLUTION=1280x720\nchunklist.m3u8?st=CGk2ZLENHuNGhPgix-OE5g&e=1798649337\n",
+    "GET 200 application/vnd.apple.mpegurl None https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live/playlist.m3u8?st=CGk2ZLENHuNGhPgix-OE5g&e=1798649337 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=7676566,CODECS=\"avc1.42c01f,mp4a.40.2\",RESOLUTION=1280x720\nchunklist.m3u8?st=CGk2ZLENHuNGhPgix-OE5g&e=1798649337\n",
+    "GET 200 application/vnd.apple.mpegurl None https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live/chunklist.m3u8?st=CGk2ZLENHuNGhPgix-OE5g&e=1798649337 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:10\n#EXT-X-MEDIA-SEQUENCE:35853\n#EXT-X-DISCONTINUITY-SEQUENCE:0\n#EXTINF:10.0,\nmedia-uheknakbf_35853.ts?st=CGk2ZLENHuNGhPgix-OE5g&e=1798649337\n#EXTINF:10.0,\nmedia-uheknakbf_35854.ts?st=CGk2ZLENHuNGhPgix-OE5g&e=1798649337\n#EXTINF:10.0,\nmedia-uheknakbf_35855.ts?st=CGk2ZLENHuNGhPgix-OE5g&e=1798649337\n",
+    "GET 200 application/vnd.apple.mpegurl None https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live/chunklist.m3u8?st=CGk2ZLENHuNGhPgix-OE5g&e=1798649337 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:10\n#EXT-X-MEDIA-SEQUENCE:35853\n#EXT-X-DISCONTINUITY-SEQUENCE:0\n#EXTINF:10.0,\nmedia-uheknakbf_35853.ts?st=CGk2ZLENHuNGhPgix-OE5g&e=1798649337\n#EXTINF:10.0,\nmedia-uheknakbf_35854.ts?st=CGk2ZLENHuNGhPgix-OE5g&e=1798649337\n#EXTINF:10.0,\nmedia-uheknakbf_35855.ts?st=CGk2ZLENHuNGhPgix-OE5g&e=1798649337\n",
+    "GET 200 application/vnd.apple.mpegurl None https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live/chunklist.m3u8?st=CGk2ZLENHuNGhPgix-OE5g&e=1798649337 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:10\n#EXT-X-MEDIA-SEQUENCE:35853\n#EXT-X-DISCONTINUITY-SEQUENCE:0\n#EXTINF:10.0,\nmedia-uheknakbf_35853.ts?st=CGk2ZLENHuNGhPgix-OE5g&e=1798649337\n#EXTINF:10.0,\nmedia-uheknakbf_35854.ts?st=CGk2ZLENHuNGhPgix-OE5g&e=1798649337\n#EXTINF:10.0,\nmedia-uheknakbf_35855.ts?st=CGk2ZLENHuNGhPgix-OE5g&e=1798649337\n"
+   ]
   },
   {
    "ulke": "TR",
    "adres": "https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8",
-   "durum": "acik",
-   "neden": "",
-   "ev": true
+   "durum": "kapali",
+   "neden": "liste geliyor ama görüntü gelmiyor (404)",
+   "ev": true,
+   "iz": [
+    "GET 200 application/x-mpegURL 276 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-INDEPENDENT-SEGMENTS\n#EXT-X-STREAM-INF:BANDWIDTH=563200,AVERAGE-BANDWIDTH=545600,CODECS=\"avc1.64001e,mp4a.40.2\",RESOLUTION=640x360,FRAME-RATE=25.000\nmaster_360.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1742400,AVERAGE-BANDWIDTH=1680800,CODECS=\"avc1.64001e,mp4a.40.2\",RESOLUTION=854x480,FRAME-RATE=25.000\nmaster_480.m3u8\n#EXT-X-",
+    "GET 200 application/x-mpegURL 276 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-INDEPENDENT-SEGMENTS\n#EXT-X-STREAM-INF:BANDWIDTH=563200,AVERAGE-BANDWIDTH=545600,CODECS=\"avc1.64001e,mp4a.40.2\",RESOLUTION=640x360,FRAME-RATE=25.000\nmaster_360.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1742400,AVERAGE-BANDWIDTH=1680800,CODECS=\"avc1.64001e,mp4a.40.2\",RESOLUTION=854x480,FRAME-RATE=25.000\nmaster_480.m3u8\n#EXT-X-",
+    "GET 200 application/x-mpegURL 276 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-INDEPENDENT-SEGMENTS\n#EXT-X-STREAM-INF:BANDWIDTH=563200,AVERAGE-BANDWIDTH=545600,CODECS=\"avc1.64001e,mp4a.40.2\",RESOLUTION=640x360,FRAME-RATE=25.000\nmaster_360.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1742400,AVERAGE-BANDWIDTH=1680800,CODECS=\"avc1.64001e,mp4a.40.2\",RESOLUTION=854x480,FRAME-RATE=25.000\nmaster_480.m3u8\n#EXT-X-",
+    "GET 200 application/x-mpegURL 36238 https://tv-trtbelgesel.medya.trt.com.tr/master_360.m3u8 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:7\n#EXT-X-MEDIA-SEQUENCE:202333\n#EXT-X-DISCONTINUITY-SEQUENCE:8\n#EXTINF:6.00000,\nmaster_360_primary_202333.ts\n#EXTINF:6.00000,\nmaster_360_primary_202334.ts\n#EXTINF:6.00000,\nmaster_360_primary_202335.ts\n#EXTINF:6.00000,\nmaster_360_primary_202336.ts\n#EXTINF:6.00000,\nmaster_360_primary_202337.ts\n#EXTINF:6.",
+    "GET 200 application/x-mpegURL 36238 https://tv-trtbelgesel.medya.trt.com.tr/master_360.m3u8 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:7\n#EXT-X-MEDIA-SEQUENCE:202333\n#EXT-X-DISCONTINUITY-SEQUENCE:8\n#EXTINF:6.00000,\nmaster_360_primary_202333.ts\n#EXTINF:6.00000,\nmaster_360_primary_202334.ts\n#EXTINF:6.00000,\nmaster_360_primary_202335.ts\n#EXTINF:6.00000,\nmaster_360_primary_202336.ts\n#EXTINF:6.00000,\nmaster_360_primary_202337.ts\n#EXTINF:6.",
+    "GET 200 application/x-mpegURL 36238 https://tv-trtbelgesel.medya.trt.com.tr/master_360.m3u8 | #EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:7\n#EXT-X-MEDIA-SEQUENCE:202333\n#EXT-X-DISCONTINUITY-SEQUENCE:8\n#EXTINF:6.00000,\nmaster_360_primary_202333.ts\n#EXTINF:6.00000,\nmaster_360_primary_202334.ts\n#EXTINF:6.00000,\nmaster_360_primary_202335.ts\n#EXTINF:6.00000,\nmaster_360_primary_202336.ts\n#EXTINF:6.00000,\nmaster_360_primary_202337.ts\n#EXTINF:6.",
+    "HEAD 404 application/json 81 https://tv-trtbelgesel.medya.trt.com.tr/master_360_primary_202546.ts | HTTP/1.1 404\nContent-Type: application/json\nContent-Length: 81\nConnection: close\nx-served-by: origin-server-64fdbd5fc9-4rkvb\nx-lb-tried-servers: 10.4.2.176:8080,10.4.26.223:8080\nX-MSL-Req-ID: 5966f195fd041a667a8df9d6ebd46e9f\nExpires: Tue, 29 Dec 2026 16:52:22 GMT\nCache-Control: max-age=0, no-cache, no-store\nPragma: no-cache\nDate: Tue, 29 Dec 2026 1",
+    "HEAD 404 application/json 81 https://tv-trtbelgesel.medya.trt.com.tr/master_360_primary_202546.ts | HTTP/1.1 404\nContent-Type: application/json\nContent-Length: 81\nConnection: close\nx-served-by: origin-server-64fdbd5fc9-4rkvb\nx-lb-tried-servers: 10.4.2.176:8080,10.4.26.223:8080\nX-MSL-Req-ID: 5966f195fd041a667a8df9d6ebd46e9f\nExpires: Tue, 29 Dec 2026 16:52:22 GMT\nCache-Control: max-age=0, no-cache, no-store\nPragma: no-cache\nDate: Tue, 29 Dec 2026 1",
+    "HEAD 404 application/json 81 https://tv-trtbelgesel.medya.trt.com.tr/master_360_primary_202546.ts | HTTP/1.1 404\nContent-Type: application/json\nContent-Length: 81\nConnection: close\nx-served-by: origin-server-64fdbd5fc9-4rkvb\nx-lb-tried-servers: 10.4.2.176:8080,10.4.26.223:8080\nX-MSL-Req-ID: 5966f195fd041a667a8df9d6ebd46e9f\nExpires: Tue, 29 Dec 2026 16:52:22 GMT\nCache-Control: max-age=0, no-cache, no-store\nPragma: no-cache\nDate: Tue, 29 Dec 2026 1"
+   ]
   },
   {
    "ulke": "DE",
    "adres": "https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8",
    "durum": "engelli",
    "neden": "",
-   "ev": true
+   "ev": true,
+   "iz": []
   }
  ]
 }
