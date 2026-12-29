@@ -1,0 +1,31 @@
+name: Ulkeden deneme sinamasi (Canli TV)
+
+# scripts/ulke_dene.py degisince ya da elle calistirilinca, sonucu bilinen adresleri o ulkelerden dener.
+on:
+  push:
+    branches: [main]
+    paths: ["scripts/ulke_dene.py"]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  dene:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dene
+        env:
+          GLOBALPING_TOKEN: ${{ secrets.GLOBALPING_TOKEN }}
+        run: python3 scripts/ulke_dene.py
+      - name: Sonucu kaydet
+        run: |
+          git config user.name "kanal-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add scripts/ulke_deneme_sonuc.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Canli TV: ulkeden deneme sonucu"
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep $((i*5)); done
+          exit 1

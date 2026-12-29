@@ -21,6 +21,7 @@ import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import kanal_kontrol as KK  # noqa: E402
+import ulke_dene as UD  # noqa: E402
 
 SUPA = "https://njovzzztvxdmrqlfrcvo.supabase.co/rest/v1/rpc/ks_kanal_sorun_ozet"
 ANON = os.environ.get("SUPABASE_ANON") or "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5qb3Z6enp0dnhkbXJxbGZyY3ZvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODQwMjQ1ODUsImV4cCI6MjA5OTYwMDU4NX0.CyqsTEx_XjqmDkN9KzdHmQjmfuE45q9rUONIAniTPPE"
@@ -309,6 +310,81 @@ def tr_yedek_adres(tid, ad, dene=None, iptv=None, tahmin=None, sil=(), basa=Fals
     return yeni
 
 
+# --- 29.12.26 (Bekir: "sanki o ülkedeymişiz gibi denesin"): bildirimin geldiği ülkeden gerçek deneme (ulke_dene.py) ---
+DUNYA = "https://iptv-org.github.io/iptv/index.country.m3u"   # uygulamanın dünya listesi (kendi listemizde olmayan kanallar)
+_dunya = []
+
+
+def dunya_listesi():
+    if not _dunya:
+        try:
+            q = urllib.request.Request(DUNYA, headers={"User-Agent": KK.UA})
+            _dunya.append(urllib.request.urlopen(q, timeout=60).read().decode("utf-8", "ignore"))
+        except Exception as e:
+            print("Dünya listesi okunamadı:", e, flush=True)
+            _dunya.append("")
+    return _dunya[0]
+
+
+def gizli_kanallar(metin):
+    """Bilerek kapatılan (yalnız gizleme satırı olan, görünür satırı olmayan) kanalların kimlikleri."""
+    def kimlik(on):
+        return {m.lower().split("@")[0] for m in re.findall(r'^' + re.escape(on) + r'#EXTINF[^\n]*?tvg-id="([^"]+)"', metin, re.M)}
+    adresli = {m.lower().split("@")[0] for m in
+               re.findall(r'^#KAPALI\|#EXTINF[^\n]*?tvg-id="([^"]+)"[^\n]*\n(?:#KAPALI\|)?https?://', metin, re.M)}
+    return kimlik("#KAPALI|") - kimlik("") - adresli
+
+
+def kanal_adresleri(tid, liste=None, dunya=None):
+    """Kanalın denenecek adresleri [(adres, referer)]: önce kendi listemiz, orada yoksa dünya listesi. YouTube hariç."""
+    tid = (tid or "").lower().split("@")[0]
+    for kaynak in (lambda: liste if liste is not None else open(KK.M3U, encoding="utf-8").read(), dunya or dunya_listesi):
+        out, ref, bizim = [], None, False
+        for l in kaynak().split("\n"):
+            l = l.strip()
+            if l.startswith("#EXTINF"):
+                bizim = (re.search(r'tvg-id="([^"]*)"', l) or [None, ""])[1].lower().split("@")[0] == tid
+                ref = (re.search(r'http-referrer="([^"]*)"', l) or [None, None])[1]
+            elif bizim and l.startswith("http"):
+                if "youtube.com/" not in l and l not in [x[0] for x in out]:
+                    out.append((l, ref))
+                bizim = False
+        if out:
+            return out[:4]
+    return []
+
+
+def deneme_ulkeleri(t):
+    """Bildirimlerin geldiği ülkeler (en çok 2, çoktan aza). Türkiye'den bildirim varsa Türkiye de denenir."""
+    out = [u for u, _ in re.findall(r"([A-Z]{2}) (\d+)", t.get("ulke_metin") or "")]
+    return (["TR"] + out if tr_sorunlu_mu(t) else out or ["TR"])[:2]
+
+
+def ulkeden_dene(t, dene=None, adresler=None):
+    """→ (e-posta satırları, {ülke: {adres: durum}})"""
+    dene = dene or UD.dene
+    satir, sonuc = "", {}
+    ad = adresler if adresler is not None else kanal_adresleri(t["kanal"])
+    for u in deneme_ulkeleri(t) if ad else []:
+        r = [(a,) + tuple(dene(a, u, ref)) for a, ref in ad]
+        sonuc[u] = {a: d for a, d, _ in r}
+        satir += f"  - 🌍 **{u}** ülkesinden deneme: " + "; ".join(f"{i}. adres {UD.metin(d, n)}" for i, (a, d, n) in enumerate(r, 1)) + "\n"
+        ds = [d for _, d, _ in r]
+        if "acik" in ds and ds[0] in ("kapali", "engelli"):
+            satir += "    - Öndeki adres açılmıyor, arkadaki açılıyor: kanal geç açılır. Claude'a söyle, sırası düzeltilsin.\n"
+        elif all(d == "engelli" for d in ds):
+            satir += "    - Yayıncı bu ülkeyi kapatmış; adres değiştirmek çözmez.\n"
+    return satir, sonuc
+
+
+def ulkeli_dene(ulke, dene=None, ulkeden=None):
+    """Yedek aday denemesi: adres bildirimin geldiği ülkeden denenir; denenemezse eskisi gibi robotun kendi sonucu geçer."""
+    def f(u):
+        d, n = (ulkeden or UD.dene)(u, ulke)
+        return ("ok", n) if d == "acik" else ("kapali", n) if d in ("kapali", "engelli") else (dene or KK.dene)(u)
+    return f
+
+
 def main():
     try:
         satirlar = ozet_al()
@@ -343,7 +419,8 @@ def main():
             ana.append({"kanal": k, "ad": x.get("ad") or "", "son30": 0, "son24": x["kisi"], "tr30": 0, "tr24": x["kisi"],
                         "yd30": 0, "yd24": 0, "tur": "tekrar",
                         "neden": f"düzeltmeden 1 saat sonra son 60 dakikada hâlâ {x['kisi']} kişi açamıyor"})
-    ana = [t for t in ana if t["kanal"].lower().split("@")[0] not in YALNIZ_YT]
+    atla = YALNIZ_YT | gizli_kanallar(open(KK.M3U, encoding="utf-8").read())   # bilerek kapatılanlar için bildirim yapılmaz
+    ana = [t for t in ana if t["kanal"].lower().split("@")[0] not in atla]
     for t in ana:
         if t["kanal"] in ulkeler:
             t["ulke_metin"] = ulkeler[t["kanal"]]["ulke_metin"]
@@ -368,10 +445,20 @@ def main():
         govde += f"\n- **{t['ad'] or t['kanal']}** ({t['tur']}) — {t['neden']}. Türkiye {t['son24']-t['yd24'] if t['tur'] != 'yurt dışı' else 0}, yurt dışı {t['yd24']} (24 saat/3 gün)\n"
         if t.get("ulke_metin"):
             govde += f"  - Ülkelere göre (3 gün, farklı kullanıcı): {t['ulke_metin']}\n"
-        if o is None:
+        ulk = {}
+        try:
+            ek_satir, ulk = ulkeden_dene(t)
+            govde += ek_satir
+        except Exception as e:
+            print("Ülkeden deneme yapılamadı:", t["kanal"], e, flush=True)
+        if o is None and not ulk:
             govde += "  - Robot: bu kanalın sunucudan denenecek doğrudan adresi yok (YouTube/yedek). Kanalı elle kontrol et.\n"
+        elif o is None:
+            pass   # kendi listemizde olmayan (dünya listesinden gelen) kanal: ülkeden deneme sonucu yukarıda
         elif o["durum"] == "yenilendi":
             govde += f"  - Robot: eski adres kapalıydı, **yeni adres bulundu ve listeye eklendi**: {o['yeni']}\n"
+        elif o["durum"] in ("acik", "belirsiz") and any(d != "belirsiz" for v in ulk.values() for d in v.values()):
+            pass   # ülkeden gerçek deneme sonucu var; robotun yurt dışından tahmini yazılmaz
         elif o["durum"] == "acik":
             govde += "  - Robot: yurt dışından kanal **açılıyor**; sorun Türkiye'ye özel olabilir (yurt dışına açık, içeride kapalı/token). Telefonda dene.\n"
         elif o["durum"] == "belirsiz":
@@ -382,7 +469,7 @@ def main():
             tekrar = t["tur"] == "tekrar" or tekrar_gerekli(t["kanal"], onb, saatlik, simdi)
             onceki = onb.setdefault("_eklenen", {}).get(t["kanal"], [])
             try:
-                ek = tr_yedek_adres(t["kanal"], t["ad"] or "", sil=onceki if tekrar else (),
+                ek = tr_yedek_adres(t["kanal"], t["ad"] or "", dene=ulkeli_dene(deneme_ulkeleri(t)[0]), sil=onceki if tekrar else (),
                                     basa=(o is not None and o["durum"] not in ("yenilendi", "acik", "belirsiz")),
                                     kotu=onb.setdefault("_kotu", {}).get(t["kanal"], []))
                 if tekrar and onceki:

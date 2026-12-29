@@ -28,6 +28,7 @@ jobs:
         id: kontrol
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GLOBALPING_TOKEN: ${{ secrets.GLOBALPING_TOKEN }}
         run: python3 scripts/kanal_bildirim.py
       - name: Degisiklik varsa kaydet
         run: |
