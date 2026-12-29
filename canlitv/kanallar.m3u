@@ -402,6 +402,13 @@ https://yayin2.canlitv.fun/live/xezertv.stream/playlist.m3u8?hash=62d73cfb044b60
 https://operativmm.az/tvs/space/stream8/index.m3u8
 #EXTINF:-1 tvg-id="SpaceTV.az@SD" group-title="Azerbaijan",Space TV
 https://operativmm.az/tvs/space/stream8/index.m3u8?app=web
+#EXTINF:-1 tvg-id="SpaceTV.az@SD" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36" http-referrer="https://tvstream.az/" group-title="Azerbaijan",Space TV
+https://az.tvstream.az/hls/stream8/stream.m3u8
+# --- Current Time: kanal yayınını yeni sunucusuna taşımış (eski adres buraya yönleniyor); resmî YouTube 24 saat canlı yayını yedek (29 Ara 2026) ---
+#EXTINF:-1 tvg-id="CurrentTimeTV.cz" tvg-logo="https://i.imgur.com/hKo8ApU.png" group-title="Russia",Current Time TV
+https://rferl-ingest.akamaized.net/hls/live/2121657/tvmc05/master.m3u8
+#EXTINF:-1 tvg-id="CurrentTimeTV.cz" group-title="Russia",Current Time TV
+https://www.youtube.com/embed/live_stream?channel=UCBG57608Hukev3d0d-gvLhQ&v=t9Ilev-uk4w
 # --- Toplu ek yedek adresler: Free-TV/IPTV + iptv-org (3 Ara 2026). Kanal başına en çok 7 adres; imzalı/süreli adresler eklenmedi ---
 #EXTINF:-1 tvg-id="Kanal7.tr" group-title="Ulusal",Kanal 7
 https://kanal7.blutv.com/blutv_kanal7_live/live.m3u8
