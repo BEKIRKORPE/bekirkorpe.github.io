@@ -7,7 +7,7 @@ GitHub'ın sunucuları Türkiye dışında olduğu için robotun kendi denemesi 
 (KRT'deki gibi "cevap veriyor ama içi boş" adresler böyle yakalanır).
 
 Sonuç: acik | kapali | engelli (o ülkeye kapalı, 401/403/451) | belirsiz (denenemedi; karar için kullanılmaz)
-Not: Noktaların çoğu veri merkezinde; bir yayın veri merkezlerini engelliyorsa ev kullanıcısında açıldığı hâlde kapalı çıkabilir.
+Önce ev interneti noktaları kullanılır; o ülkede yoksa veri merkezinden denenir ve "kapalı ülke" kararı verilmez (belirsiz).
 Hak: üyeliksiz saatte 250 deneme. 22 Şubat 2027'den sonra ücretsiz üyelik şart: GitHub > Settings > Secrets > GLOBALPING_TOKEN.
 """
 import json
@@ -21,7 +21,8 @@ import urllib.request
 
 API = "https://api.globalping.io/v1/measurements"
 NOKTA = 3              # ülke başına kaç bilgisayardan denenir
-HAK = [60]             # bir çalışmada en çok bu kadar deneme (nokta sayısı kadar düşer)
+HAK = [90]             # bir çalışmada en çok bu kadar deneme (nokta sayısı kadar düşer)
+_evsiz = set()         # ev interneti noktası olmayan ülkeler
 _dur = [""]            # servis "hak doldu / üyelik gerekli" derse o çalışmada bir daha sorulmaz
 
 
@@ -35,8 +36,8 @@ def _istek(url, veri=None):
         return json.load(c)
 
 
-def _olc(url, ulke, basliklar, istek):
-    """→ [(kod, gövde, yönlendirme)] ya da neden (str)"""
+def _olc(url, ulke, basliklar, istek, yontem="GET"):
+    """→ [(kod, gövde, yönlendirme, ev interneti mi)] ya da neden (str). Önce ev interneti noktaları, o ülkede yoksa hepsi."""
     if _dur[0]:
         return _dur[0]
     if HAK[0] < NOKTA:
@@ -44,7 +45,7 @@ def _olc(url, ulke, basliklar, istek):
     p = urllib.parse.urlsplit(url)
     if p.scheme not in ("http", "https") or not p.hostname:
         return "adres denenemez"
-    rq = {"method": "GET", "path": p.path or "/"}
+    rq = {"method": yontem, "path": p.path or "/"}
     if p.query:
         rq["query"] = p.query
     if basliklar:
@@ -54,8 +55,18 @@ def _olc(url, ulke, basliklar, istek):
         sec["port"] = p.port
     HAK[0] -= NOKTA
     try:
-        m = istek(API, {"type": "http", "target": p.hostname, "locations": [{"country": ulke}], "limit": NOKTA,
-                        "measurementOptions": sec})
+        veri = {"type": "http", "target": p.hostname, "limit": NOKTA, "measurementOptions": sec,
+                "locations": [{"country": ulke, "tags": ["eyeball-network"]}]}
+        try:
+            if ulke in _evsiz:
+                veri["locations"] = [{"country": ulke}]
+            m = istek(API, veri)
+        except urllib.error.HTTPError as e:
+            if e.code != 422 or ulke in _evsiz:
+                raise
+            _evsiz.add(ulke)
+            veri["locations"] = [{"country": ulke}]
+            m = istek(API, veri)
         son = time.time() + 20
         while True:
             time.sleep(1.5)
@@ -77,11 +88,12 @@ def _olc(url, ulke, basliklar, istek):
     out = []
     for r in s.get("results", []):
         t = r.get("result", {})
+        ev = "eyeball-network" in (r.get("probe", {}).get("tags") or [])
         if t.get("status") == "finished":
             y = next((v for k, v in (t.get("headers") or {}).items() if k.lower() == "location"), None)
-            out.append((t.get("statusCode") or 0, t.get("rawBody") or "", y[0] if isinstance(y, list) and y else y))
+            out.append((t.get("statusCode") or 0, t.get("rawBody") or "", y[0] if isinstance(y, list) and y else y, ev))
         elif t.get("status") == "failed":
-            out.append((0, "", None))      # bağlanamadı
+            out.append((0, "", None, ev))      # bağlanamadı
         # "offline": bilgisayar o an kapalı → sayılmaz
     return out or "deneme noktaları cevap vermedi"
 
@@ -92,18 +104,20 @@ def _adim(url, ulke, basliklar, istek):
         s = _olc(url, ulke, basliklar, istek)
         if isinstance(s, str):
             return "belirsiz", s, "", url
-        iyi = next((g for k, g, y in s if 200 <= k < 300 and "#EXTM3U" in g[:2000]), None)
+        iyi = next((g for k, g, y, _ in s if 200 <= k < 300 and "#EXTM3U" in g[:2000]), None)
         if iyi is not None:
             return "acik", "", iyi, url
-        yon = next((y for k, g, y in s if k in (301, 302, 303, 307, 308) and y), None)
+        yon = next((y for k, g, y, _ in s if k in (301, 302, 303, 307, 308) and y), None)
         if not yon:
             break
         url = urllib.parse.urljoin(url, yon)
-    kodlar = [k for k, _, _ in s]
+    kodlar = [k for k, _, _, _ in s]
     if any(k in (429, 500, 502, 503, 504) for k in kodlar):
         return "belirsiz", "sunucu yoğun", "", url
     if any(k in (401, 403, 451) for k in kodlar):
-        return "engelli", "", "", url
+        if any(k in (401, 403, 451) and ev for k, _, _, ev in s):
+            return "engelli", "", "", url
+        return "belirsiz", "veri merkezinden denendi, yayın bunu engelliyor; evden açılabilir", "", url
     if any(200 <= k < 300 for k in kodlar):
         return "kapali", "yayın yerine başka bir sayfa geliyor", "", url
     return "kapali", "sunucuya bağlanılamıyor" if not any(kodlar) else f"adres yok ({max(kodlar)})", "", url
@@ -120,11 +134,31 @@ def dene(url, ulke, referer=None, istek=_istek):
     if ic is None:
         return ("belirsiz", "liste kısaltıldı") if len(g) >= 9900 else ("kapali", "listenin içi boş")
     if any(x.startswith("#EXTINF") for x in satir) and ".m3u8" not in ic:
-        return "acik", ""                     # doğrudan yayın parçaları
-    d, n, g, _ = _adim(urllib.parse.urljoin(son, ic), ulke, b, istek)
-    if d == "acik" and not re.search(r"^[^#\s]", g, re.M):
-        return "kapali", "yayın boş"
+        return _parca(son, g, ulke, b, istek)                     # doğrudan yayın parçaları
+    d, n, g, son = _adim(urllib.parse.urljoin(son, ic), ulke, b, istek)
+    if d == "acik":
+        return _parca(son, g, ulke, b, istek)
     return (d, n) if d != "kapali" else (d, "liste geliyor ama içindeki yayın açılmıyor")
+
+
+def _parca(url, g, ulke, b, istek):
+    """Yayının son görüntü parçası gerçekten geliyor mu? (Euro Star: listeler geliyordu ama görüntü gelmiyordu)"""
+    p = [x.strip() for x in g.splitlines() if x.strip() and not x.strip().startswith("#")]
+    if not p:
+        return "kapali", "yayın boş"
+    if "#EXT-X-ENDLIST" in g:
+        return "kapali", "canlı yayın değil, bitmiş kayıt"
+    # gövde 10.000 karakterde kesilmiş olabilir: son satır yarım kalmasın
+    u = urllib.parse.urljoin(url, p[-2] if len(g) >= 9900 and len(p) > 1 else p[-1])
+    s = _olc(u, ulke, b, istek, "HEAD")
+    if isinstance(s, str):
+        return "belirsiz", "liste geliyor, görüntü denenemedi: " + s
+    k = [x[0] for x in s]
+    if any(200 <= x < 400 for x in k):
+        return "acik", ""
+    if any(x in (400, 405, 501) for x in k):   # sunucu HEAD sorgusunu tanımıyor
+        return "acik", "görüntü ayrıca doğrulanamadı"
+    return "kapali", f"liste geliyor ama görüntü gelmiyor ({max(k) or 'bağlantı yok'})"
 
 
 METIN = {"acik": "✅ açılıyor", "kapali": "❌ açılmıyor", "engelli": "🚫 bu ülkeye kapalı", "belirsiz": "❔ denenemedi"}
@@ -134,7 +168,8 @@ def metin(durum, neden):
     return METIN[durum] + (f" ({neden})" if neden else "")
 
 
-DENEME = [("TR", "https://tv8-live.daioncdn.net/tv8/tv8.m3u8"), ("DE", "https://tv8-live.daioncdn.net/tv8/tv8.m3u8"),
+DENEME = [("TR", "https://tv8-live.daioncdn.net/tv8/tv8.m3u8"), ("TR", "https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3"),
+          ("DE", "https://tv8-live.daioncdn.net/tv8/tv8.m3u8"),
           ("AZ", "https://tv8-live.daioncdn.net/tv8/tv8.m3u8"),
           ("AZ", "https://operativmm.az/tvs/space/stream8/index.m3u8"), ("AZ", "https://az.tvstream.az/hls/stream8/stream.m3u8"),
           ("RU", "https://rferl-ingest.akamaized.net/hls/live/2121657/tvmc05/master.m3u8"),
@@ -144,11 +179,11 @@ DENEME = [("TR", "https://tv8-live.daioncdn.net/tv8/tv8.m3u8"), ("DE", "https://
           ("DE", "https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8")]
 
 if __name__ == "__main__":   # python3 scripts/ulke_dene.py DE https://... | adres verilmezse sonucu bilinen adreslerle kendini sınar
-    HAK[0] = 150
+    HAK[0] = 200
     son = []
     for ul, u in [(sys.argv[1], x) for x in sys.argv[2:]] or DENEME:
         d, n = dene(u, ul, "https://tvstream.az/" if "tvstream.az" in u else None)
-        son.append(dict(ulke=ul, adres=u, durum=d, neden=n))
+        son.append(dict(ulke=ul, adres=u, durum=d, neden=n, ev=ul not in _evsiz))
         print(ul, metin(d, n), u, flush=True)
     json.dump(dict(zaman=time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), sonuc=son),
               open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ulke_deneme_sonuc.json"), "w", encoding="utf-8"),
