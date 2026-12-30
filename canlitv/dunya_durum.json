@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-30 02:16 UTC",
+ "kontrol": "2026-12-30 09:54 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 11,
@@ -12,18 +12,18 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 220,
+   "acik": 222,
    "belirsiz": 131,
-   "kapali": 41
+   "kapali": 39
   },
   "Kazakistan": {
-   "acik": 14,
-   "belirsiz": 4,
+   "acik": 13,
+   "belirsiz": 5,
    "kapali": 1
   },
   "Türkmenistan": {
-   "acik": 9,
-   "belirsiz": 0,
+   "acik": 1,
+   "belirsiz": 8,
    "kapali": 0
   },
   "Kırgızistan": {
@@ -51,15 +51,15 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "5 minut tishiny (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "6 TV Gorlovka (720p) [Geo-blocked]"
   },
   {
    "ulke": "Rusya",
    "ad": "555 (720p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Balabol (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -72,10 +72,6 @@
   {
    "ulke": "Rusya",
    "ad": "Channel 8 (Russia) (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "City Eden KinoAction [Not 24/7]"
   },
   {
    "ulke": "Rusya",
@@ -96,10 +92,6 @@
   {
    "ulke": "Rusya",
    "ad": "First Music Channel Russia (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "FON TV (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -131,11 +123,15 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Nasha Tema (1080p)"
+   "ad": "Nevskiy (1080p)"
   },
   {
    "ulke": "Rusya",
    "ad": "Nostalgia (Russia) (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Novorossiya TV (1080p) [Geo-blocked]"
   },
   {
    "ulke": "Rusya",
@@ -144,10 +140,6 @@
   {
    "ulke": "Rusya",
    "ad": "Perviy otdel (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Pes (1080p)"
   },
   {
    "ulke": "Rusya",
