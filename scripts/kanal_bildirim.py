@@ -117,6 +117,33 @@ def saatlik_al():
         return {x["kanal"]: x for x in json.load(r)}
 
 
+# 30.12.26: ülkede bilerek gizlenmiş kanallar (ks_kanal_ulke_gizli) bildirim listesinden çıkarılır
+SUPA_GIZLI = "https://njovzzztvxdmrqlfrcvo.supabase.co/rest/v1/rpc/ks_kanal_ulke_gizli"
+
+
+def ulke_gizli_kanallar(ulke):
+    req = urllib.request.Request(SUPA_GIZLI, data=json.dumps({"p_app": APP, "p_ulke": ulke}).encode(), method="POST",
+                                 headers={"apikey": ANON, "Authorization": "Bearer " + ANON, "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        metin = json.load(r) or ""
+    return {x.strip().lower().split("@")[0].split(".")[0] for x in metin.split("\n") if x.strip()}
+
+
+def gizli_ulke_cikar(satirlar):
+    cache, out = {}, []
+    for r in satirlar:
+        u = r.get("ulke") or ""
+        if u not in cache:
+            try:
+                cache[u] = ulke_gizli_kanallar(u)
+            except Exception as e:
+                cache[u] = set()
+                print("Ülke gizli listesi okunamadı:", u, e, flush=True)
+        if r["kanal"].lower().split("@")[0].split(".")[0] not in cache[u]:
+            out.append(r)
+    return out
+
+
 def ulke_ozet_al():
     req = urllib.request.Request(SUPA_ULKE, data=json.dumps({"p_app": APP}).encode(), method="POST",
                                  headers={"apikey": ANON, "Authorization": "Bearer " + ANON, "Content-Type": "application/json"})
@@ -397,7 +424,7 @@ def main():
     except Exception:
         onb = {}
     try:
-        ulkeler = {g["kanal"]: g for g in ulke_tetikler(ulke_ozet_al())}
+        ulkeler = {g["kanal"]: g for g in ulke_tetikler(gizli_ulke_cikar(ulke_ozet_al()))}
     except Exception as e:
         ulkeler = {}
         print("Ülke bildirimleri okunamadı:", e, flush=True)
