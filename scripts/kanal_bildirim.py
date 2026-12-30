@@ -433,7 +433,13 @@ def main():
         print("Eşiği aşan yeni kanal yok.", flush=True)
         return
     # 30.12.26 (Bekir): yurt dışı deneme hakkı saatlik sınırlı; en çok yurt dışı bildirimi olan kanal önce denensin
-    yeni.sort(key=lambda t: (-t.get("yd24", 0), -t.get("son24", 0)))
+    # 30.12.26: talep sırası (14 günlük deneme sayısı, scripts/talep_sirasi.json); listede olmayanlar sona
+    try:
+        talep = json.load(open(os.path.join(KK.ROOT, "scripts", "talep_sirasi.json"), encoding="utf-8")).get("sira", {})
+    except Exception:
+        talep = {}
+    yeni.sort(key=lambda t: (-talep.get(t["kanal"].lower().split("@")[0].split(".")[0], 0),
+                             -t.get("yd24", 0), -t.get("son24", 0)))
     print("Eşik aşıldı:", [t["kanal"] for t in yeni], flush=True)
     sonuc = {}
     try:
@@ -449,7 +455,14 @@ def main():
             govde += f"  - Ülkelere göre (3 gün, farklı kullanıcı): {t['ulke_metin']}\n"
         ulk = {}
         try:
-            ek_satir, ulk = ulkeden_dene(t)
+            # 30.12.26: yurt dışında son 24 saatte ilk adresi açılmış kanal yeniden denenmez (kota tasarrufu)
+            acik_son = onb.setdefault("_yd_acik", {}).get(t["kanal"])
+            if t["tur"] == "yurt dışı" and acik_son and (simdi - datetime.datetime.fromisoformat(acik_son)).total_seconds() < 86400:
+                ek_satir, ulk = "  - Robot: bu kanal yurt dışında son 24 saatte açıldığı için ülke denemesi atlandı.\n", {"atlandi": {"": "acik"}}
+            else:
+                ek_satir, ulk = ulkeden_dene(t)
+                if any(v and next(iter(v.values())) == "acik" for v in ulk.values()):
+                    onb["_yd_acik"][t["kanal"]] = simdi.isoformat(timespec="seconds")
             govde += ek_satir
         except Exception as e:
             print("Ülkeden deneme yapılamadı:", t["kanal"], e, flush=True)
