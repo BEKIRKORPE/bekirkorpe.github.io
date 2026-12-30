@@ -1,9 +1,9 @@
 {
- "kontrol": "2026-12-30 09:54 UTC",
+ "kontrol": "2026-12-30 18:03 UTC",
  "ulkeler": {
   "Azerbaycan": {
-   "acik": 11,
-   "belirsiz": 9,
+   "acik": 10,
+   "belirsiz": 10,
    "kapali": 1
   },
   "Özbekistan": {
@@ -12,14 +12,14 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 222,
-   "belirsiz": 131,
-   "kapali": 39
+   "acik": 219,
+   "belirsiz": 132,
+   "kapali": 41
   },
   "Kazakistan": {
-   "acik": 13,
+   "acik": 12,
    "belirsiz": 5,
-   "kapali": 1
+   "kapali": 2
   },
   "Türkmenistan": {
    "acik": 1,
@@ -95,6 +95,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "FON TV (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Gulli Girl (576p)"
   },
   {
@@ -123,6 +127,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Nasha Tema (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Nevskiy (1080p)"
   },
   {
@@ -131,15 +139,15 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Novorossiya TV (1080p) [Geo-blocked]"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Patriot (720p)"
   },
   {
    "ulke": "Rusya",
    "ad": "Perviy otdel (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Pes (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -196,6 +204,10 @@
   {
    "ulke": "Rusya",
    "ad": "Volleyball (1080p)"
+  },
+  {
+   "ulke": "Kazakistan",
+   "ad": "Balapan HD (1080p)"
   },
   {
    "ulke": "Kazakistan",
