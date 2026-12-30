@@ -432,6 +432,8 @@ def main():
     if not yeni:
         print("Eşiği aşan yeni kanal yok.", flush=True)
         return
+    # 30.12.26 (Bekir): yurt dışı deneme hakkı saatlik sınırlı; en çok yurt dışı bildirimi olan kanal önce denensin
+    yeni.sort(key=lambda t: (-t.get("yd24", 0), -t.get("son24", 0)))
     print("Eşik aşıldı:", [t["kanal"] for t in yeni], flush=True)
     sonuc = {}
     try:
@@ -465,7 +467,9 @@ def main():
             govde += "  - Robot: yurt dışından denenemedi (Türkiye'ye özel adres). Kullanıcılar açamıyorsa adres değişmiş olabilir; Claude'a yeni adres bulmasını söyle.\n"
         else:
             govde += "  - Robot: **bütün adresler kapalı**, resmî sunucuda yeni adres bulunamadı. Claude'a söyle, yeni adres bulunsun.\n"
-        if (o is None or o["durum"] != "yenilendi") and (tr_sorunlu_mu(t) or t["tur"] in ("tekrar", "yurt dışı")):
+        # 30.12.26: yurt dışı bildirimli kanalın ilk adresi o ülkede zaten açılıyorsa yedek araması (deneme hakkı) yapılmaz
+        yd_acik = t["tur"] == "yurt dışı" and any(v and next(iter(v.values())) == "acik" for v in ulk.values())
+        if (o is None or o["durum"] != "yenilendi") and not yd_acik and (tr_sorunlu_mu(t) or t["tur"] in ("tekrar", "yurt dışı")):
             tekrar = t["tur"] == "tekrar" or tekrar_gerekli(t["kanal"], onb, saatlik, simdi)
             onceki = onb.setdefault("_eklenen", {}).get(t["kanal"], [])
             try:
