@@ -668,6 +668,7 @@ https://live.al-zahratv.com/live/playlist.m3u8
 #EXTINF:-1 tvg-id="MeltemTV.tr" tvg-country="TR" group-title="Yeni",Meltem TV
 https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8
 # ---- Yeni (otomatik) ----
+# ---- Yeni (otomatik) ----
 # --- Robot ek yedekler (yedek_ara.py yazar, elle düzenlemeyin) ---
 #EXTINF:-1 tvg-id="TV4.tr" group-title="Ulusal",TV4
 https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
@@ -706,7 +707,6 @@ https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
 #EXTINF:-1 tvg-id="PowerTV.tr" group-title="Yeni",Power TV
 https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist.m3u8
 # --- Robot ek yedekler sonu ---
-# ---- Yeni (otomatik) ----
 # --- Dünya: kapalı (dunya_kontrol.py yazar, elle düzenlemeyin) ---
 #KAPALI|#EXTINF:-1 tvg-id="AnewZTV.az@SD" tvg-logo="https://i.imgur.com/Lwgdbuu.png" group-title="News",AnewZ TV
 #KAPALI|http://svln.li/anewz.m3u8
@@ -760,6 +760,8 @@ https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist.m3u8
 #KAPALI|http://31.222.235.15/mosfilm/index.m3u8
 #KAPALI|#EXTINF:-1 tvg-id="Muzhskoy.ru@HD" tvg-logo="https://i.imgur.com/xyztpBf.png" group-title="Movies",Muzhskoy HD (1080p)
 #KAPALI|https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
+#KAPALI|#EXTINF:-1 tvg-id="NashaTema.ru@SD" tvg-logo="https://i.imgur.com/67ZVDKW.png" group-title="Outdoor;Travel",Nasha Tema (1080p)
+#KAPALI|https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8
 #KAPALI|#EXTINF:-1 tvg-id="Nevskiy.ru@SD" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/nevski_llive.jpg" group-title="Series",Nevskiy (1080p)
 #KAPALI|https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8
 #KAPALI|#EXTINF:-1 tvg-id="Nostalgia.ru@SD" tvg-logo="https://i.imgur.com/YBdBc0J.png" group-title="Classic",Nostalgia (Russia) (576p)
@@ -794,6 +796,8 @@ https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist.m3u8
 #KAPALI|https://live-3.otcnet.ru/Tiji/index.m3u8
 #KAPALI|#EXTINF:-1 tvg-id="VIVARussia.ru@SD" tvg-logo="https://i.imgur.com/OFhQQCD.png" group-title="Music",VIVA Russia (1080p)
 #KAPALI|https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
+#KAPALI|#EXTINF:-1 tvg-id="Volleyball.ru@SD" tvg-logo="https://smotreshka.server-img.lfstrm.tv/images/media/59/20/592021ab74bddb93907e2b18997215a9.png" group-title="Sports",Volleyball (1080p)
+#KAPALI|https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
 #KAPALI|#EXTINF:-1 tvg-id="Milliy.uz@SD" tvg-logo="https://i.imgur.com/v4FBm26.png" group-title="General",Milliy (480p) [Not 24/7]
 #KAPALI|http://milliy.tv/hls/index.m3u8
 # --- Dünya: kapalı sonu ---

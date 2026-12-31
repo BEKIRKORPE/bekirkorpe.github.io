@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-31 07:23 UTC",
+ "kontrol": "2026-12-31 15:46 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 11,
@@ -12,9 +12,9 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 223,
-   "belirsiz": 131,
-   "kapali": 39
+   "acik": 219,
+   "belirsiz": 133,
+   "kapali": 41
   },
   "Kazakistan": {
    "acik": 12,
@@ -131,6 +131,10 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Nasha Tema (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Nevskiy (1080p)"
   },
   {
@@ -196,6 +200,10 @@
   {
    "ulke": "Rusya",
    "ad": "VIVA Russia (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Volleyball (1080p)"
   },
   {
    "ulke": "Kazakistan",
