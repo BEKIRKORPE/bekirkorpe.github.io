@@ -1,5 +1,5 @@
 {
- "kontrol": "2026-12-31 22:15 UTC",
+ "kontrol": "2027-01-01 03:16 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 11,
@@ -12,14 +12,14 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 224,
-   "belirsiz": 130,
-   "kapali": 39
+   "acik": 227,
+   "belirsiz": 129,
+   "kapali": 38
   },
   "Kazakistan": {
-   "acik": 12,
+   "acik": 11,
    "belirsiz": 5,
-   "kapali": 2
+   "kapali": 3
   },
   "Türkmenistan": {
    "acik": 9,
@@ -51,10 +51,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "5 minut tishiny (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "6 TV Gorlovka (720p) [Geo-blocked]"
   },
   {
@@ -79,7 +75,15 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "DocuBox Russia"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Evrokino (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "FightBox Rossiya"
   },
   {
    "ulke": "Rusya",
@@ -159,10 +163,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Skoraya pomoshch (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Solovyov Live (1080p)"
   },
   {
@@ -191,19 +191,19 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "VIVA Russia (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Volleyball (1080p)"
   },
   {
    "ulke": "Kazakistan",
-   "ad": "RTG int."
+   "ad": "Abai TV (720p)"
   },
   {
    "ulke": "Kazakistan",
-   "ad": "Silk Way Cinema (1080p) [Geo-blocked]"
+   "ad": "Novoe televidenie (720p)"
+  },
+  {
+   "ulke": "Kazakistan",
+   "ad": "RTG int."
   },
   {
    "ulke": "Kırgızistan",
