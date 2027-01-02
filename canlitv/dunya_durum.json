@@ -1,5 +1,5 @@
 {
- "kontrol": "2027-01-02 08:33 UTC",
+ "kontrol": "2027-01-02 15:53 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 11,
@@ -12,14 +12,14 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 147,
-   "belirsiz": 226,
-   "kapali": 20
+   "acik": 219,
+   "belirsiz": 138,
+   "kapali": 36
   },
   "Kazakistan": {
-   "acik": 10,
+   "acik": 11,
    "belirsiz": 5,
-   "kapali": 4
+   "kapali": 3
   },
   "Türkmenistan": {
    "acik": 9,
@@ -43,7 +43,19 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "1HD Music Television (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "2x2 (576p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "555 (720p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Astrahan 24 (720p)"
   },
   {
    "ulke": "Rusya",
@@ -59,19 +71,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Channel 12 (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Dagestan (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "DocuBox Russia"
   },
   {
    "ulke": "Rusya",
-   "ad": "FightBox Rossiya"
+   "ad": "Evrokino (576p)"
   },
   {
    "ulke": "Rusya",
@@ -83,11 +87,27 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "FON TV (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Gulli Girl (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Illusion+ (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Komedia (576p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "LenTV24"
   },
   {
    "ulke": "Rusya",
-   "ad": "Leomax 24 (1080p)"
+   "ad": "Mir Seriala (576p)"
   },
   {
    "ulke": "Rusya",
@@ -99,11 +119,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Nasha Tema (1080p)"
+   "ad": "Nevskiy (1080p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "OSN (1080p)"
+   "ad": "Nostalgia (Russia) (576p)"
   },
   {
    "ulke": "Rusya",
@@ -111,7 +131,27 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Perviy otdel (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Pes (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Radio Shanson (720p) [Not 24/7]"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Retro (576p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "Saphire (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Shef (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -119,15 +159,31 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Tamyr (576p)"
+   "ad": "START Air (1080p)"
   },
   {
-   "ulke": "Kazakistan",
-   "ad": "Balapan HD (1080p)"
+   "ulke": "Rusya",
+   "ad": "STS (576p)"
   },
   {
-   "ulke": "Kazakistan",
-   "ad": "Jibek Joly HD (1080p)"
+   "ulke": "Rusya",
+   "ad": "TiJi (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "TNT4 (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "TNT (Russia) (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "TV-3 (576p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Volleyball (1080p)"
   },
   {
    "ulke": "Kazakistan",
@@ -136,6 +192,10 @@
   {
    "ulke": "Kazakistan",
    "ad": "RTG int."
+  },
+  {
+   "ulke": "Kazakistan",
+   "ad": "Silk Way Cinema (1080p) [Geo-blocked]"
   },
   {
    "ulke": "Kırgızistan",
