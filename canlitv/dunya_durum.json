@@ -1,9 +1,9 @@
 {
- "kontrol": "2027-01-02 15:53 UTC",
+ "kontrol": "2027-01-02 21:13 UTC",
  "ulkeler": {
   "Azerbaycan": {
-   "acik": 11,
-   "belirsiz": 9,
+   "acik": 10,
+   "belirsiz": 10,
    "kapali": 1
   },
   "Özbekistan": {
@@ -12,13 +12,13 @@
    "kapali": 1
   },
   "Rusya": {
-   "acik": 219,
-   "belirsiz": 138,
-   "kapali": 36
+   "acik": 152,
+   "belirsiz": 221,
+   "kapali": 20
   },
   "Kazakistan": {
-   "acik": 11,
-   "belirsiz": 5,
+   "acik": 10,
+   "belirsiz": 6,
    "kapali": 3
   },
   "Türkmenistan": {
@@ -47,18 +47,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "2x2 (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "555 (720p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Astrahan 24 (720p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Cartoon Classics"
   },
   {
@@ -71,11 +59,15 @@
   },
   {
    "ulke": "Rusya",
+   "ad": "Channel 12 (1080p)"
+  },
+  {
+   "ulke": "Rusya",
    "ad": "DocuBox Russia"
   },
   {
    "ulke": "Rusya",
-   "ad": "Evrokino (576p)"
+   "ad": "FightBox Rossiya"
   },
   {
    "ulke": "Rusya",
@@ -87,18 +79,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "FON TV (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Gulli Girl (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Illusion+ (576p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Komedia (576p)"
   },
   {
@@ -107,35 +87,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Mir Seriala (576p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Mosfilm Gold Collection (576p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "Muzhskoy HD (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Nevskiy (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Nostalgia (Russia) (576p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Patriot (720p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Perviy otdel (1080p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Pes (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -151,11 +107,11 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Shef (1080p)"
+   "ad": "Solovyov Live (1080p)"
   },
   {
    "ulke": "Rusya",
-   "ad": "Solovyov Live (1080p)"
+   "ad": "Spas (576p)"
   },
   {
    "ulke": "Rusya",
@@ -163,27 +119,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "STS (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "TiJi (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "TNT4 (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "TNT (Russia) (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "TV-3 (576p)"
-  },
-  {
-   "ulke": "Rusya",
-   "ad": "Volleyball (1080p)"
+   "ad": "Svoyo TV (1080p)"
   },
   {
    "ulke": "Kazakistan",
@@ -191,11 +127,11 @@
   },
   {
    "ulke": "Kazakistan",
-   "ad": "RTG int."
+   "ad": "QazSport (480p) [Geo-blocked]"
   },
   {
    "ulke": "Kazakistan",
-   "ad": "Silk Way Cinema (1080p) [Geo-blocked]"
+   "ad": "RTG int."
   },
   {
    "ulke": "Kırgızistan",
