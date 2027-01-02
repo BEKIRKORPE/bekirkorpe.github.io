@@ -1,5 +1,5 @@
 {
- "kontrol": "2027-01-01 20:31 UTC",
+ "kontrol": "2027-01-02 01:41 UTC",
  "ulkeler": {
   "Azerbaycan": {
    "acik": 11,
@@ -13,13 +13,13 @@
   },
   "Rusya": {
    "acik": 219,
-   "belirsiz": 136,
+   "belirsiz": 135,
    "kapali": 39
   },
   "Kazakistan": {
-   "acik": 10,
+   "acik": 9,
    "belirsiz": 5,
-   "kapali": 4
+   "kapali": 5
   },
   "Türkmenistan": {
    "acik": 9,
@@ -51,7 +51,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "6 TV Gorlovka (720p) [Geo-blocked]"
+   "ad": "5 minut tishiny (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -63,7 +63,7 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Balabol (1080p)"
+   "ad": "BST (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -131,10 +131,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Nasha Tema (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Nevskiy (1080p)"
   },
   {
@@ -151,10 +147,6 @@
   },
   {
    "ulke": "Rusya",
-   "ad": "Pes (1080p)"
-  },
-  {
-   "ulke": "Rusya",
    "ad": "Radio Shanson (720p) [Not 24/7]"
   },
   {
@@ -168,6 +160,10 @@
   {
    "ulke": "Rusya",
    "ad": "Shef (1080p)"
+  },
+  {
+   "ulke": "Rusya",
+   "ad": "Skoraya pomoshch (1080p)"
   },
   {
    "ulke": "Rusya",
@@ -198,8 +194,16 @@
    "ad": "TV-3 (576p)"
   },
   {
+   "ulke": "Rusya",
+   "ad": "Volleyball (1080p)"
+  },
+  {
    "ulke": "Kazakistan",
    "ad": "Abai TV (720p)"
+  },
+  {
+   "ulke": "Kazakistan",
+   "ad": "Balapan HD (1080p)"
   },
   {
    "ulke": "Kazakistan",
@@ -207,11 +211,11 @@
   },
   {
    "ulke": "Kazakistan",
-   "ad": "RTG int."
+   "ad": "QazSport (480p) [Geo-blocked]"
   },
   {
    "ulke": "Kazakistan",
-   "ad": "Silk Way Cinema (1080p) [Geo-blocked]"
+   "ad": "RTG int."
   },
   {
    "ulke": "Kırgızistan",
